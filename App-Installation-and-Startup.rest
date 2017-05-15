@@ -266,6 +266,6 @@ Create Symbolic Link for Automatic Startup
 
 To stop an app that has been started automatically:
 
-1) Remove the symbolic link created in :ref:`create-symbolic-link` (otherwise the app runner will just start the app again)
+1) Remove the symbolic link created in `Create Symbolic Link for Automatic Startup`_ (otherwise the app runner will just start the app again)
 
 2) Kill the running processes or reboot the device.
