@@ -1,4 +1,4 @@
-While there is no strict requirement that an app developer use the directory structure described in :doc:`Developer Environment`, this procedure allows for consistency of app deployment and allows FreeWave technical support to better help with app installation and operation issues.
+While there is no strict requirement that an app developer use the directory structure described in `Developer Environment <https://github.com/FreeWaveTechnologies/zumlink-ipr-sdk/wiki/Developer-Environment>`_, this procedure allows for consistency of app deployment and allows FreeWave technical support to better help with app installation and operation issues.
 
 Installation and Startup
 ------------------------
@@ -13,12 +13,11 @@ The basic procedure is:
 
 To demonstrate, a simple Python *Hello World* web app running on the Flask web platform will be used.
 
-.. note:: By default, Flask is included on the Z9-PE.
+**NOTE:** By default, Flask is included on the Z9-PE.
 
 The file *hello.py* in this example contains the following code:
 
-::
-
+```python
  from flask import Flask
  app = Flask(__name__)
 
@@ -28,6 +27,7 @@ The file *hello.py* in this example contains the following code:
 
  if __name__ == "__main__"
      app.run(host='0.0.0.0')
+```
 
 Copy App Files to Device
 ------------------------
@@ -36,7 +36,7 @@ There are three ways to do this:
 * **Option 1: PTP Drag-and-Drop Interface**
     - Uses the PTP Drag-and-Drop interface in Windows File Explorer (via USB connection).
 
-.. note:: This is the **only** option if the Z9-PE has NOT been configured as a device on your network.
+**NOTE:** This is the **only** option if the Z9-PE has NOT been configured as a device on your network.
 
 * **Option 2: Device Website**
     - Uses the file upload feature of the Z9-PE website.
@@ -47,13 +47,13 @@ There are three ways to do this:
 Option 1: PTP Drag-and-Drop Interface
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. note:: The drag-and-drop interface is described in detail in the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_. This procedure describes basic operation.
+**NOTE:** The drag-and-drop interface is described in detail in the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_. This procedure describes basic operation.
 
 1) Use the Micro USB port to connect the Z9-PE to a computer.
 2) If drivers have not yet been installed, driver installation will start. You may be prompted to allow this to happen.
 3) A ZumLink device will appear in your File Explorer with a camera icon.
 
-.. note:: The Z9-PE uses PTP (Picture Transport Protocol) to copy files directly from Windows, hence the camera icon).
+**NOTE:** The Z9-PE uses PTP (Picture Transport Protocol) to copy files directly from Windows, hence the camera icon).
 
 4) Open the ZumLink device. It wil contain a single folder with the device serial number as its name. Inside this folder are a number of configuration and informational files. See :ref:`ptp-directory-contents`
 
@@ -63,7 +63,7 @@ Option 1: PTP Drag-and-Drop Interface
 
 5) Drag-and-Drop or copy-and-paste the app file(s) into this folder (*hello.py* in this example).
 
-.. note:: On Windows® 8 and later, you must append ".txt" to the filename to get around Windows driver issues. Be sure to remove this extension after copying.
+**NOTE:** On Windows® 8 and later, you must append ".txt" to the filename to get around Windows driver issues. Be sure to remove this extension after copying.
 
 .. figure:: images/ZLpic2.png
 
@@ -88,7 +88,7 @@ Option 1: PTP Drag-and-Drop Interface
 1) Open a web browser.
 2) In the URL address bar, enter the IP address of the attached Z9-PE.
 
-.. note:: The default IP address of the Z9-PE is 192.168.111.100. See the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_ for detailed instructions on how to configure the Z9-PE network settings.
+**NOTE:** The default IP address of the Z9-PE is 192.168.111.100. See the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_ for detailed instructions on how to configure the Z9-PE network settings.
 
 3) Select the **File Upload** link.
 
@@ -151,7 +151,7 @@ The file is now be available on the Z9-PE in the */ptp* directory:
     freewave-ib:/ptp$
     </pre>
 
-.. note:: Using SCP, developers are not limited to only using the */ptp* directory. Files can be copied directly to any location on the Z9-PE, including directly into */home/devuser/apps*.
+**NOTE:** Using SCP, developers are not limited to only using the */ptp* directory. Files can be copied directly to any location on the Z9-PE, including directly into */home/devuser/apps*.
 
 .. _move-app-files-to-app-directory:
 
@@ -196,7 +196,7 @@ Create or Edit "run" Script
 ---------------------------
 Edit the *run* script to contain whatever commands are necessary to start the application.
 
-.. note:: The "vi" editor is available on the Z9-PE.
+**NOTE:** The "vi" editor is available on the Z9-PE.
 
 .. raw:: html
 
@@ -206,12 +206,12 @@ Edit the *run* script to contain whatever commands are necessary to start the ap
 
 **Contents of** *run* **script after editing:**
 
-::
-
+```bash
  #!/bin/sh
 
  # start your app here
  python hello.py
+```
 
 If you create the *run* script from scratch, ensure that it is world-executable by using the **chmod** command:
 
@@ -243,7 +243,7 @@ Create Symbolic Link for Automatic Startup
 
 2) Verify the app is running using the ps command:
 
-.. note:: The application should start automatically (a service monitors the service directory for new apps). It will start automatically when the device boots.
+**NOTE:** The application should start automatically (a service monitors the service directory for new apps). It will start automatically when the device boots.
 
 .. raw:: html
 
@@ -258,7 +258,7 @@ Create Symbolic Link for Automatic Startup
     freewave-ib:/home/devuser/service$
     </pre>
 
-.. note:: There are two processes involved. One process executes the run script and another process executes the actual app.
+**NOTE:** There are two processes involved. One process executes the run script and another process executes the actual app.
 
 3) In a web browser, got to "<IP address>:5000" to confirm that the demo app is performing as expected:
 
