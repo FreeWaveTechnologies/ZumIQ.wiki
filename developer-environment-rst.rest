@@ -7,7 +7,7 @@ To facilitate app development, a semi-privileged **devuser** account is availabl
 
 The **devuser** account is accessed either via a serial terminal (when connected via a Micro-USB cable), or via SSH (when connected via the network). The specific application used doesn't matter. Tera Term (http://ttssh2.osdn.jp/index.html.en) is popular at FreeWave.
 
-.. note:: This document provides basic information. Details are included in the ZumLink Z9-PE-DEVKIT User Manual.
+.. admonition:: This document provides basic information. Details are included in the ZumLink Z9-PE-DEVKIT User Manual.
 
 Serial Connection
 ~~~~~~~~~~~~~~~~~
