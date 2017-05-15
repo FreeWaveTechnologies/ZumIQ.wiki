@@ -29,16 +29,16 @@ To use SSH, a network connection to the device is required. Either use a serial 
 .. raw:: html
 
     <pre class="cmdline">
-    C:\dev> <b>devuser@192.168.111.100</b>
+    C:\><b>ssh devuser@192.168.111.100</b>
     devuser@192.168.111.100's password:
     freewave-ib:~$
     </pre>
 
-.. admonition:: The factory default IP address of Z9-PE is 192.168.111.100. Examples shown in this documentation may differ from this default.
+**NOTE:** The factory default IP address of Z9-PE is 192.168.111.100. Examples shown in this documentation may differ from this default.
 
 Developer File System
 ---------------------
-The developer filesystem is a sandboxed chroot enviromnent distinct from the core system. It is open for read/write by the app developer. All applications, libraries, config files, etc. should be placed within this filesystem. The purpose of notable directories is listed below.
+The developer filesystem is a sandboxed enviromnent distinct from the core system. It is open for read/write by the app developer. All applications, libraries, config files, etc. should be placed within this filesystem. The purpose of notable directories is listed below.
 
 **/home/devuser**
     * The home directory of the **devuser** account.
