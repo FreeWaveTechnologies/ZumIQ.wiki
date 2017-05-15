@@ -225,11 +225,9 @@ If you create the *run* script from scratch, ensure that it is world-executable 
     freewave-ib:/home/devuser/apps/HelloDemo$
     </pre>
 
-.. _create-symbolic-link:
-
 Create Symbolic Link for Automatic Startup
 ------------------------------------------
-1) Create a symbolic link in */home/devuser/service* pointing to the app directory created in :ref:`move-app-files-to-app-directory`:
+1) Create a symbolic link in */home/devuser/service* pointing to the app directory created in `Move App Files to App Directrory`_:
 
 .. raw:: html
 
