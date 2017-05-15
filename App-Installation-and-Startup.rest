@@ -1,5 +1,3 @@
-App Installation and Startup
-============================
 While there is no strict requirement that an app developer use the directory structure described in :doc:`Developer Environment`, this procedure allows for consistency of app deployment and allows FreeWave technical support to better help with app installation and operation issues.
 
 Installation and Startup
