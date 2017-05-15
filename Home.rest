@@ -1,0 +1,16 @@
+The **ZumLink IPR** is development platform that combines the power of a FreeWave ZumLink Z9-PE radio with programmability.
+
+This wiki and associated sample code are intended to provide an introduction to the programmability of the ZumLink IPR platform. Details on radio-specific functionality can be found below.
+
+
+More Information
+----------------
+
+* `ZumLink 900 Series <http://www.freewave.com/products/zumlink-900-series/>`_
+* `ZumLink IPR <http://www.freewave.com/products/zumlink-ipr-iiot-programmable-radio/>`_
+* `FreeWave Technologies <http://www.freewave.com>`_
+
+
+
+
+
