@@ -1,6 +1,3 @@
-FreeWave CLI
-============
-
 CLI Usage
 ---------
 This section covers CLI use that is pertinent to common app development tasks. General CLI use is discussed in the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_.
@@ -23,7 +20,7 @@ App Developer                  devuser        devuser
 CLI examples
 ~~~~~~~~~~~~
 
-.. note:: In these examples, use the IP address of your radio.
+**NOTE:** In these examples, use the IP address of your radio.
 
 When logging in as **admin**, you will be taken directly to the ZumLink CLI:
 
@@ -94,7 +91,7 @@ From the Linux shell, there are two ways to access the ZumLink CLI.
     </pre>
 
 
-.. note:: The FreeWave CLI is not case-sensitive (unlike the Linux Bash shell)
+**NOTE:** The FreeWave CLI is not case-sensitive (unlike the Linux Bash shell)
 
 To return to the Linux Bash shell from the CLI, use the **exit** command:
 
@@ -166,7 +163,7 @@ To get help information for a single command or setting, use the **help** comman
     RESULT:0:Ok
     </pre>
 
-.. note:: If the setting or command name is unique across all pages,  you can eliminate the page name and just use the it directly (e.g., **help txPower**). This is true any time a command or parameter is accessed.
+**NOTE:** If the setting or command name is unique across all pages,  you can eliminate the page name and just use the it directly (e.g., **help txPower**). This is true any time a command or parameter is accessed.
 
 CLI Organization
 ~~~~~~~~~~~~~~~~
@@ -368,7 +365,7 @@ Significantly different from other formats. Outputs result in JavaScript Object 
     >
     </pre>
 
-.. note:: When using the web interface CLI, results are returned in JSON format, identical to the format when dumpFormat=Json.
+**NOTE:** When using the web interface CLI, results are returned in JSON format, identical to the format when dumpFormat=Json.
 
 Settings Layout
 ~~~~~~~~~~~~~~~
@@ -437,13 +434,13 @@ Execute the "config.reset=now" command:
     freewave-ib:~$
     </pre>
 
-.. note::  Unlike other CLI commands, there is no RESULT line that follows this command. The radio simply reboots.
+**NOTE:**  Unlike other CLI commands, there is no RESULT line that follows this command. The radio simply reboots.
 
 Setting Factory Defaults
 ~~~~~~~~~~~~~~~~~~~~~~~~
 Execute the "config.factoryDefaults=set" command:
 
-.. warning:: Factory defaults are applied immediately. If you are connected to the radio via a network connection, that network connection will be lost, and you won't be able to contact the radio again. This command should only be executed when you have physical access to the radio and can configure it via Micro-USB port.
+**WARNING!** Factory defaults are applied immediately. If you are connected to the radio via a network connection, that network connection will be lost, and you won't be able to contact the radio again. This command should only be executed when you have physical access to the radio and can configure it via Micro-USB port.
 
 .. raw:: html
 
@@ -509,7 +506,7 @@ Key CLI Settings
 ----------------
 For a comprehensive list of all Z9-PE settings and commands, refer to the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_. Settings most relevant for app development are listed below.
 
-.. note:: The setting descriptions below indicate their default values.
+**NOTE:** The setting descriptions below indicate their default values.
 
 SystemInfo Page
 ~~~~~~~~~~~~~~~
@@ -524,7 +521,7 @@ deviceId              The Modbus ID of the device (writable)
 license               Lists any license applied to this unit. "Custom Apps" indicates that the unit is licensed for app development. (read-only)
 ====================  =========================================
 
-.. note:: Only **deviceName** and **deviceId** settings are user-writable on the SystemInfo pages. All other settings are read-only.
+**NOTE:** Only **deviceName** and **deviceId** settings are user-writable on the SystemInfo pages. All other settings are read-only.
 
 COM1 and COM2 Pages
 ~~~~~~~~~~~~~~~~~~~
