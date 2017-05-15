@@ -37,7 +37,7 @@ To use SSH, a network connection to the device is required. Either use a serial 
     freewave-ib:~$
     </pre>
 
-.. note:: The factory default IP address of Z9-PE is 192.168.111.100. Examples shown in this documentation may differ from this default.
+.. admonition:: The factory default IP address of Z9-PE is 192.168.111.100. Examples shown in this documentation may differ from this default.
 
 Developer File System
 ---------------------
