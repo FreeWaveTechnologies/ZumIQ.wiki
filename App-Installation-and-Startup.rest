@@ -55,7 +55,7 @@ Option 1: PTP Drag-and-Drop Interface
 
 **NOTE:** The Z9-PE uses PTP (Picture Transport Protocol) to copy files directly from Windows, hence the camera icon).
 
-4) Open the ZumLink device. It wil contain a single folder with the device serial number as its name. Inside this folder are a number of configuration and informational files. See :ref:`ptp-directory-contents`
+4) Open the ZumLink device. It wil contain a single folder with the device serial number as its name. Inside this folder are a number of configuration and informational files. See `PTP Directory Contents <developer-environment#ptp-directory-contents`_.
 
  .. figure:: images/ZLpic1.png
 
