@@ -6,7 +6,7 @@ Table of Contents
 -----------------
 
 * `Developer Environment <../Developer-Environment>`_ - Overview of the IPR developer environment and filesystem
-* `FreeWave CLI <../FreeWave-CLI>`_ - Overview of the device configuration and management command line interface
+* `FreeWave CLI <../wiki/FreeWave-CLI>`_ - Overview of the device configuration and management command line interface
 * `App Installation and Startup <../App-Installation-and-Startup>`_ - describes how to gets apps up and running on the device.
 * `Website <../Website>`_ - Overview of the device configuration and management website.
 
