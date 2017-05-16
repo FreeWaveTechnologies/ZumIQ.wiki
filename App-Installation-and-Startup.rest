@@ -227,7 +227,7 @@ If you create the *run* script from scratch, ensure that it is world-executable 
 
 Create Symbolic Link for Automatic Startup
 ------------------------------------------
-1) Create a symbolic link in */home/devuser/service* pointing to the app directory created in `Move App Files to App Directrory`_:
+1) Create a symbolic link in */home/devuser/service* pointing to the app directory created in `Move App Files to App Directory`:
 
 .. raw:: html
 
