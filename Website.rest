@@ -2,8 +2,6 @@ The Z9-PE website provides a means to quickly view or change settings and upload
 
 Additional information can be found in the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_.
 
-.. _website-default-mode:
-
 Default Mode
 ------------
 In a browser, navigate to ``http://<device-ip-address>``. The home page shows system information:
@@ -15,16 +13,12 @@ In a browser, navigate to ``http://<device-ip-address>``. The home page shows sy
 
 The menu items are:
 
-`User Data <#user-data>`_
-
-* :ref:`website-user-data`
-* :ref:`website-file-upload`
-* :ref:`website-system-info`
-* :ref:`website-config` (Visible in :ref:`website-config-mode` only)
-* :ref:`website-help`
-* :ref:`website-logout`
-
-.. _website-user-data:
+* `User Data <#user-data>`_
+* `File Upload <#file-upload>`_
+* `System Info <#system-info>`_
+* 'Configuration <#configuration>`_ (Visible in `Configuration Mode <#configuration-mode>`_ only)
+* `Help <#help>`_
+* `Log Out <#logout>`_
 
 User Data
 ~~~~~~~~~
@@ -36,8 +30,6 @@ This page shows the contents of the */ptp* directory.
     :width: 550px
 
     **User Data Page**
-
-.. _website-file-upload:
 
 File Upload
 ~~~~~~~~~~~
@@ -58,8 +50,6 @@ This page allows a user to upload a file to the */ptp* directory.
 
     **File Upload Page**
 
-.. _website-system-info:
-
 System Info
 ~~~~~~~~~~~
 This page allows the user to explore settings organized by the device page. The pages are the same as in the CLI. This is simply a visual representation of each setting.
@@ -77,8 +67,6 @@ This page allows the user to explore settings organized by the device page. The 
 
     **System Info Page**
 
-.. _website-help:
-
 Help
 ~~~~
 Displays the help file. The content is the same as executing the "help" command from the CLI.
@@ -87,8 +75,6 @@ Displays the help file. The content is the same as executing the "help" command 
     :width: 550px
 
     **Help Page**
-
-.. _website-logout:
 
 Logout
 ~~~~~~
