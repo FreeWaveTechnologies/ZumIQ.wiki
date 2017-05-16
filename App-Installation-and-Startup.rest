@@ -153,8 +153,6 @@ The file is now be available on the Z9-PE in the */ptp* directory:
 
 **NOTE:** Using SCP, developers are not limited to only using the */ptp* directory. Files can be copied directly to any location on the Z9-PE, including directly into */home/devuser/apps*.
 
-.. _move-app-files-to-app-directory:
-
 Move App Files to App Directory
 -------------------------------
 1) Login to the Z9-PE as **devuser**
@@ -227,7 +225,7 @@ If you create the *run* script from scratch, ensure that it is world-executable 
 
 Create Symbolic Link for Automatic Startup
 ------------------------------------------
-1) Create a symbolic link in */home/devuser/service* pointing to the app directory created in `Move App Files to App Directory`:
+1) Create a symbolic link in */home/devuser/service* pointing to the app directory created in `Move App Files to App Directory`_:
 
 .. raw:: html
 
