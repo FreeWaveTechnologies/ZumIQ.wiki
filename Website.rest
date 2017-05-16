@@ -59,8 +59,8 @@ This page allows the user to explore settings organized by the device page. The 
 * Drag-and-Drop a config file onto the device folder in File Explorer
 * Use the FreeWave CLI via a serial terminal through the USB port
 * Use the FreeWave CLI via an SSH connectin over the network
-* Use :ref:`website-config-mode`
-* Use the :ref:`website-web-cli`
+* Use `Configuration Mode <#configuration-mode>`_
+* Use the `Web CLI <#web-cli>`_
 
 .. figure:: images/ZLwebpic4.png
     :width: 550px
