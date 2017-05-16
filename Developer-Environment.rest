@@ -48,7 +48,7 @@ The developer filesystem is a sandboxed enviromnent distinct from the core syste
 
 **/home/apps/template**
     * This is a template of what an app directory should look like.
-    * Contains an example **run** script that can be used to launch the application if following the automatic service startup procedure described in `App Installation and Startup`_.
+    * Contains an example **run** script that can be used to launch the application if following the automatic service startup procedure described in `App Installation and Startup<App-Installation-and-Startup>`_.
 
 **/ptp**
     * This is the directory that the user sees as the "ZumLink" PTP device when connected to a computer via a USB cable.
