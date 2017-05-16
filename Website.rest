@@ -15,6 +15,8 @@ In a browser, navigate to ``http://<device-ip-address>``. The home page shows sy
 
 The menu items are:
 
+`User Data <Website#user-data>`_
+
 * :ref:`website-user-data`
 * :ref:`website-file-upload`
 * :ref:`website-system-info`
@@ -24,8 +26,8 @@ The menu items are:
 
 .. _website-user-data:
 
-User Data - Drag and Drop Files
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+User Data
+~~~~~~~~~
 This page shows the contents of the */ptp* directory.
 
 .. note:: This is the same directory available in File Explorer when connected via a USB cable.
