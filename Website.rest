@@ -13,12 +13,12 @@ In a browser, navigate to ``http://<device-ip-address>``. The home page shows sy
 
 The menu items are:
 
-* `User Data <#user-data>`_
-* `File Upload <#file-upload>`_
-* `System Info <#system-info>`_
-* `Configuration <#configuration>`_ (Visible in `Configuration Mode <#configuration-mode>`_ only)
-* `Help <#help>`_
-* `Log Out <#logout>`_
+* `User Data`_
+* `File Upload`_
+* `System Info`_
+* `Configuration`_ (Visible in `Configuration Mode`_ only)
+* `Help`_
+* `Logout`_
 
 User Data
 ~~~~~~~~~
@@ -88,7 +88,7 @@ Logs out of the device.
 Configuration Mode
 ------------------
 
-Whenever the device boots the website comes up in default mode, with all of the functionality described in `Default Mode <#default-mode>`_. Config mode adds an additional Configuration menu item, allowing direct configuration of device settings via the device website.
+Whenever the device boots the website comes up in default mode, with all of the functionality described in `Default Mode`_. Config mode adds an additional Configuration menu item, allowing direct configuration of device settings via the device website.
 
 To enable config mode, in a browser, navigate to ``http://<device-ip-address>/config``.
 
