@@ -24,7 +24,7 @@ User Data
 ~~~~~~~~~
 This page shows the contents of the */ptp* directory.
 
-.. note:: This is the same directory available in File Explorer when connected via a USB cable.
+**NOTE:** This is the same directory available in File Explorer when connected via a USB cable.
 
 .. figure:: images/ZLwebpic2.png
     :width: 550px
@@ -88,7 +88,7 @@ Logs out of the device.
 Configuration Mode
 ------------------
 
-Whenever the device boots the website comes up in default mode, with all of the functionality described in :ref:`website-default-mode`. Config mode adds an additional Configuration menu item, allowing direct configuration of device settings via the device website.
+Whenever the device boots the website comes up in default mode, with all of the functionality described in `Default Mode <#default-mode>`_. Config mode adds an additional Configuration menu item, allowing direct configuration of device settings via the device website.
 
 To enable config mode, in a browser, navigate to ``http://<device-ip-address>/config``.
 
