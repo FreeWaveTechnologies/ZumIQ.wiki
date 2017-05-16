@@ -16,7 +16,7 @@ The menu items are:
 * `User Data <#user-data>`_
 * `File Upload <#file-upload>`_
 * `System Info <#system-info>`_
-* 'Configuration <#configuration>`_ (Visible in `Configuration Mode <#configuration-mode>`_ only)
+* `Configuration <#configuration>`_ (Visible in `Configuration Mode <#configuration-mode>`_ only)
 * `Help <#help>`_
 * `Log Out <#logout>`_
 
@@ -85,8 +85,6 @@ Logs out of the device.
 
     **Logout Popup**
 
-.. _website-config-mode:
-
 Configuration Mode
 ------------------
 
@@ -100,8 +98,6 @@ To enable config mode, in a browser, navigate to ``http://<device-ip-address>/co
     **Configuration Mode Home Page**
 
 .. note:: Configuration mode, once enabled, remains enabled until the device is rebooted. You can use the default address of ``http://<device-ip-address>`` to access the configuration functionality.
-
-.. _website-config:
 
 Configuration
 ~~~~~~~~~~~~~
@@ -145,8 +141,6 @@ To change settings:
     **Click Update to Apply**
 
 .. note:: Use caution when changing settings that can affect connection to the device, particularly those in Network or Radio Settings pages. Changes are applied immediately upon clicking the Update button.
-
-.. _website-web-cli:
 
 Web CLI
 -------
