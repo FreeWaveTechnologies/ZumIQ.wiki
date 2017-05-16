@@ -1,4 +1,4 @@
-While there is no strict requirement that an app developer use the directory structure described in `Developer Environment<Developer-Environment>`_, this procedure allows for consistency of app deployment and allows FreeWave technical support to better help with app installation and operation issues.
+While there is no strict requirement that an app developer use the directory structure described in `Developer Environment <Developer-Environment>`_, this procedure allows for consistency of app deployment and allows FreeWave technical support to better help with app installation and operation issues.
 
 Installation and Startup
 ------------------------
