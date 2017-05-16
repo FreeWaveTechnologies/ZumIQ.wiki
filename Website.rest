@@ -1,4 +1,4 @@
-The Z9-PE website provides a means to quickly view or change settings and upload files and firmware updates. It operates in two modes. By default, device settings cannot be changed directly. In configuration mode, however, device settings can be changed. `Configuration Mode <#configuration-mode>`_ is discussed below.
+The Z9-PE website provides a means to quickly view or change settings and upload files and firmware updates. It operates in two modes. By default, device settings cannot be changed directly. In configuration mode, however, device settings can be changed. `Configuration Mode`_ is discussed below.
 
 Additional information can be found in the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_.
 
