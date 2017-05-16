@@ -15,7 +15,7 @@ In a browser, navigate to ``http://<device-ip-address>``. The home page shows sy
 
 The menu items are:
 
-`User Data <Website#user-data>`_
+`User Data <#user-data>`_
 
 * :ref:`website-user-data`
 * :ref:`website-file-upload`
