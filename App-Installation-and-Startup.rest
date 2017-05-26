@@ -10,7 +10,7 @@ Installation and Startup
 ------------------------
 The basic procedure is:
 
-1) Install prequisites
+1) Install prerequisites
 2) Copy the app files to the device.
 3) Move the app files to a subdirectory within */home/devuser/apps*.
 4) Create or edit a **run** shell script with all the commands necessary to start the app.
@@ -35,8 +35,8 @@ The file *hello.py* in this example contains the following code:
      app.run(host='0.0.0.0')
 ```
 
-Install Prerequisites
----------------------
+1. Install Prerequisites
+------------------------
 
 First, ensure that core tools and services are running:
 
@@ -44,22 +44,23 @@ First, ensure that core tools and services are running:
 .. raw:: html
 
     <pre class="cmdline">
-    <b>setdate.sh</b>
-    <b>install-essentials</b>
-    <b>cliBridge reset now</b>
+    devuser@freewave-ib:~$ <b>setdate.sh</b>
+    devuser@freewave-ib:~$ <b>install-essentials</b>
+    devuser@freewave-ib:~$ <b>cliBridge reset now</b>
+    </pre>
 
 Then, install the specific prerequisites for a Python Flask app:
 
 .. raw:: html
 
     <pre class="cmdline">
-    <b>sudo apt-get update</b>
-    <b>sudo apt-get install -y python python-pip</b>
-    <b>sudo pip2 install flask</b>
-    
+    devuser@freewave-ib:~$ <b>sudo apt-get update</b>
+    devuser@freewave-ib:~$ <b>sudo apt-get install -y python python-pip</b>
+    devuser@freewave-ib:~$ <b>sudo pip2 install flask</b>
+    </pre>
 
-Copy App Files to Device
-------------------------
+2. Copy App Files to Device
+---------------------------
 There are three ways to do this:
 
 * **Option 1: PTP Drag-and-Drop Interface**
@@ -182,8 +183,8 @@ The file is now be available on the Z9-PE in the */ptp* directory:
 
 **NOTE:** Using SCP, developers are not limited to only using the */ptp* directory. Files can be copied directly to any location on the Z9-PE, including directly into */home/devuser/apps*.
 
-Move App Files to App Directory
--------------------------------
+3. Move App Files to App Directory
+----------------------------------
 1) Login to the Z9-PE as **devuser**
 2) Change directory to */home/devuser/apps*:
 
@@ -219,8 +220,8 @@ Move App Files to App Directory
     freewave-ib:/home/devuser/apps/HelloDemo$
     </pre>
 
-Create or Edit "run" Script
----------------------------
+4. Create or Edit "run" Script
+------------------------------
 Edit the *run* script to contain whatever commands are necessary to start the application.
 
 **NOTE:** The "vi" editor is available on the Z9-PE.
@@ -252,8 +253,8 @@ If you create the *run* script from scratch, ensure that it is world-executable 
     freewave-ib:/home/devuser/apps/HelloDemo$
     </pre>
 
-Create Symbolic Link for Automatic Startup
-------------------------------------------
+5. Create Symbolic Link for Automatic Startup
+---------------------------------------------
 1) Create a symbolic link in */home/devuser/service* pointing to the app directory created in `Move App Files to App Directory`_:
 
 .. raw:: html
