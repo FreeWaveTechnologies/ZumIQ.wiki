@@ -41,18 +41,38 @@ Developer File System
 The developer filesystem is a sandboxed enviromnent distinct from the core system. It is open for read/write by the app developer. All applications, libraries, config files, etc. should be placed within this filesystem. The purpose of notable directories is listed below.
 
 **/home/devuser**
-    * The home directory of the **devuser** account.
+    *The home directory of the **devuser** account.
 
-**/home/apps**
+**/home/devuser/apps**
     * The recommended location for installing custom user applications.
 
-**/home/apps/template**
+**/home/devuser/apps/template**
     * This is a template of what an app directory should look like.
     * Contains an example **run** script that can be used to launch the application if following the automatic service startup procedure described in `App Installation and Startup <App-Installation-and-Startup>`_.
 
+**/home/devuser/service**
+    * The location for service links that support automatic app startup. (See `App Installation and Startup <App-Installation-and-Startup>`_ for more information.)
+
+**/home/devuser/bin**
+    * Contains optional helper scripts for getting common tools or platforms installed. They are intended to be used to jump start development, but should not be considered to be authoritative. Any of these tools can be installed using "apt-get".
+
+    **setdate.sh**
+        * Utility script that will ensure that the system date is set properly by contacting a network time server. (The Z9-PE does not maintain the system date through a power cycle, and must resync with a network time server after a cold boot.) A network time server can also be configured form the "ntp" page (See the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_ for details.)
+
+    **install-essentials**
+        * Common tools that are useful to developers.
+        
+    **install-buildtools**
+        * Compilers and other build toolchain programs and librries.
+        
+    **install-mosquitto.sh, install-mysql.sh, install-node-red.sh, install-node.sh, install-npm-modules.sh, install-openPLC.sh**
+        * Installs the respective application or platform.
+
+Other Directories of Interest
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    
 **/ptp**
     * This is the directory that the user sees as the "ZumLink" PTP device when connected to a computer via a USB cable.
-
     * Files placed in here with extensions recognized by the device will be automatically be processed. These file extensions are:
 
     ==============  ================================
@@ -63,31 +83,29 @@ The developer filesystem is a sandboxed enviromnent distinct from the core syste
     .fcf; .fcf.txt  Radio module firmware updates
     ==============  ================================
 
-PTP Directory Contents
-~~~~~~~~~~~~~~~~~~~~~~
-The purpose of the individual files is discussed in more detail in the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_.
+    The purpose of the individual files is discussed in more detail in the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_.
 
 
-**/ptp/boot_results.txt**
-    Shows the firmware version the device booted and is currently running.
+    **/ptp/boot_results.txt**
+        Shows the firmware version the device booted and is currently running.
 
-**/ptp/config.txt**
-    Shows the state of all configurable parameters of the device.
+    **/ptp/config.txt**
+        Shows the state of all configurable parameters of the device.
 
-**/ptp/fw_upgrade_result.txt**
-    Shows the status of a device firmware upgrade, if one has occurred.
+    **/ptp/fw_upgrade_result.txt**
+        Shows the status of a device firmware upgrade, if one has occurred.
 
-**/ptp/help.txt**
-    Describes CLI commands and configurable parameters of the device.
+    **/ptp/help.txt**
+        Describes CLI commands and configurable parameters of the device.
 
-**/ptp/layout.txt**
-    A YAML-formatted definition of configurable parameters for use by management applications.
+    **/ptp/layout.txt**
+        A YAML-formatted definition of configurable parameters for use by management applications.
 
-**/ptp/modbuslayout.txt**
-    Deprecated. Do not use.
+    **/ptp/modbuslayout.txt**
+        Deprecated. Do not use.
 
-**/ptp/result.txt**
-    Contains the results of any configuration changes made by copying a .cfg or .cfg.txt file into the **ptp** directory.
+    **/ptp/result.txt**
+        Contains the results of any configuration changes made by copying a .cfg or .cfg.txt file into the **ptp** directory.
 
-**/ptp/sys_info.txt**
-    Contains device identity properties.
+    **/ptp/sys_info.txt**
+        Contains device identity properties.
