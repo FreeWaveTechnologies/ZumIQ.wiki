@@ -10,7 +10,7 @@ Basically, if you want access to the Linux shell, you must log in to the unit as
 
 ## Serial Login Lockout
 
-This is a limitation of the underlying Debian Linux system. Basically, the **sysvinit** process will throttle connections if too many logins are attempted in a short period of time. If you get locked out of serial logins, wait at least two minutes before attempting to connect again.
+This is a limitation of the underlying Debian Linux system. Basically, the **sysvinit** process will throttle connections if too many logins are attempted in a short period of time. The default is 10 logins within 2 minutes. If you get locked out of serial logins, wait at least two minutes before attempting to connect again.
 
 ## File Size Limits
 
