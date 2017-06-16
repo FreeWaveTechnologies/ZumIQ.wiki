@@ -15,4 +15,3 @@ This is a limitation of the underlying Debian Linux system. Basically, the **sys
 ## File Size Limits
 
 There is a hard limit of 1GB for all files _created_ or _appended_ within the developer filesystem. This was put in place to prevent a single log file from growing and inadvertently consuming all storage on the device. However, a file larger than 1GB _can_ be copied into the developer filesystem via drag-and-drop from File Explorer, or by uploading from the website.
-
