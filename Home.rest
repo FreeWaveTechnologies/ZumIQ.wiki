@@ -9,6 +9,7 @@ Table of Contents
 * `FreeWave CLI <https://github.com/FreeWaveTechnologies/zumlink-ipr-sdk/wiki/FreeWave-CLI>`_ - Overview of the device configuration and management command line interface
 * `App Installation and Startup <https://github.com/FreeWaveTechnologies/zumlink-ipr-sdk/wiki/App-Installation-and-Startup>`_ - describes how to gets apps up and running on the device.
 * `Website <https://github.com/FreeWaveTechnologies/zumlink-ipr-sdk/wiki/Website>`_ - Overview of the device configuration and management website.
+* `FAQ - Usage <https://github.com/FreeWaveTechnologies/zumlink-ipr-sdk/wiki/FAQ---Usage>`_ - Frequently-asked questions about development environment usage.
 
 More Information
 ----------------
