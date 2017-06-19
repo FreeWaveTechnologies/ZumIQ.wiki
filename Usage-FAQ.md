@@ -17,3 +17,7 @@ This is a limitation of the underlying Debian Linux system. Basically, the **sys
 ## Why can I copy a file larger than 1GB onto the unit, but I can't create one larger than 1GB from the unit?
 
 There is a hard limit of 1GB for all files _created_ or _appended_ within the developer filesystem. This was put in place to prevent a single log file from growing and inadvertently consuming all storage on the device. However, a file larger than 1GB _can_ be copied into the developer filesystem via drag-and-drop from File Explorer, or by uploading from the website.
+
+## I used **passwordRestoreDefaults** to reset my password, but I still can't log in
+
+After executing the **passwordRestoreDefaults** command, you must reboot the unit for the changes to be applied. Execute **reset now** in the CLI or power cycle the radio for the password reset to take effect.
