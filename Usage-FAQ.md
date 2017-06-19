@@ -14,6 +14,6 @@ Basically, if you want access to the Linux shell, you must log in to the unit as
 
 This is a limitation of the underlying Debian Linux system. Basically, the **sysvinit** process will throttle connections if too many logins are attempted in a short period of time. The default is 10 logins within 2 minutes. If you get locked out of serial logins, wait at least two minutes before attempting to connect again.
 
-## Why can I copy a file larger than 1GB onto the unit, but I can't create on larger than 1GB from the unit?
+## Why can I copy a file larger than 1GB onto the unit, but I can't create one larger than 1GB from the unit?
 
 There is a hard limit of 1GB for all files _created_ or _appended_ within the developer filesystem. This was put in place to prevent a single log file from growing and inadvertently consuming all storage on the device. However, a file larger than 1GB _can_ be copied into the developer filesystem via drag-and-drop from File Explorer, or by uploading from the website.
