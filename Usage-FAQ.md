@@ -21,3 +21,7 @@ There is a hard limit of 1GB for all files _created_ or _appended_ within the de
 ## I used **passwordRestoreDefaults** to reset my password, but I still can't log in
 
 After executing the **passwordRestoreDefaults** command, you must reboot the unit for the changes to be applied. Execute **reset now** in the CLI or power cycle the radio for the password reset to take effect.
+
+## Why does the CLI show me logged in as admin when I enter it using cliBridge from the devuser account?
+
+The CLI is always entered under the "admin" account, regardless of what account was used to log in to the unit initially. To change users once logged in to the CLI, execute the **password** command, however at this time there is no difference in CLI functionality when logged in as "devuser" versus "admin".
