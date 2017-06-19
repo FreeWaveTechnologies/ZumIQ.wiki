@@ -1,17 +1,19 @@
 This document contains frequently asked questions about using the ZumLink IPR development environment.
 
-## Switching between CLI and Linux Shell
+## How do I get to the Linux shell if I log in as "admin"?
 
-If you log in to the unit as "devuser", you will be start in the Linux Bash shell. From there, you can execute the **cliBridge** command to launch the configuration CLI. If you're in the CLI, you can type **exit** to return to the Linux shell.
+Short answer: You can't.
+
+If you log in to the unit as "devuser", you will start in the Linux Bash shell. From there, you can execute the **cliBridge** command to launch the configuration CLI. If you're in the CLI, you can type **exit** to return to the Linux shell.
 
 However, if you log in as "admin", you will be taken directly to the CLI. You can type **exit** again from the CLI, but you'll be dropped back into the device login prompt. Furthermore, even if you elevate your user account from within the CLI (using the CLI's **login** command), you still won't be able to exit out of the CLI into the Linux shell. There is no way to get from the CLI to the Linux shell if you initially logged into the unit as "admin", by design. 
 
 Basically, if you want access to the Linux shell, you must log in to the unit as **devuser**.
 
-## Serial Login Lockout
+## Why is my unit refusing serial connections after I disconnect and reconnect a few times?
 
 This is a limitation of the underlying Debian Linux system. Basically, the **sysvinit** process will throttle connections if too many logins are attempted in a short period of time. The default is 10 logins within 2 minutes. If you get locked out of serial logins, wait at least two minutes before attempting to connect again.
 
-## File Size Limits
+## Why can I copy a file larger than 1GB onto the unit, but I can't create on larger than 1GB from the unit?
 
 There is a hard limit of 1GB for all files _created_ or _appended_ within the developer filesystem. This was put in place to prevent a single log file from growing and inadvertently consuming all storage on the device. However, a file larger than 1GB _can_ be copied into the developer filesystem via drag-and-drop from File Explorer, or by uploading from the website.
