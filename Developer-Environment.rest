@@ -63,7 +63,7 @@ The developer filesystem is a sandboxed enviromnent distinct from the core syste
         * Common tools that are useful to developers.
         
     **install-buildtools**
-        * Compilers and other build toolchain programs and librries.
+        * Compilers and other build toolchain programs and libraries.
         
     **install-mosquitto.sh, install-mysql.sh, install-node-red.sh, install-node.sh, install-npm-modules.sh, install-openPLC.sh**
         * Installs the respective application or platform.
