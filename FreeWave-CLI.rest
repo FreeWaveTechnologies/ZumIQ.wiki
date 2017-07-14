@@ -1,6 +1,6 @@
 CLI Usage
 ---------
-This section covers CLI use that is pertinent to common app development tasks. General CLI use is discussed in the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_.
+This section covers CLI use that is pertinent to common app development tasks. General CLI use is discussed in the `ZumLink Z9-PE User Manual <http://support.freewave.com/knowledge-base/z9-pe-user-manual/>`_.
 
 The CLI can be accessed using:
 
@@ -104,7 +104,7 @@ To return to the Linux Bash shell from the CLI, use the **exit** command:
 
 CLI System Commands
 -------------------
-Once in the ZumLink CLI, there are a number of commands that can be issued and settings that can be configured. This section describes the commands and settings most pertinent to app development. Details on commands and settings can be found in the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_.
+Once in the ZumLink CLI, there are a number of commands that can be issued and settings that can be configured. This section describes the commands and settings most pertinent to app development. Details on commands and settings can be found in the `ZumLink Z9-PE User Manual <http://support.freewave.com/knowledge-base/z9-pe-user-manual/>`_.
 
 Getting Help
 ~~~~~~~~~~~~
@@ -504,7 +504,7 @@ rteReset=Cancel  Cancels the reset operation (clears the "Hard" or "Soft" reset 
 
 Key CLI Settings
 ----------------
-For a comprehensive list of all Z9-PE settings and commands, refer to the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_. Settings most relevant for app development are listed below.
+For a comprehensive list of all Z9-PE settings and commands, refer to the `ZumLink Z9-PE User Manual <http://support.freewave.com/knowledge-base/z9-pe-user-manual/>`_. Settings most relevant for app development are listed below.
 
 **NOTE:** The setting descriptions below indicate their default values.
 
