@@ -77,7 +77,7 @@ There are three ways to do this:
 Option 1: PTP Drag-and-Drop Interface
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**NOTE:** The drag-and-drop interface is described in detail in the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_. This procedure describes basic operation.
+**NOTE:** The drag-and-drop interface is described in detail in the `ZumLink Z9-PE User Manual <http://support.freewave.com/knowledge-base/z9-pe-user-manual/>`_. This procedure describes basic operation.
 
 1) Use the Micro USB port to connect the Z9-PE to a computer.
 2) If drivers have not yet been installed, driver installation will start. You may be prompted to allow this to happen.
@@ -118,7 +118,7 @@ Option 1: PTP Drag-and-Drop Interface
 1) Open a web browser.
 2) In the URL address bar, enter the IP address of the attached Z9-PE.
 
-**NOTE:** The default IP address of the Z9-PE is 192.168.111.100. See the `ZumLink Z9-PE User Manual <http://support.freewave.com/wp-content/uploads/DRAFT-LUM0076AA-ZumLink-Z9-PE-User-Manual-Rev-Oct-2016-v0.28.pdf>`_ for detailed instructions on how to configure the Z9-PE network settings.
+**NOTE:** The default IP address of the Z9-PE is 192.168.111.100. See the `ZumLink Z9-PE User Manual <http://support.freewave.com/knowledge-base/z9-pe-user-manual/>`_ for detailed instructions on how to configure the Z9-PE network settings.
 
 3) Select the **File Upload** link.
 
