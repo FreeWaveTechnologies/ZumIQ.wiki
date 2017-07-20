@@ -5,11 +5,11 @@ This wiki and associated sample code are intended to provide an introduction to 
 Table of Contents
 -----------------
 
-* [Developer Environment](../wiki/Developer-Environment) - Overview of the IPR developer environment and filesystem
-* [FreeWave CLI](../wiki/FreeWave-CLI) - Overview of the device configuration and management command line interface
-* [App Installation and Startup](../App-Installation-and-Startup) - describes how to gets apps up and running on the device.
-* [Website](../wiki/Website) - Overview of the device configuration and management website.
-* [Usage FAQ](../wiki/Usage-FAQ) - Frequently-asked questions about development environment usage.
+* [[Developer Environment|Developer-Environment]] - Overview of the IPR developer environment and filesystem
+* [[FreeWave CLI|FreeWave-CLI]] - Overview of the device configuration and management command line interface
+* [[App Installation and Startup|App-Installation-and-Startup]] - describes how to gets apps up and running on the device.
+* [[Website|Website]] - Overview of the device configuration and management website.
+* [[Usage FAQ|Usage-FAQ]] - Frequently-asked questions about development environment usage.
 
 More Information
 ----------------
