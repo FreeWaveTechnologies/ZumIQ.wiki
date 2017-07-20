@@ -18,4 +18,3 @@ guard 'livereload' do
     system %Q(git commit -m "$(cat .guardstamp)")
   end
 end
-
