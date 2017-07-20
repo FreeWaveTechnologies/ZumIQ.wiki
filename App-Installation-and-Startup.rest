@@ -1,4 +1,4 @@
-While there is no strict requirement that an app developer use the directory structure described in `Developer Environment <Developer-Environment>`_, this procedure allows for consistency of app deployment and allows FreeWave technical support to better help with app installation and operation issues.
+While there is no strict requirement that an app developer use the directory structure described in [[Developer Environment|Developer-Environment]], this procedure allows for consistency of app deployment and allows FreeWave technical support to better help with app installation and operation issues.
 
 Hello World Examples
 --------------------
@@ -85,7 +85,7 @@ Option 1: PTP Drag-and-Drop Interface
 
 **NOTE:** The Z9-PE uses PTP (Picture Transport Protocol) to copy files directly from Windows, hence the camera icon).
 
-4) Open the ZumLink device. It wil contain a single folder with the device serial number as its name. Inside this folder are a number of configuration and informational files. See `PTP Directory Contents <developer-environment#ptp-directory-contents>`_.
+4) Open the ZumLink device. It wil contain a single folder with the device serial number as its name. Inside this folder are a number of configuration and informational files. See [[Other Directories of Interest|Developer-Environment#other-directories-of-interest]].
 
  .. figure:: images/ZLpic1.png
 
@@ -255,7 +255,7 @@ If you create the *run* script from scratch, ensure that it is world-executable 
 
 5. Create Symbolic Link for Automatic Startup
 ---------------------------------------------
-1) Create a symbolic link in */home/devuser/service* pointing to the app directory created in `Move App Files to App Directory`_:
+1) Create a symbolic link in */home/devuser/service* pointing to the app directory created in [[Move App Files to App Directory|App-Installation-and-Startup#move-app-files-to-app-directory]]:
 
 .. raw:: html
 
@@ -292,6 +292,6 @@ If you create the *run* script from scratch, ensure that it is world-executable 
 
 To stop an app that has been started automatically:
 
-1) Remove the symbolic link created in `Create Symbolic Link for Automatic Startup`_ (otherwise the app runner will just start the app again)
+1) Remove the symbolic link created in [[Create Symbolic Link for Automatic Startup|App-Installation-and-Startup#create-symbolic-link-for-automatic-startup]] (otherwise the app runner will just start the app again)
 
 2) Kill the running processes or reboot the device.
