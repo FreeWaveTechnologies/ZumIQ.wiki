@@ -1,4 +1,4 @@
-The Z9-PE website provides a means to quickly view or change settings and upload files and firmware updates. It operates in two modes. By default, device settings cannot be changed directly. In configuration mode, however, device settings can be changed. `Configuration Mode`_ is discussed below.
+The Z9-PE website provides a means to quickly view or change settings and upload files and firmware updates. It operates in two modes. By default, device settings cannot be changed directly. In configuration mode, however, device settings can be changed. [[Configuration Mode|Website#configuration-mode]] is discussed below.
 
 Additional information can be found in the `ZumLink Z9-PE User Manual <http://support.freewave.com/knowledge-base/z9-pe-user-manual/>`_.
 
@@ -13,12 +13,12 @@ In a browser, navigate to ``http://<device-ip-address>``. The home page shows sy
 
 The menu items are:
 
-* `User Data`_
-* `File Upload`_
-* `System Info`_
-* `Configuration`_ (Visible in `Configuration Mode`_ only)
-* `Help`_
-* `Logout`_
+* [[User Data|Website#user-data]]
+* [[File Upload|Website#file-upload]]
+* [[System Info|Website#system-info]]
+* [[Configuration|Website#configuration]] (Visible in [[Configuration Mode|Website#configuration-mode]] only)
+* [[Help|Website#help]]
+* [[Logout|Website#logout]]
 
 User Data
 ~~~~~~~~~
@@ -59,8 +59,8 @@ This page allows the user to explore settings organized by the device page. The 
 * Drag-and-Drop a config file onto the device folder in File Explorer
 * Use the FreeWave CLI via a serial terminal through the USB port
 * Use the FreeWave CLI via an SSH connectin over the network
-* Use `Configuration Mode <#configuration-mode>`_
-* Use the `Web CLI <#web-cli>`_
+* Use [[Configuration Mode|Website#configuration-mode]]
+* Use the [[Web CLI|Website#web-cli]]
 
 .. figure:: images/ZLwebpic4.png
     :width: 550px
@@ -88,7 +88,7 @@ Logs out of the device.
 Configuration Mode
 ------------------
 
-Whenever the device boots the website comes up in default mode, with all of the functionality described in `Default Mode`_. Config mode adds an additional Configuration menu item, allowing direct configuration of device settings via the device website.
+Whenever the device boots the website comes up in default mode, with all of the functionality described in [[Default Mode|Website#default-mode]]. Config mode adds an additional Configuration menu item, allowing direct configuration of device settings via the device website.
 
 To enable config mode, in a browser, navigate to ``http://<device-ip-address>/config``.
 
@@ -101,7 +101,7 @@ To enable config mode, in a browser, navigate to ``http://<device-ip-address>/co
 Configuration
 ~~~~~~~~~~~~~
 
-Configuration pages are very similar in appearance to the `System Info <#system-info>`_ pages. Unlike the read-only System Info pages, the Configuration pages allow modification of device settings.
+Configuration pages are very similar in appearance to the [[System Info|Website#system-info]] pages. Unlike the read-only System Info pages, the Configuration pages allow modification of device settings.
 
 Each page contains settings of three different types:
     * free text entry boxes
