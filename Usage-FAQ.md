@@ -8,6 +8,7 @@ This document contains frequently asked questions about using the ZumLink IPR de
 * [I used **passwordRestoreDefaults** to reset my password, but I still can't log in](#i-used-passwordrestoredefaults-to-reset-my-password-but-i-still-cant-log-in)
 * [Why does the CLI show me logged in as admin when I enter it using cliBridge from the devuser account?](#why-does-the-cli-show-me-logged-in-as-admin-when-i-enter-it-using-clibridge-from-the-devuser-account)
 * [Serial comms using Com2 works, but not using Com1 with the same settings](#serial-comms-using-com2-works-but-not-using-com1-with-the-same-settings)
+* [The web page isn't available for several minutes after the unit comes up from a reboot](#the-web-page-isnt-available-for-several-minutes-after-the-unit-comes-up-from-a-reboot)
 
 ### How do I get to the Linux shell if I log in as "admin"?
 
@@ -38,3 +39,7 @@ The CLI is always entered under the "admin" account, regardless of what account 
 ### Serial comms using Com2 works, but not using Com1 with the same settings
 
 Com1 does not support hardware flow control. If you're using the CLI or website to configure Com1, you won't be able to turn hardware flow control on. Problems can arise if you've set the port mode to "Setup" and are accessing it programmatically at /dev/ttyO5. In this case, an external application may need to be explicitly configured **NOT** to use hardware flow control
+
+### The web page isn't available for several minutes after the unit comes up from a reboot
+
+When a ZumLink unit reboots (especially after a firmware update), there are several background tasks that are executed. Priority is given to getting the data path and network interfaces up and running. The device web services are a lower priority, and can take up to two minutes to be available after network interfaces are restored. This affects both the website as well as the web CLI.
