@@ -7,6 +7,7 @@ This document contains frequently asked questions about using the ZumLink IPR de
 * [Why can I copy a file larger than 1GB onto the unit, but I can't create one larger than 1GB from the unit?](#why-can-i-copy-a-file-larger-than-1gb-onto-the-unit-but-i-cant-create-one-larger-than-1gb-from-the-unit)
 * [I used **passwordRestoreDefaults** to reset my password, but I still can't log in](#i-used-passwordrestoredefaults-to-reset-my-password-but-i-still-cant-log-in)
 * [Why does the CLI show me logged in as admin when I enter it using cliBridge from the devuser account?](#why-does-the-cli-show-me-logged-in-as-admin-when-i-enter-it-using-clibridge-from-the-devuser-account)
+* [Serial comms using Com2 works, but not using Com1 with the same settings](#serial-comms-using-com2-works-but-not-using-com1-with-the-same-settings)
 
 ### How do I get to the Linux shell if I log in as "admin"?
 
@@ -33,3 +34,7 @@ After executing the **passwordRestoreDefaults** command, you must reboot the uni
 ### Why does the CLI show me logged in as admin when I enter it using cliBridge from the devuser account?
 
 The CLI is always entered under the "admin" account, regardless of what account was used to log in to the unit initially. To change users once logged in to the CLI, execute the **password** command, however at this time there is no difference in CLI functionality when logged in as "devuser" versus "admin".
+
+### Serial comms using Com2 works, but not using Com1 with the same settings
+
+Com1 does not support hardware flow control. If you're using the CLI or website to configure Com1, you won't be able to turn hardware flow control on. Problems can arise if you've set the port mode to "Setup" and are accessing it programmatically at /dev/ttyO5. In this case, an external application may need to be explicitly configured **NOT** to use hardware flow control
