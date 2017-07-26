@@ -9,6 +9,7 @@ This document contains frequently asked questions about using the ZumLink IPR de
 * [Why does the CLI show me logged in as admin when I enter it using cliBridge from the devuser account?](#why-does-the-cli-show-me-logged-in-as-admin-when-i-enter-it-using-clibridge-from-the-devuser-account)
 * [Serial comms using Com2 works, but not using Com1 with the same settings](#serial-comms-using-com2-works-but-not-using-com1-with-the-same-settings)
 * [The web page isn't available for several minutes after the unit comes up from a reboot](#the-web-page-isnt-available-for-several-minutes-after-the-unit-comes-up-from-a-reboot)
+* [Changes on the security pages aren't being applied](#changes-on-the-security-pages-arent-being-applied)
 
 ### How do I get to the Linux shell if I log in as "admin"?
 
@@ -43,3 +44,7 @@ Com1 does not support hardware flow control. If you're using the CLI or website 
 ### The web page isn't available for several minutes after the unit comes up from a reboot
 
 When a ZumLink unit reboots (especially after a firmware update), there are several background tasks that are executed. Priority is given to getting the data path and network interfaces up and running. The device web services are a lower priority, and can take up to two minutes to be available after network interfaces are restored. This affects both the website as well as the web CLI.
+
+### Changes on the security pages aren't being applied
+
+The security settings **security.enablePtpInterface** and **security.enableEthernetLogin** are supported at a low level in the operating system and require a reboot to be applied.
