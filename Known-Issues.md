@@ -4,8 +4,7 @@ This document contains known issues and other idiosyncrases of the IPR radio and
 
 * [The web page isn't available for several minutes after the unit comes up from a reboot](#the-web-page-isnt-available-for-several-minutes-after-the-unit-comes-up-from-a-reboot)
 * [Security page settings require a reboot to take effect](#security-page-settings-require-a-reboot-to-take-effect)
-* [RSA (SSH) id changes on firmware upgrade/downgrade](#rsa-ssh-id-changes-on-firmware-upgrade-downgrade)
-
+* [RSA (SSH) id changes on firmware upgrade/downgrade](#rsa-ssh-id-changes-on-firmware-upgradedowngrade)
 
 ### The web page isn't available for several minutes after the unit comes up from a reboot
 
