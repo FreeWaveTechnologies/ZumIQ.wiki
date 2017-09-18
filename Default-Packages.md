@@ -1,4 +1,4 @@
-For reference, the following packages are installed in the ZumLink IPR file system by default.
+The following packages are installed in the ZumIQ **[[Linux Environment|Linux-Environment]]** by default.
 
 The list of currently-installed packages can be found by executing the following command at the Linux Bash prompt:
 
