@@ -349,7 +349,7 @@ Execute the **save now** command to save changes to flash, so that the changes a
 
 To completely reset the Linux File System to a pristine state, the **rteReset** command is used. ("rte" is the abbreviation for Runtime Environment). This provides a factory default version useful for development and testing, with the exception of the */ptp* directory, which is not affected.
 
-**WARNING:** Back up and files or data prior to resetting the developer environment.
+**WARNING:** Back up all files or data prior to resetting the developer environment.
 
  The */ptp* directory can be used to back up files on the device since it is preserved between resets. All other directories off of "/" are wiped out and reset. 
  
@@ -408,7 +408,7 @@ deviceId              | The Modbus ID of the device (writable).
 deviceFirmwareVersion | The base ZumLink firmware.
 rteVersion            | The running version of the developer environment.
 rteTemplateVersion    | The developer environment template version.
-license               | This lists any licenses applied to this unit. **NOTE:** "Custom Apps" indicates that the unit is licensed for app development.
+license               | This lists any licenses applied to this unit. <br>**NOTE:** "Custom Apps" indicates that the unit is licensed for app development.
 
 
 ### COM1 and COM2 Pages
