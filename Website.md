@@ -1,18 +1,18 @@
-The Z9-PE website provides a means to quickly view or change settings and upload files and firmware updates. It operates in two modes. By default, device settings cannot be changed directly. In configuration mode, however, device settings can be changed. [[Configuration Mode|Website#configuration-mode]] is discussed below.
+The Z9-P Series website provides a means to quickly view or change settings and upload files and firmware updates. It operates in two modes. By default, device settings cannot be changed directly. In configuration mode, however, device settings can be changed. [[Configuration Mode|Website#configuration-mode]] is discussed below.
 
-Additional information can be found in the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
+Additional information on website use can be found in the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
 
 #### Contents
 
-* **[Default Mode](#default-mode)**
-    - [User Data](#default-mode_user-data)
-    - [File Upload](#default-mode_file-upload)
-    - [System Info](#default-mode_system-info)
-    - [Help](#default-mode_help)
-    - [Logout](#default-mode_logout)
-* **[Configuration Mode](#configuration-mode)**
-    - [Configuration](#configuration-mode_configuration)
-* **[Web CLI](#web-cli)**
+* [Default Mode](#default-mode)
+    - [User Data](#user-data)
+    - [File Upload](#file-upload)
+    - [System Info](#system-info)
+    - [Help](#help)
+    - [Logout](#logout)
+* [Configuration Mode](#configuration-mode)
+    - [Configuration](#configuration)
+* [Web CLI](#web-cli)
 
 
 ## Default Mode
@@ -49,11 +49,11 @@ This page allows the user to explore settings organized by the device page. The 
 
 **NOTE:** The values on the System Info page are read-only. To change settings, you must use one of the following methods:
 
-* [[Drag-and-Drop|Transfer-Files#upload-via-ptp-drag-and-drop-interface]] a config file onto the device folder in File Explorer
-* Use the [[ZumLink CLI|ZumLink-CLI]] via a [[serial connection|Logging-In#serial-connection]] through the USB port
-* Use the [[ZumLink CLI|ZumLink-CLI]] via an [[SSH connection|Logging-In#ssh-connection]] over the network
-* Use [[Configuration Mode|Website#configuration-mode]]
-* Use the [[Web CLI|Website#web-cli]]
+* [[Drag-and-Drop|Transfer-Files#upload-via-ptp-drag-and-drop-interface]] a config file onto the device folder in File Explorer.
+* Use the **[[ZumLink CLI|ZumLink-CLI]]** via a [[serial connection|Logging-In#serial-connection]] through the USB port.
+* Use the **[[ZumLink CLI|ZumLink-CLI]]** via an [[SSH connection|Logging-In#ssh-connection]] over the network.
+* Use [Configuration Mode](#configuration-mode). 
+* Use the [Web CLI](#web-cli).
 
 <img src="images/ZLwebpic4.png" />
 
@@ -71,17 +71,17 @@ Logs out of the device.
 
 ## Configuration Mode
 
-Whenever the device boots the website comes up in default mode, with all of the functionality described in [[Default Mode|Website#default-mode]]. Config mode adds an additional Configuration menu item, allowing direct configuration of device settings via the device website.
+Whenever the device boots the website comes up in default mode, with all of the functionality described in [Default Mode](#default-mode). Config mode adds an additional Configuration menu item, allowing direct configuration of device settings via the device website.
 
-To enable config mode, in a browser, navigate to ``http://<device-ip-address>/config``.
+To enable config mode, in a browser, navigate to `http://<device-ip-address>/config`.
 
 <img src="images/ZLweb-config-mode.png" />
 
-**NOTE:** Configuration mode, once enabled, remains enabled until the device is rebooted. You can use the default address of ``http://<device-ip-address>`` to access the configuration functionality.
+**NOTE:** Configuration mode, once enabled, remains enabled until the device is rebooted. You can use the default address of `http://<device-ip-address>` to access the configuration functionality.
 
 ### Configuration
 
-Configuration pages are very similar in appearance to the [System Info](#default-mode_system-info) pages. Unlike the read-only System Info pages, the Configuration pages allow modification of device settings.
+Configuration pages are very similar in appearance to the [System Info](#system-info) pages. Unlike the read-only System Info pages, the Configuration pages allow modification of device settings.
 
 Each page contains settings of three different types:
 
@@ -91,7 +91,7 @@ Each page contains settings of three different types:
 
 The settings are identical to those available in the CLI, and are described in detail in the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
 
-**NOTE:** There is currently NO validation of user input in the website. Settings are validated by the device, but if invalid settings are sent to the device, there is no feedback to the user in the website at this time.
+**NOTE:** There is NO validation of user input in the website. Settings are validated by the Z9-P/PE, but if invalid settings are sent to the device, there is no feedback to the user in the website at this time.
 
 To change settings:
 
@@ -114,14 +114,14 @@ To change settings:
 
 ## Web CLI
 
-The Z9-PE includes a Web API that provides access to CLI commands via an HTTP query string.
+The Z9-P Series devices include a Web API that provides access to CLI commands via an HTTP query string.
 
 The general form of the API usage is as follows:
-
+```
     http://<IP Address>/cli/<CLI Command>
-
+```
 * The CLI Command after "http://<IP Address/cli/" is identical to a command one would type in at the **[[ZumLink CLI|ZumLink-CLI]]** prompt.
-* The Z9-PE response will be in JSON format (See **dumpFormat Json** on the **[[ZumLink CLI - Dump Format|ZumLink-CLI#system-commands_dump-format]]** page)
+* The response will be in JSON format (See **dumpFormat Json** on the **[[ZumLink CLI - Dump Format|ZumLink-CLI#dump-format]]** page)
 
 **NOTE:** You will need to authenticate with the web server using basic authentication to get access to the Web CLI. All web access uses GET methods, even those used to change device state.
 
