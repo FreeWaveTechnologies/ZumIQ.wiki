@@ -1,13 +1,13 @@
-For app development, a semi-privileged **devuser** account is available on the Z9-P Series devices when the "Custom Apps" license has been applied. Logging in with this account opens a Linux Bash shell prompt. (See the **[[Logging In|Logging-In]]** page for details on logging in.)
+For app development, ZumIQ provides a semi-privileged **devuser** account on the Z9-P Series devices when the "Custom Apps" license has been applied. Logging in with this account opens a Linux Bash shell prompt. (See the **[[Logging In|Logging-In]]** page for details on logging in.)
 
-The developer environment is based on Debian Linux. In general, documentation, procedures, How-to topics, etc. that apply to Debian Linux and its variants also apply to the IPR development environment. This document contains notable differences.
+The developer environment is based on Debian Linux. In general, documentation, procedures, How-to topics, etc. that apply to Debian Linux and its variants also apply to the ZumIQ development environment. This document contains notable differences.
 
 The developer filesystem is a sandboxed environment distinct from the core system. It is open for read/write by the app developer using **sudo** as needed. All applications, libraries, config files, etc. use this filesystem.
 
 #### Contents
 
 * [Home Directory](#home-directory)
-* [/home/devuser/bin Helper Scripts](#home-devuser-bin-helper-scripts)
+* [/home/devuser/bin Helper Scripts](#homedevuserbin-helper-scripts)
 * [PTP Directory](#ptp-directory-files)
 * [Manually Accessing the ZumLink CLI](#manually-accessing-the-zumlink-cli)
 * [Programmatically Accessing the ZumLink CLI](#programmatically-accessing-the-zumlink-cli)
