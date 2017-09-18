@@ -1,8 +1,7 @@
-
-This section covers CLI use common for app development tasks. 
+All ZumLink Z9-P Series products support a CLI (command-line interface) for configuration and management of the device. This section covers CLI usage common for app development tasks. 
 
 * See the **[[Logging In|Logging-In]]** procedure to access the CLI.
-* See the the [ZumLink Z9-P/Z9-PE User Manual]( http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for information about general CLI use.
+* See the the [ZumLink Z9-P/Z9-PE User Manual]( http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for information about general CLI use and a list of all configurable settings.
 
 #### Contents
 
