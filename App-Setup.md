@@ -1,11 +1,11 @@
-This procedure describes the basic steps needed to get an app installed and running in the developer environment of a ZumLink IPR radio.
+This procedure describes the basic steps needed to get an app installed and running in the developer environment of a ZumIQ-enabled ZumLink Z9-P Series device.
 
 Note that while this procedure uses the pre-installed "**[runit](http://smarden.org/runit/)**" package and the default directory structure (see **[[|Linux Environment|Linux-Environment]]**), developers are under no obligation to follow this specific procedure. However, by using this procedure FreeWave technical support will be better able to help with app installation and operation issues should they arise.
 
 
 #### Contents
 
-* [Hello World Examples](#hello-world-examples) - Simple "Hello, World" examples in a variety of languages.
+* [Hello World Examples](#hello-world-examples) - Simple "Hello, World" examples in a variety of programming languages.
 * [Installing and Starting](#installing-and-starting) - Step-by-step procedure explaining how to get an app running.
 * [Installation Helper Script](#installation-helper-script) - Helper script that can automate parts of app installation and setup.
 * [Stopping the App](#stopping-the-app) - Simplest way to stop an app from automatically starting.
@@ -30,57 +30,57 @@ App installation and startup will be demonstrated by with a simple Python 2 web 
 
 The basic procedure is:
 
-1. [Install Prerequisites](#installing-and-starting_1-install-prerequisites)
-2. [Create App Directory](#installing-and-starting_2-create-app-directory)
-3. [Copy App Files to Device](#installing-and-starting_3-copy-app-files-to-device)
-4. [Edit "run" Script](#installing-and-starting_4-edit-run-script)
-5. [Create Service Link](#installing-and-starting_5-create-service-link)
+1. [Install Prerequisites](#1-install-prerequisites)
+2. [Create App Directory](#2-create-app-directory)
+3. [Copy App Files to Device](#3-copy-app-files-to-device)
+4. [Edit "run" Script](#4-edit-run-script)
+5. [Create Service Link](#5-create-service-link)
 
 
 #### 1. Install Prerequisites
 
 First, ensure that the package index is up-to-date:
-
-    sudo apt-get update
-
+```bash
+sudo apt-get update
+```
 (Optional) Upgrade any existing packages:
-
-    sudo apt-get upgrade
-
+```bash
+sudo apt-get upgrade
+```
 Python 2 is on the device by default, but **pip**, the Python package manager, needs to be manually installed:
-
-    sudo apt-get install python-pip
-
+```bash
+sudo apt-get install python-pip
+```
 Finally, use **pip** to install the Flask module:
-
-    sudo pip install flask
-
+```bash
+sudo pip install flask
+```
 
 #### 2. Create App Directory
 
 Login to the Z9-PE as **devuser** (see **[[Logging In|Logging-In]]**)
 
 Change directory to /home/devuser/apps
-
-    cd ~/apps
-
+```bash
+cd ~/apps
+```
 Create an app directory using the template directory. (This will create a placeholder *run* script):
-
-    cp -r template HelloDemo
-
+```bash
+cp -r template HelloDemo
+```
 
 #### 3. Copy App Files to Device
 
 App files must be manually copied to the device using one of the techniques described on the **[[Transfer Files|Transfer-Files]]** page.
 
-If you copy the files to the device using the [[PTP Drag-and-Drop|Transfer-Files#upload-via-ptp-drag-and-drop-interface]] or [[Website|Transfer-Files#upload-via-website]], you will need to move the files from the upload location in the */ptp* directory to the app directory created above. Assuming the file is named *hello.py*:
+**NOTE:** If you copy the files to the device using the [[PTP Drag-and-Drop|Transfer-Files#upload-via-ptp-drag-and-drop-interface]] or [[Website|Transfer-Files#upload-via-website]], you will need to move the files from the upload location in the */ptp* directory to the app directory created above. Assuming the file is named *hello.py*:
+```bash
+cd /ptp
+mv hello.py ~/apps/HelloPython 
+```
+**NOTE:** If you copy the files to the device using [[SCP|Transfer-Files#upload-via-scp]], you have the option of copying the files directly into the app directory created above.
 
-    cd /ptp
-    mv hello.py ~/apps/HelloPython 
-
-If you copy the files to the device using [[SCP|Transfer-Files#upload-via-scp]], you have the option of copying the files directly into the app directory created above.
-
-For simple examples such as this one, the files can even be created and edited directly on the device in the app directory.
+For simple examples such as this one, the files can be created and edited directly on the device in the app directory.
 
 For the purpose of this example, we will assume that you have a file named *hello.py* located in */home/devuser/apps/HelloDemo*, containing the following code:
 
@@ -102,32 +102,31 @@ if __name__ == "__main__":
 Edit the *run* script to contain whatever commands are necessary to start the application (the **vi (vim)** and **nano** editors are available by default). For this example, the *run* script should contain the following:
 
 ```bash
- #!/bin/sh
+#!/bin/sh
 
- # start your app here
- exec python hello.py
+exec python hello.py
 ```
 
 **IMPORTANT:** Be sure to start your app in the script with the **exec** command. This is necessary for the **runsv** process to control the running app.
 
 If you create the *run* script from scratch, ensure that it is executable by using the **chmod** command:
-
-    chmod +x run
-
+```bash
+chmod +x run
+```
 
 #### 5. Create Service Link
 
 By default, the **runsv** service (part of the "**[runit](http://smarden.org/runit/)**" package) looks for subdirectories containing "run" scripts in the */home/devuser/service* directory. For the service to start automatically, create a symbolic link to the app directory in the service directory:
-
-    cd ~/service
-    ln -s ~/apps/HelloDemo HelloDemo
-
+```bash
+cd ~/service
+ln -s ~/apps/HelloDemo HelloDemo
+```
 The **runsv** service will automatically pick up the change and start your application immediately, as well as starting it after a reboot.
 
 You can verify that the app is running by using **ps**:
-
-    ps -ef
-    
+```bash
+ps -ef
+```
 This will result in something like the following:
 
     UID        PID  PPID  C STIME TTY          TIME CMD
@@ -156,19 +155,19 @@ The helper script *add-service.sh* is included to help in getting an app running
 To use, you first need to complete steps 1-3 in [Installing and Starting](#installing-and-starting) above, to get the app files onto the device. Note that this script requires that you place your app in a subdirectory under */home/devuser/apps*.
 
 Usage:
-
-    add-service.sh <app folder name> <app startup command(s)>
-
+```bash
+add-service.sh <app folder name> <app startup command(s)>
+```
 For the example in [Installing and Starting](#installing-and-starting) above, this looks like:
-
-    add-service.sh HelloDemo "python hello.py"
-
+```bash
+add-service.sh HelloDemo "python hello.py"
+```
 This will create a "run" script automatically in */home/devuser/apps/HelloDemo* with the following contents:
-
-    #!/bin/bash
-    exec 2>&1
-    exec python hello.py
-
+```bash
+#!/bin/bash
+exec 2>&1
+exec python hello.py
+```
 The `exec 2>&1` command redirects stderr to stdout. This is necessary since this script will also start the **svlogd** service to log output from the app. It can be seen by again running `ps -ef` to sett the running processes:
 
     UID        PID  PPID  C STIME TTY          TIME CMD
@@ -189,9 +188,9 @@ When an app is set up using the **add-service.sh** script, all *stderr* and *std
 If the app subdirectory and service links are configured as described above in [Installing and Starting](#installing-and-starting) or [Installation Helper Script](#installation-helper-script), the app will start automatically as a service when created and will start up whenever the device reboots.
 
 The simplest way to stop the app is to simply remove the service link. The **runsv** service will detect this change and kill the running service.
-
-    rm ~/service/HelloDemo
-
+```bash
+rm ~/service/HelloDemo
+```
 You can then confirm that the service runner and application have been terminated by again running the `ps -ef` command. You should see something like this:
 
     UID        PID  PPID  C STIME TTY          TIME CMD
@@ -211,9 +210,9 @@ Services can be managed with a finer grain of control using the capabilities pro
 #### sv Example
 
 Assuming that the HelloDemo app is up and running, stop the service using the following command:
-
-    sv down ~/services/HelloDemo
-
+```bash
+sv down ~/services/HelloDemo
+```
 Note that the full path to the service directory must be provided. Running `ps -ef` now indicates that only the "python hello.py" process has been terminated. The "runsv HelloDemo" service manager is still active, waiting for signals from the **sv** program:
 
     UID        PID  PPID  C STIME TTY          TIME CMD
@@ -224,9 +223,9 @@ Note that the full path to the service directory must be provided. Running `ps -
     devuser   2045  1472  0 19:58 pts/0    00:00:00 ps -ef
 
 Start the service back up using the following command:
-
-    sv up ~/services/HelloDemo
-
+```bash
+sv up ~/services/HelloDemo
+```
 Again, running `ps -ef` will show that the "python hello.py" process has been started:
 
     UID        PID  PPID  C STIME TTY          TIME CMD
