@@ -1,8 +1,8 @@
-To facilitate app development, a semi-privileged **devuser** account is available on the Z9-PE-DEVKIT when the "Custom Apps" license has been applied. Logging in with this account will take you to a Linux Bash shell prompt. (See the **[[Logging In|Logging-In]]** page for details on logging in).
+For app development, a semi-privileged **devuser** account is available on the Z9-P Series devices when the "Custom Apps" license has been applied. Logging in with this account opens a Linux Bash shell prompt. (See the **[[Logging In|Logging-In]]** page for details on logging in.)
 
-The developer environment is based on Debian Linux. In general, documentation, procedures, how-tos, etc. that apply to Debian Linux and its variants will also apply to the IPR development environment. Notable differences are listed below.
+The developer environment is based on Debian Linux. In general, documentation, procedures, How-to topics, etc. that apply to Debian Linux and its variants also apply to the IPR development environment. This document contains notable differences.
 
-The developer filesystem is a sandboxed environment distinct from the core system. It is open for read/write by the app developer using **sudo** as needed. All applications, libraries, config files, etc. should be placed within this filesystem. The purpose of notable directories is listed below.
+The developer filesystem is a sandboxed environment distinct from the core system. It is open for read/write by the app developer using **sudo** as needed. All applications, libraries, config files, etc. use this filesystem.
 
 #### Contents
 
@@ -30,7 +30,9 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 - The location for service links that support automatic app startup. (See **[[App Setup|App-Setup]]** for more information.)
 
 **/home/devuser/bin**
-- Contains optional helper scripts that bundle package installation and service setup for some common tools or platforms. They are intended to be used to jump start development, but should not be considered to be authoritative.
+- Contains optional helper scripts that bundle package installation and service setup for some common tools or platforms.
+
+**IMPORTANT:** These scripts are intended as a jump start for development, and NOT considered as authoritative.
 
 ### /home/devuser/bin Helper Scripts
 
@@ -51,8 +53,8 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 - Installs the [MySQL](https://www.mysql.com/) database engine service.
 
 **install-node-red.sh**
-- Configures the [Node-RED](https://nodered.org/) service to run at startup. (Node-RED is included in the developer environment but is not enabled by default).
-- Node-RED will be available at the default location of http://\<ip address\>:1880
+- Configures the [Node-RED](https://nodered.org/) service to run at startup. (Node-RED is included in the developer environment but is NOT enabled by default).
+- The default Node-RED location is: `http://<ip address>:1880`
 
 **install-node.sh**
 - Installs [Node.js](https://nodejs.org/en/) v6.
@@ -61,25 +63,29 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 - Installs [Node.js](https://nodejs.org/en/) v8.
 
 **install-npm-modules.sh**
-- Installs a starter pack of Node-RED modules, including serial, Modbus, dashboard, and MySQL support, among others.
+- Installs a starter pack of Node-RED modules including serial, Modbus, dashboard, and MySQL support, etc.
 
-**NOTE:** Sometimes this script will fail the first time it is run with "ENOTFOUND" errors. This is due to an issue with the "serialport" module. Should this occur, running the script a second time will resolve the issue.
+**NOTE:** This script may fail the first time it is run with "ENOTFOUND" errors. This is due to an issue with the "serialport" module. Should this occur, running the script a second time will resolve the issue.
 
 **install-openPLC**
 - Installs [Open PLC](http://www.openplcproject.com/).
 
 **setdate.sh**
-- Utility script that will ensure that the system date is set properly by contacting a network time server. (The Z9-PE does not maintain the system date through a power cycle, and must resync with a network time server after a cold boot.)
+- Utility script that ensures the system date is set properly by contacting a network time server. 
 
-NTP is configured by default within the **[[ZumLink CLI|ZumLink-CLI]]** to contact a network time server, so this script is useful only if the default behavior is disabled and you want set up NTP directly.
+**IMPORTANT:** The Z9-P/PE does NOT maintain the system date through a power cycle, and must resynchronize with a network time server after a cold boot.
+
+By default, NTP is configured in the **[[ZumLink CLI|ZumLink-CLI]]** to contact a network time server. This script is useful **only** if the default behavior is disabled and NTP must be set up directly.
 
 ### PTP directory
+**NOTE:** "PTP" refers to the [Picture Transfer Protocol](https://en.wikipedia.org/wiki/Picture_Transfer_Protocol) upon which file transfer functionality is based.
 
 **/ptp**
 - This is the directory that the user sees as the "ZumLink-##########" PTP device when connected to a computer via a USB cable.
-- Is is also the location that files are uploaded to via the "File Upload" tab in the website, and the location of files displayed in the "User Data - Drag and Drop Files" tab of the website.
-- See **[[Transfer Files|Transfer-Files]]** for more information on using this directory to upload or download files to the unit.
-- Files placed in here with extensions recognized by the device will be automatically be processed. These file extensions are:
+- Files uploaded using the "File Upload" tab in the website appear in this directory.
+- Files in this directory are displayed in the "User Data - Drag and Drop Files" tab of the website.
+- See **[[Transfer Files|Transfer-Files]]** for more information on using this directory to upload or download files to the Z9-P/PE.
+- Files placed here with extensions recognized by the Z9-P/PE are automatically be processed. These file extensions are:
 
 | **Extension**  | **File Type**                    |
 | -------------- | -------------------------------- |
@@ -87,7 +93,9 @@ NTP is configured by default within the **[[ZumLink CLI|ZumLink-CLI]]** to conta
 | .cfg; .cfg.txt | Configuration changes            |
 | .fcf; .fcf.txt | Radio module firmware updates    |
 
-The purpose of the individual files is discussed in more detail in the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
+**NOTE:** Some versions of Windows have PTP drivers that do not recognize the the ".pkg", ".cfg", and ".fcf" extensions. Appending ".txt" to the filename will work around this issue and allow Windows to transfer the file to the Z9-P/PE.
+
+See detailed information about the individual files in the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
 
 ### PTP directory Files
 
@@ -98,7 +106,7 @@ The purpose of the individual files is discussed in more detail in the [ZumLink 
 - Shows the state of all configurable parameters of the device.
 
 **/ptp/fw_upgrade_result.txt**
-- Shows the status of a device firmware upgrade, if one has occurred.
+- Shows the status of a device firmware upgrade if one has occurred.
 
 **/ptp/help.txt**
 - Describes CLI commands and configurable parameters of the device.
@@ -107,7 +115,7 @@ The purpose of the individual files is discussed in more detail in the [ZumLink 
 - A YAML-formatted definition of configurable parameters for use by management applications.
 
 **/ptp/result.txt**
-- If present, Contains the results of any configuration changes made by copying a .cfg or .cfg.txt file into the **ptp** directory.
+- If present, contains the results of any configuration changes made by copying a .cfg or .cfg.txt file into the **ptp** directory.
 
 **/ptp/sys_info.txt**
 - Contains device identity properties.
@@ -117,14 +125,21 @@ The purpose of the individual files is discussed in more detail in the [ZumLink 
 
 If logged in as "devuser", you can access **[[ZumLink CLI|ZumLink-CLI]]** functionality in two ways.
 
-**1.** Execute the **cliBridge** command with NO arguments. This will launch the interactive ZumLink CLI, providing behavior identical to logging in directly as **admin**:
+- [Execute the **cliBridge** Command with NO Arguments](#execute-the-clibridge-command-with-no-arguments)
+- [Execute the **cliBridge** Command with a CLI Argument](#execute-the-clibridge-command-with-a-cli-argument)
 
+#### Execute the **cliBridge** Command with NO Arguments
+* This launches the interactive ZumLink CLI, providing behavior identical to logging in directly as **admin**:
+```bash
     devuser@freewave-ib:~$ cliBridge
     FreeWave Shell
     >
+```
+#### Execute the **cliBridge** Command with a CLI Argument
 
-**2.** Execute the **cliBridge** command with a CLI argument, for example "**cliBridge txPower**". This will execute the CLI command, print the results to stdout, and return to the Bash shell:
-
+* Example: `cliBridge txPower`
+* This executes the CLI command, prints the results to stdout, and returns to the Bash shell:
+```bash
     devuser@freewave-ib:~$ cliBridge txPower
     FreeWave Shell
     >txPower
@@ -132,8 +147,8 @@ If logged in as "devuser", you can access **[[ZumLink CLI|ZumLink-CLI]]** functi
     RESULT:0:OK
     >exit
     devuser@freewave-ib:~$
-
-**NOTE:** The ZumLink CLI is not case-sensitive (unlike the Linux Bash shell)
+```
+**NOTE:** The ZumLink CLI is NOT case-sensitive.
 
 To return to the Linux Bash shell from the CLI, use the **exit** command:
 
@@ -145,8 +160,8 @@ To return to the Linux Bash shell from the CLI, use the **exit** command:
 
 ### Programmatically Accessing the ZumLink CLI
 
-Using the **cliBridge** command with an argument as described above provides a programmatic interface with the ZumLink CLI. By programmatically issuing commands and parsing the results, developers can interact with built-in functionality.
+Using the **cliBridge** command with an argument as described in [Manually Accessing the ZumLink CLI](#manually-accessing-the-zumlink-cli) provides a programmatic interface with the ZumLink CLI. By programmatically issuing commands and parsing the results, developers can interact with built-in functionality.
 
-An simple program demonstrating this capability is available in the [CLI Bridge Example](https://github.com/FreeWaveTechnologies/zumlink-ipr-sdk/tree/master/samples/cliBridge) in the repository.
+A simple program demonstrating this capability is available in the [CLI Bridge Example](https://github.com/FreeWaveTechnologies/zumlink-ipr-sdk/tree/master/samples/cliBridge) in the repository.
 
 
