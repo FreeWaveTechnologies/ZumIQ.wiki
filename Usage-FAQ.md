@@ -1,11 +1,11 @@
-This document contains frequently asked questions about using the ZumLink IPR development environment.
+This document contains frequently asked questions about using the ZumIQ development environment.
 
 #### Contents
 
 * [How do I get to the Linux shell if I log in as "admin"?](#how-do-i-get-to-the-linux-shell-if-i-log-in-as-admin)
 * [Why is my unit refusing serial connections after I disconnect and reconnect a few times?](#why-is-my-unit-refusing-serial-connections-after-i-disconnect-and-reconnect-a-few-times)
-* [Why can I copy a file larger than 1GB onto the unit, but I can't create one larger than 1GB from the unit?](#why-can-i-copy-a-file-larger-than-1gb-onto-the-unit-but-i-can-t-create-one-larger-than-1gb-from-the-unit)
-* [I used **passwordRestoreDefaults** to reset my password, but I still can't log in](#i-used-passwordrestoredefaults-to-reset-my-password-but-i-still-can-t-log-in)
+* [Why can I copy a file larger than 1GB onto the unit, but I can't create one larger than 1GB from the unit?](#why-can-i-copy-a-file-larger-than-1gb-onto-the-unit-but-i-cant-create-one-larger-than-1gb-from-the-unit)
+* [I used **passwordRestoreDefaults** to reset my password, but I still can't log in](#i-used-passwordrestoredefaults-to-reset-my-password-but-i-still-cant-log-in)
 * [Why does the CLI show me logged in as admin when I enter it using cliBridge from the devuser account?](#why-does-the-cli-show-me-logged-in-as-admin-when-i-enter-it-using-clibridge-from-the-devuser-account)
 * [Serial communication using Com2 works, but not using Com1 with the same settings](#serial-communication-using-com2-works-but-not-using-com1-with-the-same-settings)
 * [**pip** install fails with "No space left on device"](#pip-install-fails-with-no-space-left-on-device)
@@ -18,11 +18,11 @@ If you log in to the unit as "devuser", you will start in the Linux Bash shell. 
 
 However, if you log in as "admin", you will be taken directly to the CLI. You can type **exit** again from the CLI, but you'll be dropped back into the device login prompt. Furthermore, even if you elevate your user account from within the CLI (using the CLI's **login** command), you still won't be able to exit out of the CLI into the Linux shell. There is no way to get from the CLI to the Linux shell if you initially logged into the unit as "admin", by design. 
 
-Basically, if you want access to the Linux shell, you must log in to the unit as **devuser**.
+Basically, if you want access to the Linux shell, you must log in to the device as **devuser**.
 
 ### Why is my unit refusing serial connections after I disconnect and reconnect a few times?
 
-This is a limitation of the underlying Debian Linux system. Basically, the **sysvinit** process will throttle connections if too many logins are attempted in a short period of time. The default is 10 logins within 2 minutes. If you get locked out of serial logins, wait at least two minutes before attempting to connect again.
+This is a limitation of the underlying Debian Linux system. Connection attempts are throttled if too many logins are attempted in a short period of time. The default is 10 logins within 2 minutes. If you get locked out of serial logins, wait at least two minutes before attempting to connect again.
 
 ### Why can I copy a file larger than 1GB onto the unit, but I can't create one larger than 1GB from the unit?
 
@@ -34,7 +34,7 @@ After executing the **passwordRestoreDefaults** command, you must reboot the uni
 
 ### Why does the CLI show me logged in as admin when I enter it using cliBridge from the devuser account?
 
-The CLI is always entered under the "admin" account, regardless of what account was used to log in to the unit initially. To change users once logged in to the CLI, execute the **password** command, however at this time there is no difference in CLI functionality when logged in as "devuser" versus "admin".
+The CLI is always entered under the "admin" account, regardless of what account was used to log in to the device initially. To change users once logged in to the CLI, execute the **password** command, however at this time there is no difference in CLI functionality when logged in as "devuser" versus "admin".
 
 ### Serial communication using Com2 works, but not using Com1 with the same settings
 
@@ -43,9 +43,9 @@ Com1 does not support hardware flow control. If you're using the CLI or website 
 ### pip install fails with "No space left on device"
 
 By default, **pip** uses */tmp* if if needs to build any dependencies, however that partition is only 32MB in size. To work around this, you can direct **pip** to use a different location in the main partition (which has ~1.1GB free on a clean install) for builds:
-
+```bash
     mkdir /home/devuser/tmp
     pip install <module> -b /home/devuser/tmp
-
+```
 
 
