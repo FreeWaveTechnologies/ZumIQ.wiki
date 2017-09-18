@@ -1,24 +1,24 @@
-The **ZumLink IPR** is a development platform that combines the power of a FreeWave ZumLink Z9-PE radio with Linux-based programmability.
+**ZumIQ** is a development platform that combines the power of a FreeWave ZumLink Z9-P Series radio with Linux-based programmability.
 
-This wiki and associated sample code are intended to provide an introduction to the programmability of the ZumLink IPR platform. Details about the ZumLink platform and radio functionality are in the [More Information](#more-information) section.
+This wiki and associated sample code are intended to provide an introduction to the programmability of the ZumIQ platform. Details about ZumLink Z9-P Series products are in the [More Information](#more-information) section.
 
 ### Features
 
 * **[[ZumLink CLI|ZumLink-CLI]]** - Overview of the device configuration and management command line interface.
-* **[[Linux Environment|Linux Environment]]** - Overview of the IPR developer environment and filesystem.
+* **[[Linux Environment|Linux Environment]]** - Overview of the developer environment and filesystem.
 * **[[Website|Website]]** - Overview of the device configuration and management website.
 * **[[App Setup|App-Setup]]** - Describes how to get apps up and running on the device.
 
 ### Procedures
 
 * **[[Logging In|Logging-In]]** - How to login to the ZumLink CLI and Linux environment.
-* **[[Transfer Files|Transfer-Files]]** - Transfer files to/from the Z9-PE development environment.
+* **[[Transfer Files|Transfer-Files]]** - Transfer files to/from the ZumIQ development environment.
 * **[[Firmware Upgrade|Firmware-Upgrade]]** - Firmware upgrade procedure.
 
 ### Reference
 
 * **[[Usage FAQ|Usage-FAQ]]** - Frequently-asked questions about development environment usage.
-* **[[Known Issues|Known-Issues]]** - Known issues of the IPR radio and development platform.
+* **[[Known Issues|Known-Issues]]** - Known issues of the ZumIQ development environment.
 * **[[Default Packages|Default-Packages]]** - All included software packages.
 
 ## More Information
