@@ -63,6 +63,8 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 **install-npm-modules.sh**
 - Installs a starter pack of Node-RED modules, including serial, Modbus, dashboard, and MySQL support, among others.
 
+**NOTE:** Sometimes this script will fail the first time it is run with "ENOTFOUND" errors. This is due to an issue with the "serialport" module. Should this occur, running the script a second time will resolve the issue.
+
 **install-openPLC**
 - Installs [Open PLC](http://www.openplcproject.com/).
 
