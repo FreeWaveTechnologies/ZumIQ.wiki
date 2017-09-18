@@ -1,29 +1,29 @@
 All ZumLink Z9-P Series products support a CLI (command-line interface) for configuration and management of the device. This section covers CLI usage common for app development tasks. 
 
 * See the **[[Logging In|Logging-In]]** procedure to access the CLI.
-* See the the [ZumLink Z9-P/Z9-PE User Manual]( http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for information about general CLI use and a list of all configurable settings.
+* See the the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for information about general CLI use and a list of all configurable settings.
 
 #### Contents
 
 * **System Commands**
-    - [Getting Help](#system-commands_getting-help)
-    - [CLI Organization](#system-commands_cli-organization)
-    - [Seeing All Settings](#system-commands_seeing-all-settings)
-    - [Dump Format](#system-commands_dump-format)
-    - [Settings Layout](#system-commands_settings-layout)
+    - [Getting Help](#getting-help)
+    - [CLI Organization](#cli-organization)
+    - [Seeing All Settings](#seeing-all-settings)
+    - [Dump Format](#dump-format)
+    - [Settings Layout](#settings-layout)
 * **Configuration Commands**
-    - [Rebooting the Radio](#configuration-commands_rebooting-the-radio)
-    - [Setting Factory Defaults](#configuration-commands_setting-factory-defaults)
-    - [Saving Configuration Changes](#configuration-commands_saving-configuration-changes)
+    - [Rebooting the Radio](#rebooting-the-radio)
+    - [Setting Factory Defaults](#setting-factory-defaults)
+    - [Saving Configuration Changes](#saving-configuration-changes)
 * **Developer Environment Commands**
-    - [Resetting the Linux File System](#developer-environment-commands_resetting-the-linux-file-system)
+    - [Resetting the Linux File System](#resetting-the-linux-file-system)
 * **Key Settings**
-    - [SystemInfo Page](#key-settings_systeminfo-page)
-    - [COM1 and COM2 Pages](#key-settings_com1-and-com2-pages)
-    - [Network Page](#key-settings_network-page)
-    - [NTP Page](#key-settings_ntp-page)
-    - [Security Page](#key-settings_security-page)
-    - [Services Page](#key-settings_services-page)
+    - [SystemInfo Page](#systeminfo-page)
+    - [COM1 and COM2 Pages](#com1-and-com2-pages)
+    - [Network Page](#network-page)
+    - [NTP Page](#ntp-page)
+    - [Security Page](#security-page)
+    - [Services Page](#services-page)
 
 -------------------------------------------------------------------------------
 
@@ -381,16 +381,16 @@ RESULT:0:OK
 
 ## Key Settings
 
-See the [ZumLink Z9-P/Z9-PE User Manual] (http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for a comprehensive list of all Z9-P/PE settings and commands
+See the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for a comprehensive list of all Z9-P/PE settings and commands
 
 Setting most relevant for app development are listed in these pages:
 
-- [SystemInfo Page](#key-settings_systeminfo-page)
-- [COM1 and COM2 Pages](#key-settings_com1-and-com2-pages)
-- [Network Page](#key-settings_network-page)
-- [NTP Page](#key-settings_ntp-page)
-- [Security Page](#key-settings_security-page)
-- [Services Page](#key-settings_services-page)
+- [SystemInfo Page](#systeminfo-page)
+- [COM1 and COM2 Pages](#com1-and-com2-pages)
+- [Network Page](#network-page)
+- [NTP Page](#ntp-page)
+- [Security Page](#security-page)
+- [Services Page](#services-page)
 
 ### SystemInfo Page
 
