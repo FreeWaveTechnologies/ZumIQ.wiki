@@ -127,7 +127,7 @@ The general form of the API usage is as follows:
 
 ### Examples
 
-See the [**Web CLI Example**](https://github.com/FreeWaveTechnologies/zumlink-ipr-sdk/tree/master/samples/webcli) for sample code.
+See the [**Web CLI Example**](https://github.com/FreeWaveTechnologies/ZumIQ/tree/master/samples/webcli) for sample code.
 
 **NOTE:** The IP address in the examples vary. Be sure to use the IP address of the specific unit you want to communicate with.
 

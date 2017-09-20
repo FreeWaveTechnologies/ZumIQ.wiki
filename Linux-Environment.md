@@ -162,6 +162,6 @@ To return to the Linux Bash shell from the CLI, use the **exit** command:
 
 Using the **cliBridge** command with an argument as described in [Manually Accessing the ZumLink CLI](#manually-accessing-the-zumlink-cli) provides a programmatic interface with the ZumLink CLI. By programmatically issuing commands and parsing the results, developers can interact with built-in functionality.
 
-A simple program demonstrating this capability is available in the [CLI Bridge Example](https://github.com/FreeWaveTechnologies/zumlink-ipr-sdk/tree/master/samples/cliBridge) in the repository.
+A simple program demonstrating this capability is available in the [CLI Bridge Example](https://github.com/FreeWaveTechnologies/ZumIQ/tree/master/samples/cliBridge) in the repository.
 
 

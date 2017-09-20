@@ -14,7 +14,7 @@ Note that while this procedure uses the pre-installed "**[runit](http://smarden.
 
 ### Hello World Examples
 
-This repository contains a number of [Hello World](https://github.com/FreeWaveTechnologies/zumlink-ipr-sdk/tree/master/samples/helloworld) examples for a variety of programming languages and platforms. Each of these shell scripts creates a simple "Hello World" web app, following the procedure documented below.
+This repository contains a number of [Hello World](https://github.com/FreeWaveTechnologies/ZumIQ/tree/master/samples/helloworld) examples for a variety of programming languages and platforms. Each of these shell scripts creates a simple "Hello World" web app, following the procedure documented below.
 
 Current examples are given for:
 
