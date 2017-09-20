@@ -2,6 +2,8 @@
 
 This wiki and associated sample code are intended to provide an introduction to the programmability of the ZumIQ platform. Details about ZumLink Z9-P Series products are in the [More Information](#more-information) section.
 
+This wiki references capabilities of firmware version **1.0.6.0** (FWT1060TB.68).
+
 ### Features
 
 * **[[ZumLink CLI|ZumLink-CLI]]** - Overview of the device configuration and management command line interface.
