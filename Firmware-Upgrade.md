@@ -1,10 +1,10 @@
-This is the basic procedure to upgrade firmware on a ZumIQ-enabled Z9-P Series device. It assumes that your device is already licensed for ZumIQ functionality. If you have a ZumLink Z9-P Series device that does not have a ZumIQ license, contact [FreeWave Technical Support](http://support.freewave.com/) for assistance.
+This is the basic procedure to upgrade firmware on a ZumIQ-enabled Z9-P Series device. It assumes that your device is already licensed for ZumIQ functionality. 
 
 **WARNING:** DO NOT downgrade to non-ZumIQ capable versions of ZumLink firmware (1.0.3.x, 1.0.4.x). Doing so could render the device non-functional. See **[[Known Issues|Known-Issues]]** for more information.
 
-### 1) Download firmware
+### 1) Obtain firmware
 
-The latest firmware is available on the [Firmware](http://support.freewave.com/article-categories/firmware/) page of the FreeWave website.
+At this time, ZumIQ is only available with factory-installed firmware. If you have a ZumLink Z9-P Series device that does not have a ZumIQ license or firmware and are interested in obtaining ZumIQ functionality, contact [FreeWave Technical Support](http://support.freewave.com/) for assistance.
 
 ### 2) Load base firmware package
 
