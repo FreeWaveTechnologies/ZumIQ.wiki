@@ -55,6 +55,7 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 **install-node-red.sh**
 - Configures the [Node-RED](https://nodered.org/) service to run at startup. (Node-RED is included in the developer environment but is NOT enabled by default).
 - The default Node-RED location is: `http://<ip address>:1880`
+- **IMPORTANT:** There is a known issue when running the default installation of Node-RED on slow or high-latency radio networks. See [Node-RED website timeout on slow networks](https://github.com/FreeWaveTechnologies/ZumIQ/wiki/Known-Issues#node-red-website-timeout-on-slow-networks) on the Known Issues page for more information.
 
 **install-node.sh**
 - Installs [Node.js](https://nodejs.org/en/) v6.
@@ -68,7 +69,7 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 **NOTE:** This script may fail the first time it is run with "ENOTFOUND" errors. This is due to an issue with the "serialport" module. Should this occur, running the script a second time will resolve the issue.
 
 **install-openPLC**
-- Installs [Open PLC](http://www.openplcproject.com/).
+- **EXPERIMENTAL** Attempts to install [Open PLC](http://www.openplcproject.com/) but is dependent upon the underlying OpenPLC code. **NOT FOR PRODUCTION USE**.
 
 **setdate.sh**
 - Utility script that ensures the system date is set properly by contacting a network time server. 
