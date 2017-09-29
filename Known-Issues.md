@@ -7,6 +7,7 @@ This document contains known issues of Z9-P Series devices and the ZumIQ and dev
 * [Security page settings require a reboot to take effect](#security-page-settings-require-a-reboot-to-take-effect)
 * [RSA (SSH) id changes on firmware upgrade/downgrade](#rsa-ssh-id-changes-on-firmware-upgradedowngrade)
 * [Reboot required after applying a license file](#reboot-required-after-applying-a-license-file)
+* [Node-RED website timeout on slow networks](#node-red-website-timeout-on-slow-networks)
 
 ### Downgrade to earlier versions of ZumLink firmware is not supported
 
@@ -29,3 +30,9 @@ The RSA id will change whenever the main firmware is upgraded or downgraded. Thi
 ### Reboot required after applying a license file
 
 If you apply a license file to a ZumLink IPR radio (using one of the upload methods listed in **[[Transfer Files|Transfer-Files]]**), a reboot is required for the licensed features to be activated, even if "systemInfo.license" indicates that the license is present. Either powercycle the unit or issue the `reset now` command in the ZumLink CLI.
+
+### Node-RED website timeout on slow networks
+
+There is a issue in Node.js v8 that can cause the Node-RED website to timeout when accessed on slow or high-latency networks. This can be worked around by replacing Node.js v8 with Node.js v7 using the [install-node7.sh](https://github.com/FreeWaveTechnologies/ZumIQ/edit/1.0.6.0/troubleshooting/install-node7.sh) script. This script can be run before or after installing Node-RED (using */home/devuser/bin/install-node-red.sh*), and will change the default Node.js instance for the entire ZumIQ Linux environment.
+
+Note that even with this fix, the Node-RED website may still take several minutes to load the first time (up to 5 minutes on a 115,200 kbps network with compression turned on). Once loaded, subsequent reloads will take significantly less time, since most of the JavaScript files comprising the Node-RED website will be cached in the browser.
