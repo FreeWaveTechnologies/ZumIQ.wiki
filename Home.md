@@ -25,7 +25,8 @@ This wiki references capabilities of firmware version **1.0.6.0** (FWT1060TB.68)
 
 ## More Information
 
-* [ZumLink IPR Product Page](http://www.freewave.com/products/zumlink-ipr-iiot-programmable-radio/)
+* [ZumIQ Product Page](http://www.freewave.com/products/zumiq/)
 * [ZumLink 900 Series Product Page](http://www.freewave.com/products/zumlink-900-series/)
 * [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/)
+* [FreeWwave Technologies YouTube Channel](https://www.youtube.com/channel/UC1e5rO5ZytgOgpAd1q8GVEA)
 * [FreeWave Technologies Website](http://www.freewave.com)

@@ -29,7 +29,7 @@ The RSA id will change whenever the main firmware is upgraded or downgraded. Thi
 
 ### Reboot required after applying a license file
 
-If you apply a license file to a ZumLink IPR radio (using one of the upload methods listed in **[[Transfer Files|Transfer-Files]]**), a reboot is required for the licensed features to be activated, even if "systemInfo.license" indicates that the license is present. Either powercycle the unit or issue the `reset now` command in the ZumLink CLI.
+If you apply a license file to a ZumLink Z9-P Series radio (using one of the upload methods listed in **[[Transfer Files|Transfer-Files]]**), a reboot is required for the licensed features to be activated, even if "systemInfo.license" indicates that the license is present. Either powercycle the unit or issue the `reset now` command in the ZumLink CLI.
 
 ### Node-RED website timeout on slow networks
 
