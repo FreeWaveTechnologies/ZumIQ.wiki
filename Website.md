@@ -35,11 +35,11 @@ This page allows a user to upload a file to the */ptp* directory.
 
 **NOTE:** Files with specific recognized extensions will be processed automatically and do not appear in the directory. This includes configuration and firmware files, which are automatically applied (and may reboot the radio).
 
-| **Extension**    | **File Type**                    |
-| ---------------- | -------------------------------- |
-| *.pkg; .pkg.txt* | Interface board firmware updates |
-| *.cfg; .cfg.txt* | Configuration changes            |
-| *.fcf; .fcf.txt* | Radio module firmware updates    |
+**Extension**    | **File Type**
+---------------- | --------------------------------
+*.pkg; .pkg.txt* | Interface board firmware updates
+*.cfg; .cfg.txt* | Configuration changes
+*.fcf; .fcf.txt* | Radio module firmware updates
 
 <img src="images/ZLwebpic3.png" />
 

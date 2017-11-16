@@ -120,26 +120,26 @@ Results in:
 
 #### Page Descriptions
 
-| **Page**             | **Description**
-| -------------------- | ----------------------------------------------------------------|
-| Com1                 | Configuration of COM1 serial port                               |
-| Com2                 | Configuration of COM2 serial port                               |
-| config               | Commands to manage configuration                                |
-| dataPath             | Configuration of how data is handled                            |
-| date                 | Contains assorted date and time parameters                      |
-| encryption           | Configuration of radio encryption parameters                    |
-| license              | Configuration of license settings                               |
-| localDiagnostics     | Read-only local diagnostics information                         |
-| network              | Configuration of Ethernet port and other network settings       |
-| networkStats         | Read-only network statistics                                    |
-| ntp                  | Configuration of Network Time Protocol settings                 |
-| radioSettings        | Configuration of the radio module                               |
-| radioSettingsHelpers | Gives feedback on validity of radio settings                    |
-| security             | Configuration of miscellaneous security settings                |
-| services             | Configuration of miscellaneous services                         |
-| snmp                 | Configuration of SNMP security settings                         |
-| system               | System-level commands                                           |
-| systemInfo           | Mostly read-only device description and identification settings |
+**Page**             | **Description**
+-------------------- | ----------------------------------------------------------------
+Com1                 | Configuration of COM1 serial port
+Com2                 | Configuration of COM2 serial port
+config               | Commands to manage configuration
+dataPath             | Configuration of how data is handled
+date                 | Contains assorted date and time parameters
+encryption           | Configuration of radio encryption parameters
+license              | Configuration of license settings
+localDiagnostics     | Read-only local diagnostics information
+network              | Configuration of Ethernet port and other network settings
+networkStats         | Read-only network statistics
+ntp                  | Configuration of Network Time Protocol settings
+radioSettings        | Configuration of the radio module
+radioSettingsHelpers | Gives feedback on validity of radio settings
+security             | Configuration of miscellaneous security settings
+services             | Configuration of miscellaneous services
+snmp                 | Configuration of SNMP security settings
+system               | System-level commands
+systemInfo           | Mostly read-only device description and identification settings
 
 
 ### Seeing All Settings
@@ -279,18 +279,18 @@ The general form is:
 
 
 
-| **Metadata Type** | **Description** |
-|-------------------|-----------------|
-| default           | The default value of this setting. |
-| description       | A detailed description of the setting. |
-| max               | The maximum allowable value. |
-| min               | The minimum allowable value. |
-| modbus            | The Modbus register holding the value of the setting. |
-| options           | A dictionary of discrete options for multiple-choice settings. When read, the name of the option will be returned, but the option can be set either by its name or its numeric value. |
-| size              | The size of text field in characters. |
-| tags              | A collection of tags indicating the scope of this setting. |
-| title             | A short description of the setting. |
-| type              | Internal data type representing this setting. Settings of type "execute" are commands that do some additional internal processing that may or may not return a value. |
+**Metadata Type** | **Description** 
+----------------- | ---------------
+default           | The default value of this setting.
+description       | A detailed description of the setting.
+max               | The maximum allowable value.
+min               | The minimum allowable value.
+modbus            | The Modbus register holding the value of the setting.
+options           | A dictionary of discrete options for multiple-choice settings. When read, the name of the option will be returned, but the option can be set either by its name or its numeric value.
+size              | The size of text field in characters.
+tags              | A collection of tags indicating the scope of this setting.
+title             | A short description of the setting.
+type              | Internal data type representing this setting. Settings of type "execute" are commands that do some additional internal processing that may or may not return a value.
 
 
 ## Configuration Commands

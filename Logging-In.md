@@ -6,10 +6,10 @@ There are three different ways to login to the ZumIQ-enabled Z9-P Series device:
 
 When logging in via Serial or SSH connections, the choice of user name will determine the shell that you have access to:
 
-**User Name** | **Default Password** | **Account Type**     | **Shell**                                                      
+**User Name** | **Default Password** | **Account Type**     | **Shell**
 ------------- | -------------------- | -------------------- | ---------
-admin         | admin                | Device Administrator | **[[ZumLink CLI]]**                                
-devuser       | devuser              | App Developer        | **[[Linux Environment]]**     
+admin         | admin                | Device Administrator | **[[ZumLink CLI]]**
+devuser       | devuser              | App Developer        | **[[Linux Environment]]**
         
 **NOTE:** The "devuser" account has all the privileges of the "admin" account.
 

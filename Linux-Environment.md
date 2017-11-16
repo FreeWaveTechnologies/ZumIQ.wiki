@@ -88,11 +88,11 @@ By default, NTP is configured in the **[[ZumLink CLI]]** to contact a network ti
 - See **[[Transfer Files|Transfer-Files]]** for more information on using this directory to upload or download files to the Z9-P/PE.
 - Files placed here with extensions recognized by the Z9-P/PE are automatically be processed. These file extensions are:
 
-| **Extension**  | **File Type**                    |
-| -------------- | -------------------------------- |
-| .pkg; .pkg.txt | Interface board firmware updates |
-| .cfg; .cfg.txt | Configuration changes            |
-| .fcf; .fcf.txt | Radio module firmware updates    |
+**Extension**  | **File Type**
+-------------- | --------------------------------
+.pkg; .pkg.txt | Interface board firmware updates
+.cfg; .cfg.txt | Configuration changes
+.fcf; .fcf.txt | Radio module firmware updates
 
 **NOTE:** Some versions of Windows have PTP drivers that do not recognize the the ".pkg", ".cfg", and ".fcf" extensions. Appending ".txt" to the filename will work around this issue and allow Windows to transfer the file to the Z9-P/PE.
 
