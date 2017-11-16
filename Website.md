@@ -50,8 +50,8 @@ This page allows the user to explore settings organized by the device page. The 
 **NOTE:** The values on the System Info page are read-only. To change settings, you must use one of the following methods:
 
 * [[Drag-and-Drop|Transfer-Files#upload-via-ptp-drag-and-drop-interface]] a config file onto the device folder in File Explorer.
-* Use the **[[ZumLink CLI|ZumLink-CLI]]** via a [[serial connection|Logging-In#serial-connection]] through the USB port.
-* Use the **[[ZumLink CLI|ZumLink-CLI]]** via an [[SSH connection|Logging-In#ssh-connection]] over the network.
+* Use the **[[ZumLink CLI]]** via a [[serial connection|Logging-In#serial-connection]] through the USB port.
+* Use the **[[ZumLink CLI]]** via an [[SSH connection|Logging-In#ssh-connection]] over the network.
 * Use [Configuration Mode](#configuration-mode). 
 * Use the [Web CLI](#web-cli).
 
@@ -120,7 +120,7 @@ The general form of the API usage is as follows:
 ```
     http://<IP Address>/cli/<CLI Command>
 ```
-* The CLI Command after "http://<IP Address/cli/" is identical to a command one would type in at the **[[ZumLink CLI|ZumLink-CLI]]** prompt.
+* The CLI Command after "http://<IP Address/cli/" is identical to a command one would type in at the **[[ZumLink CLI]]** prompt.
 * The response will be in JSON format (See **dumpFormat Json** on the **[[ZumLink CLI - Dump Format|ZumLink-CLI#dump-format]]** page)
 
 **NOTE:** You will need to authenticate with the web server using basic authentication to get access to the Web CLI. All web access uses GET methods, even those used to change device state.

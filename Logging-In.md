@@ -8,8 +8,8 @@ When logging in via Serial or SSH connections, the choice of user name will dete
 
 **User Name** | **Default Password** | **Account Type**     | **Shell**                                                      
 ------------- | -------------------- | -------------------- | ---------
-admin         | admin                | Device Administrator | **[[ZumLink CLI|ZumLink-CLI]]**                                
-devuser       | devuser              | App Developer        | **[[Linux Environment|Linux-Environment]]**     
+admin         | admin                | Device Administrator | **[[ZumLink CLI]]**                                
+devuser       | devuser              | App Developer        | **[[Linux Environment]]**     
         
 **NOTE:** The "devuser" account has all the privileges of the "admin" account.
 
@@ -29,7 +29,7 @@ Parity        | None
 Stop Bits     | 1
 Flow Control  | None
 
-**3.** Login with the user name "**devuser**" to enter the **[[Linux Environment|Linux-Environment]]** Bash shell, or login with the user name "**admin**" to enter the **[[ZumLink CLI|ZumLink-CLI]]**.
+**3.** Login with the user name "**devuser**" to enter the **[[Linux Environment]]** Bash shell, or login with the user name "**admin**" to enter the **[[ZumLink CLI]]**.
 
 
 ### SSH Connection
@@ -54,7 +54,7 @@ To use the SSH connection, use an SSH terminal application. [Tera Term](http://t
         Minimum = 0ms, Maximum = 0ms, Average = 0ms
     C:\demo>    
 ```
-**3.** Login with the user name "**devuser**" to enter the **[[Linux Environment|Linux-Environment]]** Bash shell, or login with the user name "**admin**" to enter the **[[ZumLink CLI|ZumLink-CLI]]**.  If using the **ssh** command line program, the syntax is as follows:
+**3.** Login with the user name "**devuser**" to enter the **[[Linux Environment]]** Bash shell, or login with the user name "**admin**" to enter the **[[ZumLink CLI]]**.  If using the **ssh** command line program, the syntax is as follows:
 ```powershell
     C:\demo> ssh devuser@192.168.111.100
     devuser@192.168.111.100's password:
@@ -65,7 +65,7 @@ To use the SSH connection, use an SSH terminal application. [Tera Term](http://t
 
 Each ZumLink Z9-P Series devices includes a configuration and management website. To reach it, navigate to `http://<device-ip-address>` in a web browser.
 
-The details are covered in the **[[Website|Website]]** page.
+The details are covered in the **[[Website]]** page.
 
 
 

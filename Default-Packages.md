@@ -1,9 +1,9 @@
-The following packages are installed in the ZumIQ **[[Linux Environment|Linux-Environment]]** by default.
+The following packages are installed in the ZumIQ **[[Linux Environment]]** by default.
 
 The list of currently-installed packages can be found by executing the following command at the Linux Bash prompt:
-
-    sudo apt list --installed
-
+```bash
+sudo apt list --installed
+```
 ## FWT1060TB.68 Default Packages
 
     acl/now 2.2.52-2 armhf [installed,local]

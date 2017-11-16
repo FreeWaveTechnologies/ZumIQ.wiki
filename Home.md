@@ -6,22 +6,22 @@ This wiki references capabilities of firmware version **1.0.6.0** (FWT1060TB.68)
 
 ### Features
 
-* **[[ZumLink CLI|ZumLink-CLI]]** - Overview of the device configuration and management command line interface.
-* **[[Linux Environment|Linux Environment]]** - Overview of the developer environment and filesystem.
-* **[[Website|Website]]** - Overview of the device configuration and management website.
-* **[[App Setup|App-Setup]]** - Describes how to get apps up and running on the device.
+* **[[ZumLink CLI]]** - Overview of the device configuration and management command line interface.
+* **[[Linux Environment]]** - Overview of the developer environment and filesystem.
+* **[[Website]]** - Overview of the device configuration and management website.
+* **[[App Setup]]** - Describes how to get apps up and running on the device.
 
 ### Procedures
 
-* **[[Logging In|Logging-In]]** - How to login to the ZumLink CLI and Linux environment.
-* **[[Transfer Files|Transfer-Files]]** - Transfer files to/from the ZumIQ development environment.
-* **[[Firmware Upgrade|Firmware-Upgrade]]** - Firmware upgrade procedure.
+* **[[Logging In]]** - How to login to the ZumLink CLI and Linux environment.
+* **[[Transfer Files]]** - Transfer files to/from the ZumIQ development environment.
+* **[[Firmware Upgrade]]** - Firmware upgrade procedure.
 
 ### Reference
 
-* **[[Usage FAQ|Usage-FAQ]]** - Frequently-asked questions about development environment usage.
-* **[[Known Issues|Known-Issues]]** - Known issues of the ZumIQ development environment.
-* **[[Default Packages|Default-Packages]]** - All included software packages.
+* **[[Usage FAQ]]** - Frequently-asked questions about development environment usage.
+* **[[Known Issues]]** - Known issues of the ZumIQ development environment.
+* **[[Default Packages]]** - All included software packages.
 
 ## More Information
 
