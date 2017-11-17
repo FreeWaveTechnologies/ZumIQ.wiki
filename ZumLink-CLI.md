@@ -346,38 +346,14 @@ Execute the **save now** command to save changes to flash, so that the changes a
 
 ### Resetting the Linux File System
 
-To completely reset the Linux File System to a pristine state, the **rteReset** command is used. ("rte" is the abbreviation for Runtime Environment). This provides a factory default version useful for development and testing, with the exception of the */ptp* directory, which is not affected.
+To completely reset the Linux File System to a pristine state, the same procedure to activate ZumIQ can be used.
 
-**WARNING:** Back up all files or data prior to resetting the developer environment.
-
- The */ptp* directory can be used to back up files on the device since it is preserved between resets. All other directories off of "/" are wiped out and reset. 
+**WARNING:** This will erase all files in the Linux file system EXCEPT the */ptp* directory, which can be used to back up any critical files on the unit itself. All other directories off of "/" are wiped out and reset. 
  
 **FreeWave Recommends:** Create a single **tar** file for storage in the */ptp* directory to minimize interference with ZumLink system files.
 
-1. Execute **rteReset Hard** to stage the reset
-2. Execute **reset now** to reboot the radio and restore a pristine copy of the developer Linux filesystem:
+Once any files are backed up, follow the procedure described in **[[Activating ZumIQ]]** to reset the Linux file system.
 
-```
->rteReset Hard
-rteReset=Runtime environment hard reset scheduled for next boot.
-RESULT:0:OK
->
->reset now
-
-The system is going down for reboot NOW!(console) (Fri Aug 25 21:59:19 2017):
-```
-
-To cancel the reset after executing **rteReset Hard** but before rebooting, execute the **rteReset Cancel** command:
-
-```
->rteReset Hard
-rteReset=Runtime environment hard reset scheduled for next boot.
-RESULT:0:OK
->
->rteReset Cancel
-rteReset=Runtime environment reset cancelled.
-RESULT:0:OK
-```
 
 ## Key Settings
 

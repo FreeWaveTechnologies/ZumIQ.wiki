@@ -1,59 +1,72 @@
-As a security measure, ZumIQ-enabled Z9-P Series radios are shipped wtih ZumIQ functionality installed, but not enabled. Before the ZumIQ [[Linux Environment]] is used for the first time, it must be activated.
+As a security measure, ZumIQ-enabled Z9-P Series radios are shipped with ZumIQ functionality installed, but not enabled. Before the ZumIQ **[[Linux Environment]]** can be accessed, it must first be activated.
 
-To activate ZumIQ, follow the procedure in **[[Resetting the Linux Environment]]. 
+**NOTE:** This procedure can also be used to refresh the Linux environment on a previously activated unit. In this case, be sure to back up any files from the Linux environment first. See [Resetting the Linux File System](#resetting-the-linux-file-system) for more information.
 
-### 1) Verify that unit supports ZumIQ
+**1.** Login to the radio as "admin" (see **[[Logging In]]** for the procedure).
 
-1. Log in to the ZumLink CLI as "admin" (see **[[Logging In]]** for details)
-2. Use the "systemInfo" command to view all of the system information settings:
+**2.** *(Optional)* Verify that the radio is in the proper state to be activated. Execute the **systemInfo** command:
 
-    systemInfo
+```
+>systeminfo
+[Page=systemInfo]
+   serialNumber=4026711656
+   modelCode=0
+   radioModel=AMT0100AA
+   radioModelCode=0
+   radioFirmwareVersion=FWT1040TA.11
+   radioSerialNumber=4026711656
+   deviceName=
+   deviceModel=Z9-PE-DEV
+   deviceConfiguration=R1
+   deviceFirmwareVersion=FWT1060TB.68
+   deviceId=1
+   layoutHash=529070878
+   resetInfo=
+   hopTableVersion=SET0001HT
+   rteVersion=
+   rteTemplateVersion=FWT1060TB.68
+   licenses=Custom Apps
+RESULT:0:OK
+>
+```
 
-Results in something similar to:
-
-    [Page=systemInfo]
-        serialNumber=4026711656
-        modelCode=0
-        radioModel=AMT0100AA
-        radioModelCode=0
-        radioFirmwareVersion=FWT1040TA.11
-        radioSerialNumber=4026711656
-        deviceName=
-        deviceModel=Z9-PE-DEV
-        deviceConfiguration=R1
-        deviceFirmwareVersion=FWT1060TB.68
-        deviceId=1
-        layoutHash=529070878
-        resetInfo=
-        hopTableVersion=SET0001HT
-        rteVersion=
-        rteTemplateVersion=FWT1060TB.68
-        licenses=Custom Apps
-    RESULT:0:OK
-
-3. Verify the following three settings:
+The following settings should have these values on a new ZumIQ-enabled radio:
 
 **Setting**           | **Value**
 --------------------- | ---------
+radioFirmwareVersion  | FWT1060TA.11
 deviceFirmwareVersion | FWT1060TB.68
+rteVersion            | (blank)
 rteTemplateVersion    | FWT1060TB.68
 licenses              | Custom Apps
 
-If all three of these settings match, then the radio supports ZumIQ.
+(For a previously-activated unit, "rteVersion" will be "FWT1060TB.68")
 
-4. Verify that
+If any of these settings are incorrect, see [[Troubleshooting firmware version or license issues|Check-Version#troubleshooting-firmware-version-or-license-issues]].
 
-2.	Type "systemInfo" to see all of the system information settings.
-3.	Verify that the "licenses" property contains the text "Custom Apps".
-4.	Verify that the "rteTemplateVersion" property exists and has a firmware version listed (such as "FWT1060TB.68").
-5.	Verify that that "rteVersion" property exists and is empty. 
-6.	See "Activating ZumIQ" below to activate the feature.
- 
-NOTE: If the "rteVersion" field is not empty, then ZumIQ has already been activated.
+**3.** Execute **rteReset Hard** to stage the reset:
 
-### 2) Reset the Linux Environment
+```
+>rteReset Hard
+rteReset=Runtime environment hard reset scheduled for next boot.
+RESULT:0:OK
+>
+```
 
-### 3) Log in to the Linux Environment
-1. Verify that unit supports ZumIQ
-2. Reset the Linux Envronment
-3. Log into the 
+**3.** Execute **reset now** to reboot the radio and restore a pristine copy of the developer Linux filesystem (this will take 3-4 minutes to complete):
+
+```
+>reset now
+
+The system is going down for reboot NOW!(console) (Fri Aug 25 21:59:19 2017):
+```
+
+**NOTE:** To cancel the reset after executing **rteReset Hard** but before rebooting, execute the **rteReset Cancel** command:
+
+```
+>rteReset Cancel
+rteReset=Runtime environment reset cancelled.
+RESULT:0:OK
+```
+
+**4.** After the reboot, you will be able to log in as "devuser" (see **[[Logging In]]** for details.)

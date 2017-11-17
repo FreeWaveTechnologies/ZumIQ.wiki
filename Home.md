@@ -13,9 +13,11 @@ This wiki references capabilities of firmware version **1.0.6.0** (FWT1060TB.68)
 
 ### Procedures
 
+* **[[Activating ZumIQ]]** - First-time activation needed to enable development.
 * **[[Logging In]]** - How to login to the ZumLink CLI and Linux environment.
 * **[[Transfer Files]]** - Transfer files to/from the ZumIQ development environment.
 * **[[Firmware Upgrade]]** - Firmware upgrade procedure.
+* **[[Check Version]]** - Check firmware and license to verify support for ZumIQ functionality.
 
 ### Reference
 
@@ -30,3 +32,4 @@ This wiki references capabilities of firmware version **1.0.6.0** (FWT1060TB.68)
 * [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/)
 * [FreeWwave Technologies YouTube Channel](https://www.youtube.com/channel/UC1e5rO5ZytgOgpAd1q8GVEA)
 * [FreeWave Technologies Website](http://www.freewave.com)
+* [FreeWave Customer Support](http://www.freewave.com/support/)

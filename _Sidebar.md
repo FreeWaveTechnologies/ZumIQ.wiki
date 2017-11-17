@@ -4,16 +4,18 @@
 
 #### Features
 
-* [[ZumLink CLI|ZumLink-CLI]]
-* [[Linux Environment|Linux Environment]]
-* [[Website|Website]]
-* [[App Setup|App-Setup]]
+* [[ZumLink CLI]]
+* [[Linux Environment]]
+* [[Website]]
+* [[App Setup]]
 
 #### Procedures
 
-* [[Logging In|Logging-In]]
-* [[Transfer Files|Transfer-Files]]
-* [[Firmware Upgrade|Firmware-Upgrade]]
+* [[Activating ZumIQ]]
+* [[Logging In]]
+* [[Transfer Files]]
+* [[Firmware Upgrade]]
+* [[Check Version]]
 
 #### Reference
 
