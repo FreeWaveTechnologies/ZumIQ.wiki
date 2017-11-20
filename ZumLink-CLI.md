@@ -350,7 +350,7 @@ To completely reset the Linux File System to a pristine state, the same procedur
 
 **WARNING:** This will erase all files in the Linux file system EXCEPT the */ptp* directory, which can be used to back up any critical files on the unit itself. All other directories off of "/" are wiped out and reset. 
  
-**FreeWave Recommends:** Create a single **tar** file for storage in the */ptp* directory to minimize interference with ZumLink system files.
+**FreeWave Recommends:** When backing up files in the */ptp* directory, create a single **tar** file for storage to minimize interference with ZumLink system files.
 
 Once any files are backed up, follow the procedure described in **[[Activating ZumIQ]]** to reset the Linux file system.
 
