@@ -86,23 +86,23 @@ There are a number of different moving parts needed to support ZumIQ functionali
 
 ### Radio Firmware Version (radioFirmwareVersion)
 
-This is the firmware that runs on the radio module itself. In general, all radios in a network must have the same radio firmware version to have full compatibility with one another. As of this writing, **FWT1040TA.11** is the only supported ZumIQ firmware version.
+This is the firmware that runs on the radio module itself. In general, all radios in a network must have the same radio firmware version to have full compatibility with one another. As of this writing, **FWT1040TA.11** is the only supported ZumIQ radio firmware version.
 
 If the radio firmware version is not the expected value, contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
 
 ### Device Firmware Version (deviceFirmwareVersion)
 
-The is the base firmware that runs on a ZumLink Z9-P/PE series radios.  As of this writing, **FWT1060TB.68** is the only supported ZumIQ firmware version.
+The is the base firmware that runs on a ZumLink Z9-P/PE series radios.  It contains most functionality and user As of this writing, **FWT1060TB.68** is the only supported ZumIQ device firmware version.
 
 If the device firmware version is not the expected value, contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
 
 ### Rte Version (rteVersion)
 
-This is the version of the runtime **[Linux Environment]]**. It is accessed when logging in as "devuser". As of this writing, **FWT1060TB.68** is the only supported runtime Linux Environment version.
+This is the version of the runtime **[[Linux Environment]]**. It is accessed when logging in as "devuser". As of this writing, **FWT1060TB.68** is the only supported runtime Linux Environment version.
 
 **NOTE:** From the factory, a unit purchased with the ZumIQ feature will have firmware matching the above version numbers (with the exception that **Rte Version (rteVersion)** will be blank -- see **[[Activating ZumIQ]]** for first-time activation instructions).
 
-If after activation the runtime environment version is not the expected value,contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
+If after activation the runtime environment version is not the expected value, contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
 
 ### Rte Template Version (rteTemplateVersion)
 

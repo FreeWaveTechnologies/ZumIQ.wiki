@@ -4,6 +4,8 @@ This wiki and associated sample code are intended to provide an introduction to 
 
 This wiki references capabilities of firmware version **1.0.6.0** (FWT1060TB.68).
 
+If you've just obtained a new ZumIQ-enabled radio, start with **[[Activating ZumIQ]]** to enable the developer account.
+
 ### Features
 
 * **[[ZumLink CLI]]** - Overview of the device configuration and management command line interface.
