@@ -1,6 +1,6 @@
 As a security measure, ZumIQ-enabled Z9-P Series radios are shipped with ZumIQ functionality installed, but not enabled. Before the ZumIQ **[[Linux Environment]]** can be accessed, it must first be activated.
 
-**NOTE:** This procedure can also be used to refresh the Linux environment on a previously activated unit. In this case, be sure to back up any files from the Linux environment first. See [Resetting the Linux File System](#resetting-the-linux-file-system) for more information.
+**NOTE:** This procedure can also be used to refresh the Linux environment on a previously activated unit. In this case, be sure to back up any files from the Linux environment first. See [[Resetting the Linux File System|ZumLink CLI#resetting-the-linux-file-system]] for more information.
 
 **1.** Login to the radio as "admin" (see **[[Logging In]]** for the procedure).
 
