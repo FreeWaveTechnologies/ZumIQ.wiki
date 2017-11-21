@@ -43,7 +43,7 @@ Results in something similar to:
 
 **Setting**           | **Value**
 --------------------- | ---------
-radioFirmwareVersion  | FWT1060TA.11
+radioFirmwareVersion  | FWT1040TA.11
 deviceFirmwareVersion | FWT1060TB.68
 rteVersion            | FWT1060TB.68
 rteTemplateVersion    | FWT1060TB.68
