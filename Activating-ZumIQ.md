@@ -34,7 +34,7 @@ The following settings should have these values on a new ZumIQ-enabled radio:
 
 **Setting**           | **Value**
 --------------------- | ---------
-radioFirmwareVersion  | FWT1060TA.11
+radioFirmwareVersion  | FWT1040TA.11
 deviceFirmwareVersion | FWT1060TB.68
 rteVersion            | (blank)
 rteTemplateVersion    | FWT1060TB.68
