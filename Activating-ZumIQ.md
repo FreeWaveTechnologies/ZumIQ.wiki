@@ -53,7 +53,7 @@ RESULT:0:OK
 >
 ```
 
-**3.** Execute **reset now** to reboot the radio and restore a pristine copy of the developer Linux filesystem (this will take 3-4 minutes to complete):
+**4.** Execute **reset now** to reboot the radio and restore a pristine copy of the developer Linux filesystem (this will take 3-4 minutes to complete):
 
 ```
 >reset now
@@ -69,4 +69,4 @@ rteReset=Runtime environment reset cancelled.
 RESULT:0:OK
 ```
 
-**4.** After the reboot, you will be able to log in as "devuser" (see **[[Logging In]]** for details.)
+**5.** After the reboot, you will be able to log in as "devuser" (see **[[Logging In]]** for details.)
