@@ -1,4 +1,4 @@
-This is the basic procedure to upgrade firmware on a ZumIQ-enabled Z9-P Series device. It assumes that your device is already licensed for ZumIQ functionality. 
+This is the basic procedure to upgrade firmware on a ZumIQ-enabled device. It assumes that your device is already licensed for ZumIQ functionality. 
 
 **WARNING:** DO NOT downgrade to non-ZumIQ capable versions of ZumLink firmware (1.0.3.x, 1.0.4.x). Doing so could render the device non-functional. See **[[Known Issues]]** for more information.
 

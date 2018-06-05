@@ -1,13 +1,13 @@
-This document contains known issues of Z9-P Series devices and the ZumIQ and development platform. These issues *may* be addressed in future releases.
+This document contains known issues of ZumIQ-enabled devices and the ZumIQ development environment. These issues *may* be addressed in future releases.
 
 #### Contents
 
-* [Downgrade to earlier versions of ZumLink firmware is not supported](#downgrade-to-earlier-versions-of-zumlink-firmware-is-not-supported)
-* [The web page isn't available for several minutes after the unit comes up from a reboot](#the-web-page-isnt-available-for-several-minutes-after-the-unit-comes-up-from-a-reboot)
-* [Security page settings require a reboot to take effect](#security-page-settings-require-a-reboot-to-take-effect)
-* [RSA (SSH) id changes on firmware upgrade/downgrade](#rsa-ssh-id-changes-on-firmware-upgradedowngrade)
-* [Reboot required after applying a license file](#reboot-required-after-applying-a-license-file)
-* [Node-RED website timeout on slow networks](#node-red-website-timeout-on-slow-networks)
+- [Downgrade to earlier versions of ZumLink firmware is not supported](#downgrade-to-earlier-versions-of-zumlink-firmware-is-not-supported)
+- [The web page isn't available for several minutes after the unit comes up from a reboot](#the-web-page-isnt-available-for-several-minutes-after-the-unit-comes-up-from-a-reboot)
+- [Security page settings require a reboot to take effect](#security-page-settings-require-a-reboot-to-take-effect)
+- [RSA (SSH) id changes on firmware upgrade/downgrade](#rsa-ssh-id-changes-on-firmware-upgrade-downgrade)
+- [Reboot required after applying a license file](#reboot-required-after-applying-a-license-file)
+- [Node-RED website timeout on slow networks](#node-red-website-timeout-on-slow-networks)
 
 ### Downgrade to earlier versions of ZumLink firmware is not supported
 
@@ -17,7 +17,7 @@ Please note that 1.0.6.0 is fully over-the-air compatible with 1.0.4.* firmware 
 
 ### The web page isn't available for several minutes after the unit comes up from a reboot
 
-When a Z9-P Series device reboots (especially after a firmware update), there are several background tasks that are executed. Priority is given to getting the data path and network interfaces up and running. The device web services are a lower priority, and can take up to two minutes to be available after network interfaces are restored. This affects both the website as well as the web CLI.
+When a ZumIQ-enabled device reboots (especially after a firmware update), there are several background tasks that are executed. Priority is given to getting the data path and network interfaces up and running. The device web services are a lower priority, and can take up to two minutes to be available after network interfaces are restored. This affects both the website as well as the web CLI.
 
 ### Security page settings require a reboot to take effect
 
@@ -29,7 +29,7 @@ The RSA id will change whenever the main firmware is upgraded or downgraded. Thi
 
 ### Reboot required after applying a license file
 
-If you apply a license file to a ZumLink Z9-P Series radio (using one of the upload methods listed in **[[Transfer Files]]**), a reboot is required for the licensed features to be activated, even if "systemInfo.license" indicates that the license is present. Either powercycle the unit or issue the `reset now` command in the ZumLink CLI.
+If you apply a license file to a ZumIQ-enabled device (using one of the upload methods listed in **[[Transfer Files]]**), a reboot is required for the licensed features to be activated, even if "systemInfo.license" indicates that the license is present. Either powercycle the unit or issue the `reset now` command in the ZumLink CLI.
 
 ### Node-RED website timeout on slow networks
 

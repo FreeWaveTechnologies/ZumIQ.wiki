@@ -1,6 +1,6 @@
-There are three different ways to login to the ZumIQ-enabled Z9-P Series device:
+There are three different ways to login to the ZumIQ-enabled device:
 
-* [Serial Connection](#serial-connection) using the Micro-USB port on the Z9-P/PE.
+* [Serial Connection](#serial-connection) using the Micro-USB port on the device.
 * [SSH Connection](#ssh-connection) via network (either Ethernet connection or over-the-air).
 * [Website](#website) via network (either Ethernet connection or over-the-air).
 
@@ -17,7 +17,7 @@ devuser       | devuser              | App Developer        | **[[Linux Environm
 
 To use the serial connection, use a serial terminal application. [Tera Term](http://ttssh2.osdn.jp/index.html.en) and [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) are popular at FreeWave.
 
-**1.** Connect a Micro-USB cable between your computer and the Z9-P/PE.
+**1.** Connect a Micro-USB cable between your computer and the device.
 
 **2.** Configure your serial terminal application with the following parameters:
 
@@ -36,9 +36,9 @@ Flow Control  | None
 
 To use the SSH connection, use an SSH terminal application. [Tera Term](http://ttssh2.osdn.jp/index.html.en) and [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) also provide this functionality, or use the **ssh** command line utility if it is installed on your system.
 
-**1.** Ensure that the Z9-P/PE is on a subnet reachable from your computer. This can be done either by changing the network settings of your computer (if connected directly via an Ethernet cable), or by changing the network settings of the Z9-P/PE itself. Refer to the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for more information.
+**1.** Ensure that the device is on a subnet reachable from your computer. This can be done either by changing the network settings of your computer (if connected directly via an Ethernet cable), or by changing the network settings of the device itself. Refer to the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for more information.
 
-**2.** Verify that you have a network connection to the Z9-P/PE (this example assumes that the computer has an IP address in 192.168.111.* subnet and the radio is using the default IP address of 192.168.111.100):
+**2.** Verify that you have a network connection to the device (this example assumes that the computer has an IP address in 192.168.111.* subnet and the radio is using the default IP address of 192.168.111.100):
 ```powershell
     C:\demo> ping 192.168.111.100
 
@@ -63,10 +63,6 @@ To use the SSH connection, use an SSH terminal application. [Tera Term](http://t
 
 ### Website
 
-Each ZumLink Z9-P Series devices includes a configuration and management website. To reach it, navigate to `http://<device-ip-address>` in a web browser.
+Each ZumIQ-enabled device includes a configuration and management website. To reach it, navigate to `http://<device-ip-address>` in a web browser.
 
 The details are covered in the **[[Website]]** page.
-
-
-
-    

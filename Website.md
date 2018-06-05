@@ -1,18 +1,22 @@
-The Z9-P Series website provides a means to quickly view or change settings and upload files and firmware updates. It operates in two modes. By default, device settings cannot be changed directly. In configuration mode, however, device settings can be changed. [[Configuration Mode|Website#configuration-mode]] is discussed below.
+The device website provides a means to quickly view or change settings and upload files and firmware updates. It operates in two modes. By default, device settings cannot be changed directly. In configuration mode, however, device settings can be changed. [[Configuration Mode|Website#configuration-mode]] is discussed below.
 
 Additional information on website use can be found in the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
 
+
+**NOTE:** Many settings in the website are applicable only to the Z9-P Series radio products and will have no effect on the behavior of the ZumIQ Application Server.
+
 #### Contents
 
-* [Default Mode](#default-mode)
+- [Default Mode](#default-mode)
     - [User Data](#user-data)
     - [File Upload](#file-upload)
     - [System Info](#system-info)
     - [Help](#help)
     - [Logout](#logout)
-* [Configuration Mode](#configuration-mode)
+- [Configuration Mode](#configuration-mode)
     - [Configuration](#configuration)
-* [Web CLI](#web-cli)
+- [Web CLI](#web-cli)
+    - [Examples](#examples)
 
 
 ## Default Mode
@@ -91,7 +95,7 @@ Each page contains settings of three different types:
 
 The settings are identical to those available in the CLI, and are described in detail in the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
 
-**NOTE:** There is NO validation of user input in the website. Settings are validated by the Z9-P/PE, but if invalid settings are sent to the device, there is no feedback to the user in the website at this time.
+**NOTE:** There is NO validation of user input in the website. Settings are validated by the device before being applied, but if invalid settings are sent to the device, there is no feedback to the user in the website at this time.
 
 To change settings:
 

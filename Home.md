@@ -1,8 +1,14 @@
-**ZumIQ** is a development platform that combines the power of a FreeWave ZumLink Z9-P Series radio with Linux-based programmability.
+**ZumIQ** is Linux-based programmable application environment running on supported FreeWave products.
 
-This wiki and associated sample code are intended to provide an introduction to the programmability of the ZumIQ platform. Details about ZumLink Z9-P Series products are in the [More Information](#more-information) section.
+This wiki and associated sample code are intended to provide an introduction to the programmability of the ZumIQ environment, which is supported on the following FreeWave products:
 
-This wiki references capabilities of firmware version **1.0.6.0** (FWT1060TB.68).
+* [ZumLink 900 Series Z9-P and Z9-PE](http://www.freewave.com/products/zumlink-900-series-z9-p-pe/)
+* [ZumIQ Application Server ZIQ-P and ZIQ-PE](http://www.freewave.com/products/zumiq-app-server/)
+
+
+Additional details are in the [More Information](#more-information) section.
+
+**NOTE:** This wiki references capabilities of firmware version **1.0.6.0** (FWT1060TB.68).
 
 If you've just obtained a new ZumIQ-enabled radio, start with **[[Activating ZumIQ]]** to enable the developer account.
 
@@ -16,7 +22,7 @@ If you've just obtained a new ZumIQ-enabled radio, start with **[[Activating Zum
 ### Procedures
 
 * **[[Activating ZumIQ]]** - First-time activation needed to enable development.
-* **[[Logging In]]** - How to login to the ZumLink CLI and Linux environment.
+* **[[Logging In]]** - How to login to the CLI and Linux environment.
 * **[[Transfer Files]]** - Transfer files to/from the ZumIQ development environment.
 * **[[Firmware Upgrade]]** - Firmware upgrade procedure.
 * **[[Check Version]]** - Check firmware and license to verify support for ZumIQ functionality.
@@ -30,6 +36,8 @@ If you've just obtained a new ZumIQ-enabled radio, start with **[[Activating Zum
 ## More Information
 
 * [ZumIQ Product Page](http://www.freewave.com/products/zumiq/)
+* [ZumLink 900 Series Z9-P and Z9-PE](http://www.freewave.com/products/zumlink-900-series-z9-p-pe/)
+* [ZumIQ Application Server ZIQ-P and ZIQ-PE](http://www.freewave.com/products/zumiq-app-server/)
 * [ZumLink 900 Series Product Page](http://www.freewave.com/products/zumlink-900-series/)
 * [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/)
 * [FreeWave Technologies YouTube Channel](https://www.youtube.com/channel/UC1e5rO5ZytgOgpAd1q8GVEA)

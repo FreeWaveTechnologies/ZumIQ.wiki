@@ -6,11 +6,14 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 
 #### Contents
 
-* [Home Directory](#home-directory)
-* [/home/devuser/bin Helper Scripts](#homedevuserbin-helper-scripts)
-* [PTP Directory](#ptp-directory-files)
-* [Manually Accessing the ZumLink CLI](#manually-accessing-the-zumlink-cli)
-* [Programmatically Accessing the ZumLink CLI](#programmatically-accessing-the-zumlink-cli)
+- [Home Directory](#home-directory)
+- [/home/devuser/bin Helper Scripts](#home-devuser-bin-helper-scripts)
+- [PTP directory](#ptp-directory)
+- [PTP directory Files](#ptp-directory-files)
+- [Manually Accessing the ZumLink CLI](#manually-accessing-the-zumlink-cli)
+    - [Execute the **cliBridge** Command with NO Arguments](#execute-the-clibridge-command-with-no-arguments)
+    - [Execute the **cliBridge** Command with a CLI Argument](#execute-the-clibridge-command-with-a-cli-argument)
+- [Programmatically Accessing the ZumLink CLI](#programmatically-accessing-the-zumlink-cli)
 
 --------------------------------------------------------------------------------
 

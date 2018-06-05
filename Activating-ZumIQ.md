@@ -1,4 +1,4 @@
-As a security measure, ZumIQ-enabled Z9-P Series radios are shipped with ZumIQ functionality installed, but not enabled. Before the ZumIQ **[[Linux Environment]]** can be accessed, it must first be activated.
+As a security measure, ZumIQ-enabled products are shipped with ZumIQ functionality installed, but not enabled. Before the ZumIQ **[[Linux Environment]]** can be accessed, it must first be activated.
 
 **NOTE:** This procedure can also be used to refresh the Linux environment on a previously activated unit. In this case, be sure to back up any files from the Linux environment first. See [[Resetting the Linux File System|ZumLink CLI#resetting-the-linux-file-system]] for more information.
 
@@ -30,11 +30,11 @@ RESULT:0:OK
 >
 ```
 
-The following settings should have these values on a new ZumIQ-enabled radio:
+The following settings should have these values on a new ZumIQ-enabled device:
 
 **Setting**           | **Value**
 --------------------- | ---------
-radioFirmwareVersion  | FWT1040TA.11
+radioFirmwareVersion  | FWT1040TA.11 (Z9-P/PE only)
 deviceFirmwareVersion | FWT1060TB.68
 rteVersion            | (blank)
 rteTemplateVersion    | FWT1060TB.68

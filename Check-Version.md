@@ -43,13 +43,13 @@ Results in something similar to:
 
 **Setting**           | **Value**
 --------------------- | ---------
-radioFirmwareVersion  | FWT1040TA.11
+radioFirmwareVersion  | FWT1040TA.11 (Z9-P/PE only)
 deviceFirmwareVersion | FWT1060TB.68
 rteVersion            | FWT1060TB.68
 rteTemplateVersion    | FWT1060TB.68
 licenses              | Custom Apps
 
-If all the settings match, the radio is currently enabled for ZumIQ. 
+If all the settings match, the radio is currently enabled for ZumIQ.
 
 **NOTE**: If "rteVersion" is blank but other settings match, see **[[Activating ZumIQ]]**.
 
@@ -65,7 +65,7 @@ If any settings do not match, see [Troubleshooting firmware version or license i
 
 **Setting**             | **Value**
 ----------------------- | ---------
-Radio Firmware Version  | FWT1040TA.11
+Radio Firmware Version  | FWT1040TA.11 (Z9-P/PE only)
 Device Firmware Version | FWT1060TB.68
 Rte Version             | FWT1060TB.68
 Rtd Template Version    | FWT1060TB.68
@@ -86,13 +86,15 @@ There are a number of different moving parts needed to support ZumIQ functionali
 
 ### Radio Firmware Version (radioFirmwareVersion)
 
-This is the firmware that runs on the radio module itself. In general, all radios in a network must have the same radio firmware version to have full compatibility with one another. As of this writing, **FWT1040TA.11** is the only supported ZumIQ radio firmware version.
+This is the firmware that runs on the radio module itself. In general, all radios in a network must have the same radio firmware version to have full compatibility with one another. As of this writing, **FWT1040TA.11** is the only supported ZumIQ radio firmware version. 
+
+**NOTE:** This setting is only applicable to Z9-P/PE devices. It will be "0" for the ZumIQ Application Server.
 
 If the radio firmware version is not the expected value, contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
 
 ### Device Firmware Version (deviceFirmwareVersion)
 
-The is the base firmware that runs on a ZumLink Z9-P/PE series radios.  It contains most functionality and user As of this writing, **FWT1060TB.68** is the only supported ZumIQ device firmware version.
+The is the base firmware that runs on a device. It contains core FreeWave functionality. As of this writing, **FWT1060TB.68** is the only supported ZumIQ device firmware version.
 
 If the device firmware version is not the expected value, contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
 
