@@ -4,8 +4,8 @@ This document contains frequently asked questions about using the ZumIQ developm
 
 - [How do I get to the Linux shell if I log in as "admin"?](#how-do-i-get-to-the-linux-shell-if-i-log-in-as-admin)
 - [Why is my unit refusing serial connections after I disconnect and reconnect a few times?](#why-is-my-unit-refusing-serial-connections-after-i-disconnect-and-reconnect-a-few-times)
-- [Why can I copy a file larger than 1GB onto the unit, but I can't create one larger than 1GB from the unit?](#why-can-i-copy-a-file-larger-than-1gb-onto-the-unit--but-i-cant-create-one-larger-than-1gb-from-the-unit)
-- [I used **passwordRestoreDefaults** to reset my password, but I still can't log in](#i-used-passwordrestoredefaults-to-reset-my-password--but-i-still-cant-log-in)
+- [Why can I copy a file larger than 1GB onto the unit, but I can't create one larger than 1GB from the unit?](#why-can-i-copy-a-file-larger-than-1gb-onto-the-unit-but-i-cant-create-one-larger-than-1gb-from-the-unit)
+- [I used **passwordRestoreDefaults** to reset my password, but I still can't log in](#i-used-passwordrestoredefaults-to-reset-my-password-but-i-still-cant-log-in)
 - [Why does the CLI show me logged in as admin when I enter it using cliBridge from the devuser account?](#why-does-the-cli-show-me-logged-in-as-admin-when-i-enter-it-using-clibridge-from-the-devuser-account)
 - [Serial communication using Com2 works, but not using Com1 with the same settings](#serial-communication-using-com2-works--but-not-using-com1-with-the-same-settings)
 - [pip install fails with "No space left on device"](#pip-install-fails-with-no-space-left-on-device)
