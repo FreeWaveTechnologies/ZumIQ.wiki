@@ -3,14 +3,14 @@
 This wiki and associated sample code are intended to provide an introduction to the programmability of the ZumIQ environment, which is supported on the following FreeWave products:
 
 * [ZumLink 900 Series Z9-P and Z9-PE](http://www.freewave.com/products/zumlink-900-series-z9-p-pe/)
+* [ZumLink 900 Series Z9-PC and Z9-PC-SR001](http://www.freewave.com/products/zumlink-900-series-z9-pc-sr001/)
 * [ZumIQ Application Server ZIQ-P and ZIQ-PE](http://www.freewave.com/products/zumiq-app-server/)
-
 
 Additional details are in the [More Information](#more-information) section.
 
-**NOTE:** This wiki references capabilities of firmware version **1.0.6.0** (FWT1060TB.68).
+For supported device and runtime environmnent fimrware versions, see the **[[Release Notes]]**.
 
-If you've just obtained a new ZumIQ-enabled radio, start with **[[Activating ZumIQ]]** to enable the developer account.
+If you've just obtained a new ZumIQ-enabled device, start with **[[Activating ZumIQ]]** to enable the developer account.
 
 ### Features
 
@@ -31,12 +31,15 @@ If you've just obtained a new ZumIQ-enabled radio, start with **[[Activating Zum
 
 * **[[Usage FAQ]]** - Frequently-asked questions about development environment usage.
 * **[[Known Issues]]** - Known issues of the ZumIQ development environment.
-* **[[Default Packages]]** - All included software packages.
+* **[[Release Notes]]** - Supported firmware versions and changes between versions.
+* **[[Installed Packages (1.0.6)]]** - All Linux software packages included by default in version 1.0.6.
+* **[[Installed Packages (1.1.0)]]** - All Linux software packages included by default in version 1.1.0
 
 ## More Information
 
 * [ZumIQ Product Page](http://www.freewave.com/products/zumiq/)
 * [ZumLink 900 Series Z9-P and Z9-PE](http://www.freewave.com/products/zumlink-900-series-z9-p-pe/)
+* [ZumLink 900 Series Z9-PC and Z9-PC-SR001](http://www.freewave.com/products/zumlink-900-series-z9-pc-sr001/)
 * [ZumIQ Application Server ZIQ-P and ZIQ-PE](http://www.freewave.com/products/zumiq-app-server/)
 * [ZumLink 900 Series Product Page](http://www.freewave.com/products/zumlink-900-series/)
 * [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/)

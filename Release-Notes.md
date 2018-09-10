@@ -5,6 +5,8 @@ ZumIQ is supported by the following firmware versions:
 1.0.6       | FWT1060TB.68       | FWT1060TB.68             | October 2017
 1.1.0       | FWT1101TB.17       | FWT1100TP.2              | September 2018
 
+Note that either runtime environment version will run on either device version.
+
 ## 1.0.6 (October 2017)
 
 **[[Installed Packages|Installed-Packages-(1.0.6)]]**

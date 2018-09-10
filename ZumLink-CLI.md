@@ -3,7 +3,7 @@ All products that support ZumIQ include the ZumLink command-line interface (CLI)
 * See the **[[Logging In]]** procedure to access the CLI.
 * See the the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for information about general CLI use and a list of all configurable settings.
 
-**NOTE:** Many settings in the CLI are applicable only to the Z9-P Series radio products and will have no effect on the behavior of the ZumIQ Application Server.
+**NOTE:** Many settings in the CLI are applicable only to the Z9-P/PC/PE radio products and will have no effect on the behavior of the ZIQ-P/PE Application Server.
 
 #### Contents
 
@@ -378,8 +378,8 @@ The SystemInfo page contains (mostly) read-only properties related to the identi
 
 **Setting**           | **Description**
 --------------------- | ---------------
-serialNumber          | The device serial number (Z9-P/PE only).
-radioFirmwareVersion  | The radio module firmware version (Z9-P/PE only).
+serialNumber          | The device serial number (Z9-P/PC/PE only).
+radioFirmwareVersion  | The radio module firmware version (Z9-P/PC/PE only).
 deviceName            | The user-supplied device name (writable).
 deviceId              | The Modbus ID of the device (writable).
 deviceFirmwareVersion | The base device firmware version.

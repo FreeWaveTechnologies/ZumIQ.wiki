@@ -47,7 +47,8 @@ sudo apt-get update
 ```bash
 sudo apt-get upgrade
 ```
-Python 2 is on the device by default, but **pip**, the Python package manager, needs to be manually installed:
+
+Python 2 is on the device by default, however for version 1.0.6, **pip**, the Python package manager, needs to be manually installed. Skip this step if using version 1.1.0 or higher:
 ```bash
 sudo apt-get install python-pip
 ```
@@ -99,7 +100,7 @@ if __name__ == "__main__":
 
 #### 4. Edit "run" Script
 
-Edit the *run* script to contain whatever commands are necessary to start the application (the **vi (vim)** and **nano** editors are available by default). For this example, the *run* script should contain the following:
+Edit the *run* script to contain whatever commands are necessary to start the application (the **vi (vim)** editor is available by default. **nano** can be installed by running the command ```sudo apt-get install nano```). For this example, the *run* script should contain the following:
 
 ```bash
 #!/bin/sh

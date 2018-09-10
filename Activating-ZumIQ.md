@@ -32,15 +32,15 @@ RESULT:0:OK
 
 The following settings should have these values on a new ZumIQ-enabled device:
 
-**Setting**           | **Value**
---------------------- | ---------
-radioFirmwareVersion  | FWT1040TA.11 (Z9-P/PE only)
-deviceFirmwareVersion | FWT1060TB.68
-rteVersion            | (blank)
-rteTemplateVersion    | FWT1060TB.68
-licenses              | Custom Apps
+**Setting**           | **Value (1.0.6)**           | **Value (1.1.0)**
+--------------------- | --------------------------- | ------------------------------
+radioFirmwareVersion  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only)
+deviceFirmwareVersion | FWT1060TB.68                | FWT1101TB.17
+rteVersion            | (blank)                     | (blank)
+rteTemplateVersion    | FWT1060TB.68                | FWT1100TP.2
+licenses              | Custom Apps                 | Custom Apps
 
-(For a previously-activated unit, "rteVersion" will be "FWT1060TB.68")
+(For a previously-activated unit, "rteVersion" will be the same as "rteTemplateVersion")
 
 If any of these settings are incorrect, see [[Troubleshooting firmware version or license issues|Check-Version#troubleshooting-firmware-version-or-license-issues]].
 

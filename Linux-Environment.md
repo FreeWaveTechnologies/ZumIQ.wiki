@@ -1,4 +1,4 @@
-For app development, ZumIQ provides a semi-privileged **devuser** account on the Z9-P Series devices when the "Custom Apps" license has been applied. Logging in with this account opens a Linux Bash shell prompt. (See the **[[Logging In]]** page for details on logging in.)
+For app development, ZumIQ provides a semi-privileged **devuser** account on the Z9-P/PC/PE and ZIQ-P/PE devices when the "Custom Apps" license has been applied. Logging in with this account opens a Linux Bash shell prompt. (See the **[[Logging In]]** page for details on logging in.)
 
 The developer environment is based on Debian Linux. In general, documentation, procedures, How-to topics, etc. that apply to Debian Linux and its variants also apply to the ZumIQ development environment. This document contains notable differences.
 
@@ -7,7 +7,7 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 #### Contents
 
 - [Home Directory](#home-directory)
-- [/home/devuser/bin Helper Scripts](#home-devuser-bin-helper-scripts)
+- [/home/devuser/bin Helper Scripts](#homedevuserbin-helper-scripts)
 - [PTP directory](#ptp-directory)
 - [PTP directory Files](#ptp-directory-files)
 - [Manually Accessing the ZumLink CLI](#manually-accessing-the-zumlink-cli)
@@ -63,21 +63,25 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 **install-node.sh**
 - Installs [Node.js](https://nodejs.org/en/) v6.
 
-**install-node8.sh**
+**install-node8.sh** *version 1.0.6 only*
 - Installs [Node.js](https://nodejs.org/en/) v8.
 
+**install-node9.sh** *version 1.1.0 only*
+- Installs [Node.js](https://nodejs.org/en/) v9.
+ 
 **install-npm-modules.sh**
 - Installs a starter pack of Node-RED modules including serial, Modbus, dashboard, and MySQL support, etc.
 
 **NOTE:** This script may fail the first time it is run with "ENOTFOUND" errors. This is due to an issue with the "serialport" module. Should this occur, running the script a second time will resolve the issue.
 
-**install-openPLC**
-- **EXPERIMENTAL** Attempts to install [Open PLC](http://www.openplcproject.com/) but is dependent upon the underlying OpenPLC code. **NOT FOR PRODUCTION USE**.
+**install-openPLC** *version 1.0.6 only*
+
+**EXPERIMENTAL** - Attempts to install [Open PLC](http://www.openplcproject.com/) but is dependent upon the underlying OpenPLC code. **NOT FOR PRODUCTION USE**.
 
 **setdate.sh**
 - Utility script that ensures the system date is set properly by contacting a network time server. 
 
-**IMPORTANT:** The Z9-P/PE does NOT maintain the system date through a power cycle, and must resynchronize with a network time server after a cold boot.
+**IMPORTANT:** The Z9-P/PC/PE and ZIQ-P/PE devices do NOT maintain the system date through a power cycle, and must resynchronize with a network time server after a cold boot.
 
 By default, NTP is configured in the **[[ZumLink CLI]]** to contact a network time server. This script is useful **only** if the default behavior is disabled and NTP must be set up directly.
 
@@ -88,8 +92,8 @@ By default, NTP is configured in the **[[ZumLink CLI]]** to contact a network ti
 - This is the directory that the user sees as the "ZumLink-##########" PTP device when connected to a computer via a USB cable.
 - Files uploaded using the "File Upload" tab in the website appear in this directory.
 - Files in this directory are displayed in the "User Data - Drag and Drop Files" tab of the website.
-- See **[[Transfer Files|Transfer-Files]]** for more information on using this directory to upload or download files to the Z9-P/PE.
-- Files placed here with extensions recognized by the Z9-P/PE are automatically be processed. These file extensions are:
+- See **[[Transfer Files|Transfer-Files]]** for more information on using this directory to upload or download files to the device.
+- Files placed here with extensions recognized by the device are automatically be processed. These file extensions are:
 
 **Extension**  | **File Type**
 -------------- | --------------------------------
@@ -97,7 +101,7 @@ By default, NTP is configured in the **[[ZumLink CLI]]** to contact a network ti
 .cfg; .cfg.txt | Configuration changes
 .fcf; .fcf.txt | Radio module firmware updates
 
-**NOTE:** Some versions of Windows have PTP drivers that do not recognize the the ".pkg", ".cfg", and ".fcf" extensions. Appending ".txt" to the filename will work around this issue and allow Windows to transfer the file to the Z9-P/PE.
+**NOTE:** Some versions of Windows have PTP drivers that do not recognize the the ".pkg", ".cfg", and ".fcf" extensions. Appending ".txt" to the filename will work around this issue and allow Windows to transfer the file to the device.
 
 See detailed information about the individual files in the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
 

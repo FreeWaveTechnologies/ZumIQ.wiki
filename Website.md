@@ -3,29 +3,29 @@ The device website provides a means to quickly view or change settings and uploa
 Additional information on website use can be found in the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
 
 
-**NOTE:** Many settings in the website are applicable only to the Z9-P Series radio products and will have no effect on the behavior of the ZumIQ Application Server.
+**NOTE:** Many settings in the website are applicable only to the Z9-P/PC/PE radio products and will have no effect on the behavior of the ZIQ-P/PE Application Server.
 
 #### Contents
 
-- [Default Mode](#default-mode)
-    - [User Data](#user-data)
+- [Pages](#pages)]
+    - [User Data - Drag and Drop Files](#user-data-drag-and-drop-files)
     - [File Upload](#file-upload)
     - [System Info](#system-info)
+    - [Configuration](#configuration)
+    - [Network Diagnostics](#network-diagnostics)
     - [Help](#help)
     - [Logout](#logout)
-- [Configuration Mode](#configuration-mode)
-    - [Configuration](#configuration)
+
 - [Web CLI](#web-cli)
     - [Examples](#examples)
 
-
-## Default Mode
+## Pages
 
 In a browser, navigate to ``http://<device-ip-address>``. The home page shows system information:
 
 <img src="images/ZLwebpic1.png" />
 
-### User Data
+### User Data - Drag and Drop Files
 
 This page shows the contents of the */ptp* directory.
 
@@ -61,31 +61,11 @@ This page allows the user to explore settings organized by the device page. The 
 
 <img src="images/ZLwebpic4.png" />
 
-### Help
-
-Displays the help file. The content is the same as executing the "help" command from the CLI.
-
-<img src="images/ZLwebpic5.png" />
-
-### Logout
-
-Logs out of the device.
-
-<img src="images/ZLwebpic6.png" />
-
-## Configuration Mode
-
-Whenever the device boots the website comes up in default mode, with all of the functionality described in [Default Mode](#default-mode). Config mode adds an additional Configuration menu item, allowing direct configuration of device settings via the device website.
-
-To enable config mode, in a browser, navigate to `http://<device-ip-address>/config`.
-
-<img src="images/ZLweb-config-mode.png" />
-
-**NOTE:** Configuration mode, once enabled, remains enabled until the device is rebooted. You can use the default address of `http://<device-ip-address>` to access the configuration functionality.
-
 ### Configuration
 
 Configuration pages are very similar in appearance to the [System Info](#system-info) pages. Unlike the read-only System Info pages, the Configuration pages allow modification of device settings.
+
+<img src="images/ZLweb-config-mode.png" />
 
 Each page contains settings of three different types:
 
@@ -103,22 +83,37 @@ To change settings:
 2. Edit the settings
 3. Click the "Update" button
 
-**Example**
-
-**Select COM1 Configuration Page**
-<img src="images/ZLweb-config1.png" />
-
-**Change Baud Rate to 19200**
-<img src="images/ZLweb-config2.png" />
-
-**Click Update to Apply**
-<img src="images/ZLweb-config3.png" />
-
 **NOTE:** Use caution when changing settings that can affect connection to the device, particularly those in Network or Radio Settings pages. Changes are applied immediately upon clicking the Update button.
+
+### Network Diagnostics
+
+This page gives control over the behavior of network diagnostic features.
+
+<img src="images/ZLweb-network-diagnostics.png" />
+
+**Download Support Bundle** - Downloads a zip file containing various configuration, system diagnostics, and network diagnostics information. This is a snapshot of the status of the unit, and should be provided to FreeWave customer support if there are issues or questions regarding system performance.
+
+**Clear Stats** - *TBD*
+
+**Refresh Network Diagnostics** - *TBD*
+
+**Save Network Diagnostics** - *TBD*
+
+### Help
+
+Displays the help file. The content is the same as executing the "help" command from the CLI.
+
+<img src="images/ZLwebpic5.png" />
+
+### Logout
+
+Logs out of the device.
+
+<img src="images/ZLwebpic6.png" />
 
 ## Web CLI
 
-The Z9-P Series devices include a Web API that provides access to CLI commands via an HTTP query string.
+The Z9-P/PC/PE and ZIQ-P/PE devices include a Web API that provides access to CLI commands via an HTTP query string.
 
 The general form of the API usage is as follows:
 ```
