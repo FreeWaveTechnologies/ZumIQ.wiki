@@ -23,7 +23,9 @@ This wiki references capabilities of firmware version **1.0.6.0** (FWT1060TB.68)
 
 * **[[Usage FAQ|Usage-FAQ]]** - Frequently-asked questions about development environment usage.
 * **[[Known Issues|Known-Issues]]** - Known issues of the ZumIQ development environment.
-* **[[Default Packages|Default-Packages]]** - All included software packages.
+* **[[Release Notes|Release-Notes]]** - Release notes for ZumIQ development environment.
+* **[[Installed Packages (1.0.6)|Installed-Packages-(1.0.6)]]** - Default Linux packages included in 1.0.6 environment.
+* **[[Installed Packages (1.1.0)|Installed-Packages-(1.1.0)]]** - Default Linux packages included in 1.1.0 environment.
 
 ## More Information
 

@@ -6,3 +6,11 @@
 12:06:57 - INFO - Guard is now watching at '/mnt/c/dev/zumiq-github/ZumIQ.wiki'
 [0G[1] guard(main)> [0m]2;
 [0m12:06:57 - INFO - Bye bye...
+/var/lib/gems/2.5.0/gems/guard-2.14.2/bin/guard:49: warning: Insecure world writable dir /mnt/c in PATH, mode 040777
+/usr/lib/ruby/2.5.0/open3.rb:199: warning: Insecure world writable dir /mnt/c in PATH, mode 040777
+[1.1.0.0 ab6b2e5] session: 2018-09-10 12:38
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+12:38:49 - INFO - LiveReload is waiting for a browser to connect.
+12:38:49 - INFO - Guard is now watching at '/mnt/c/dev/zumiq-github/ZumIQ.wiki'
+[0G[1] guard(main)> [0m]2;
+[0m12:38:49 - INFO - Bye bye...
