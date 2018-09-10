@@ -1,6 +1,6 @@
-This procedure describes the basic steps needed to get an app installed and running in the developer environment of a ZumIQ-enabled ZumLink Z9-P Series device.
+This procedure describes the basic steps needed to get an app installed and running in the ZumIQ environment.
 
-Note that while this procedure uses the pre-installed "**[runit](http://smarden.org/runit/)**" package and the default directory structure (see **[[|Linux Environment|Linux-Environment]]**), developers are under no obligation to follow this specific procedure. However, by using this procedure FreeWave technical support will be better able to help with app installation and operation issues should they arise.
+Note that while this procedure uses the pre-installed "**[runit](http://smarden.org/runit/)**" package and the default directory structure (see **[[Linux Environment]]**), developers are under no obligation to follow this specific procedure. However, by using this procedure FreeWave technical support will be better able to help with app installation and operation issues should they arise.
 
 
 #### Contents
@@ -58,7 +58,7 @@ sudo pip install flask
 
 #### 2. Create App Directory
 
-Login to the Z9-PE as **devuser** (see **[[Logging In|Logging-In]]**)
+Login to the device as **devuser** (see **[[Logging In]]**)
 
 Change directory to /home/devuser/apps
 ```bash
@@ -71,7 +71,7 @@ cp -r template HelloDemo
 
 #### 3. Copy App Files to Device
 
-App files must be manually copied to the device using one of the techniques described on the **[[Transfer Files|Transfer-Files]]** page.
+App files must be manually copied to the device using one of the techniques described on the **[[Transfer Files]]** page.
 
 **NOTE:** If you copy the files to the device using the [[PTP Drag-and-Drop|Transfer-Files#upload-via-ptp-drag-and-drop-interface]] or [[Website|Transfer-Files#upload-via-website]], you will need to move the files from the upload location in the */ptp* directory to the app directory created above. Assuming the file is named *hello.py*:
 ```bash

@@ -1,4 +1,4 @@
-For app development, ZumIQ provides a semi-privileged **devuser** account on the Z9-P Series devices when the "Custom Apps" license has been applied. Logging in with this account opens a Linux Bash shell prompt. (See the **[[Logging In|Logging-In]]** page for details on logging in.)
+For app development, ZumIQ provides a semi-privileged **devuser** account on the Z9-P Series devices when the "Custom Apps" license has been applied. Logging in with this account opens a Linux Bash shell prompt. (See the **[[Logging In]]** page for details on logging in.)
 
 The developer environment is based on Debian Linux. In general, documentation, procedures, How-to topics, etc. that apply to Debian Linux and its variants also apply to the ZumIQ development environment. This document contains notable differences.
 
@@ -6,11 +6,14 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 
 #### Contents
 
-* [Home Directory](#home-directory)
-* [/home/devuser/bin Helper Scripts](#homedevuserbin-helper-scripts)
-* [PTP Directory](#ptp-directory-files)
-* [Manually Accessing the ZumLink CLI](#manually-accessing-the-zumlink-cli)
-* [Programmatically Accessing the ZumLink CLI](#programmatically-accessing-the-zumlink-cli)
+- [Home Directory](#home-directory)
+- [/home/devuser/bin Helper Scripts](#home-devuser-bin-helper-scripts)
+- [PTP directory](#ptp-directory)
+- [PTP directory Files](#ptp-directory-files)
+- [Manually Accessing the ZumLink CLI](#manually-accessing-the-zumlink-cli)
+    - [Execute the **cliBridge** Command with NO Arguments](#execute-the-clibridge-command-with-no-arguments)
+    - [Execute the **cliBridge** Command with a CLI Argument](#execute-the-clibridge-command-with-a-cli-argument)
+- [Programmatically Accessing the ZumLink CLI](#programmatically-accessing-the-zumlink-cli)
 
 --------------------------------------------------------------------------------
 
@@ -24,10 +27,10 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 
 **/home/devuser/apps/template**
 - Example of what an app directory should look like.
-- Contains a sample **run** script that can be used to launch the application if following the automatic service startup procedure described in **[[App Setup|App-Setup]]**.
+- Contains a sample **run** script that can be used to launch the application if following the automatic service startup procedure described in **[[App Setup]]**.
 
 **/home/devuser/service**
-- The location for service links that support automatic app startup. (See **[[App Setup|App-Setup]]** for more information.)
+- The location for service links that support automatic app startup. (See **[[App Setup]]** for more information.)
 
 **/home/devuser/bin**
 - Contains optional helper scripts that bundle package installation and service setup for some common tools or platforms.
@@ -38,7 +41,7 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 
 **add-service.sh**
 - Automates the creation of a service directory and run script for an existing app.
-- See **[[App Setup|App-Setup]]** for an example.
+- See **[[App Setup]]** for an example.
 
 **install-buildtools.sh**
 - Installs compilers and other build toolchain programs and libraries.
@@ -76,7 +79,7 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 
 **IMPORTANT:** The Z9-P/PE does NOT maintain the system date through a power cycle, and must resynchronize with a network time server after a cold boot.
 
-By default, NTP is configured in the **[[ZumLink CLI|ZumLink-CLI]]** to contact a network time server. This script is useful **only** if the default behavior is disabled and NTP must be set up directly.
+By default, NTP is configured in the **[[ZumLink CLI]]** to contact a network time server. This script is useful **only** if the default behavior is disabled and NTP must be set up directly.
 
 ### PTP directory
 **NOTE:** "PTP" refers to the [Picture Transfer Protocol](https://en.wikipedia.org/wiki/Picture_Transfer_Protocol) upon which file transfer functionality is based.
@@ -88,11 +91,11 @@ By default, NTP is configured in the **[[ZumLink CLI|ZumLink-CLI]]** to contact 
 - See **[[Transfer Files|Transfer-Files]]** for more information on using this directory to upload or download files to the Z9-P/PE.
 - Files placed here with extensions recognized by the Z9-P/PE are automatically be processed. These file extensions are:
 
-| **Extension**  | **File Type**                    |
-| -------------- | -------------------------------- |
-| .pkg; .pkg.txt | Interface board firmware updates |
-| .cfg; .cfg.txt | Configuration changes            |
-| .fcf; .fcf.txt | Radio module firmware updates    |
+**Extension**  | **File Type**
+-------------- | --------------------------------
+.pkg; .pkg.txt | Interface board firmware updates
+.cfg; .cfg.txt | Configuration changes
+.fcf; .fcf.txt | Radio module firmware updates
 
 **NOTE:** Some versions of Windows have PTP drivers that do not recognize the the ".pkg", ".cfg", and ".fcf" extensions. Appending ".txt" to the filename will work around this issue and allow Windows to transfer the file to the Z9-P/PE.
 
@@ -124,7 +127,7 @@ See detailed information about the individual files in the [ZumLink Z9-P/Z9-PE U
 
 ### Manually Accessing the ZumLink CLI
 
-If logged in as "devuser", you can access **[[ZumLink CLI|ZumLink-CLI]]** functionality in two ways.
+If logged in as "devuser", you can access **[[ZumLink CLI]]** functionality in two ways.
 
 - [Execute the **cliBridge** Command with NO Arguments](#execute-the-clibridge-command-with-no-arguments)
 - [Execute the **cliBridge** Command with a CLI Argument](#execute-the-clibridge-command-with-a-cli-argument)

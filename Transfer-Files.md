@@ -1,11 +1,12 @@
 
-There are three different ways to transfer files from your computer to a ZumIQ-enabled Z9-P Series device:
+There are three different ways to transfer files from your computer to a ZumIQ-enabled device:
 
-* [**Upload via PTP Drag-and-Drop Interface**](#upload-via-ptp-drag-and-drop-interface)
-* [**Download via PTP Drag-and-Drop Interface**](#download-via-ptp-drag-and-drop-interface)
-    - Uses the PTP Drag-and-Drop interface in Windows File Explorer for both uploads and downloads.
-    - Requires Micro-USB cable connection directly to the unit.
-    - Files must be transferred via the */ptp* directory in the development environment.
+- [Upload via PTP Drag-and-Drop Interface](#upload-via-ptp-drag-and-drop-interface)
+- [Download via PTP Drag-and-Drop interface](#download-via-ptp-drag-and-drop-interface)
+- [Upload via Website](#upload-via-website)
+- [Download via Website](#download-via-website)
+- [Upload via SCP](#upload-via-scp)
+- [Download via SCP](#download-via-scp)
 
 * [**Upload via Website**](#upload-via-website)
 * [**Download via Website**](#download-via-website)
@@ -23,7 +24,7 @@ There are three different ways to transfer files from your computer to a ZumIQ-e
 
 ## Upload via PTP Drag-and-Drop Interface
 
-**1.** Using a Micro-USB cable, connect the Micro-USB port on the Z9-P/PE to a USB port on your computer.
+**1.** Using a Micro-USB cable, connect the Micro-USB port on the device to a USB port on your computer.
 
 **2.** If drivers have not yet been installed, driver installation will start. You may be prompted to allow this to happen.
 
@@ -31,7 +32,7 @@ There are three different ways to transfer files from your computer to a ZumIQ-e
 
 <img src="images/file-explorer-ptp-device.png" />
 
-**4.** Open the ZumLink device. It will contain a single folder with the device serial number as its name. Inside this folder are a number of configuration and informational files. See **[[Linux Environment - PTP Directory|Linux-Environment#ptp-directory]]**.
+**4.** Open the device. It will contain a single folder with the device serial number as its name. Inside this folder are a number of configuration and informational files. See **[[Linux Environment - PTP Directory|Linux-Environment#ptp-directory]]**.
 
 <img src="images/file-explorer-ptp-contents.png" />
 
@@ -57,22 +58,22 @@ There are three different ways to transfer files from your computer to a ZumIQ-e
 
 **4.** The files will appear in the device folder in File Explorer. Drag-and-drop or copy-and-paste them out of File Explorer to your desired destination.
 
-**NOTE:** When copying files off of the Z9-P/PE, you don't need to modify the file extension.
+**NOTE:** When copying files off of the device, you don't need to modify the file extension.
 
 **NOTE:** Files can't be deleted from File Explorer. They must be removed using the **rm** command when logged into the unit as **devuser**.
 
 
 ## Upload via Website
 
-**1.** Open a web browser and enter the IP address of the desired Z9-P/PE in the address bar.
+**1.** Open a web browser and enter the IP address of the desired device in the address bar.
 
-**NOTE:** The default IP address of the Z9-PE is 192.168.111.100. See the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for detailed instructions on how to configure the Z9-PE network settings.
+**NOTE:** The default IP address of the device is 192.168.111.100. See the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for detailed instructions on how to configure network settings.
 
 **2.** Select the **File Upload** link.
 
 <img src="images/website-file-upload.png"/>
 
-**3.** If prompted, login to the Z9-P/PE.
+**3.** If prompted, login to the device.
 
 **4.** Click **Choose File** to select the file to upload.
 
@@ -84,7 +85,7 @@ There are three different ways to transfer files from your computer to a ZumIQ-e
 
 <img src="images/website-send-file.png" />
 
-**7.**The file is now available on the Z9-PE in the */ptp* directory:
+**7.**The file is now available on the device in the */ptp* directory:
 ```bash
     devuser@freewave-ib:~$ cd /ptp
     devuser@freewave-ib:/ptp$ ls
@@ -98,9 +99,9 @@ There are three different ways to transfer files from your computer to a ZumIQ-e
 
 **2.** Copy or move files into the */ptp* directory.
 
-**3.** Open a web browser and enter the IP address of the desired Z9-PE in the address bar.
+**3.** Open a web browser and enter the IP address of the desired device in the address bar.
 
-**NOTE:** The default IP address of the Z9-PE is 192.168.111.100. See the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for detailed instructions on how to configure the Z9-PE network settings.
+**NOTE:** The default IP address of the device is 192.168.111.100. See the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for detailed instructions on how to configure the device network settings.
 
 **4.** Select the **User Data - Drag and Drop Files** link.
 
@@ -122,14 +123,14 @@ There are three different ways to transfer files from your computer to a ZumIQ-e
     hello.py                                      100%  157     0.2KB/s   00:00
     C:\demo>
 ```
-**2.** The file is now available on the Z9-PE in the */ptp* directory:
+**2.** The file is now available on the device in the */ptp* directory:
 ```bash
     freewave-ib:/ptp$ ls
     boot_results.txt       fw_upgrade_result.txt   help.txt           sys_info.txt
     config.txt             hello.py                layout.txt
     freewave-ib:/ptp$
 ```
-**NOTE:** Using **scp**, developers are not limited to only using the */ptp* directory. Files can be copied directly to any location on the Z9-PE, including directly into */home/devuser/apps*.
+**NOTE:** Using **scp**, developers are not limited to only using the */ptp* directory. Files can be copied directly to any location on the device, including directly into */home/devuser/apps*.
 
 
 ## Download via SCP

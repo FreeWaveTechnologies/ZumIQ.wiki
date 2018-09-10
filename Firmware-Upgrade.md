@@ -1,6 +1,6 @@
-This is the basic procedure to upgrade firmware on a ZumIQ-enabled Z9-P Series device. It assumes that your device is already licensed for ZumIQ functionality. 
+This is the basic procedure to upgrade firmware on a ZumIQ-enabled device. It assumes that your device is already licensed for ZumIQ functionality. 
 
-**WARNING:** DO NOT downgrade to non-ZumIQ capable versions of ZumLink firmware (1.0.3.x, 1.0.4.x). Doing so could render the device non-functional. See **[[Known Issues|Known-Issues]]** for more information.
+**WARNING:** DO NOT downgrade to non-ZumIQ capable versions of ZumLink firmware (1.0.3.x, 1.0.4.x). Doing so could render the device non-functional. See **[[Known Issues]]** for more information.
 
 ### 1) Obtain firmware
 
@@ -14,7 +14,7 @@ The base firmware package contains the main device operating system and services
 
 where **XXXX** is the version number, and **YY** is the build number.
 
-The base firmware can be loaded by dragging and dropping it in Windows, uploading via the device website, or for expert users, using "scp" (see **[[Transfer Files|Transfer-Files]]** for the procedure).
+The base firmware can be loaded by dragging and dropping it in Windows, uploading via the device website, or for expert users, using "scp" (see **[[Transfer Files]]** for the procedure).
 
 The base firmware takes ~4-5 minutes to install once the files is copied/uploaded, during which time the LEDs on the front will blink in a variety of patterns. When complete, the unit will reboot. DO NOT REMOVE POWER DURING THE FIRMWARE UPDATE OPERATION.
 
@@ -26,7 +26,7 @@ The development environment firmware package contains a template for a Debian Li
 
 where **XXXX** is the version number, and **YY** is the build number.
 
-The development environment firmware can be loaded by dragging and dropping it in Windows, uploading via the device website, or for expert users, using "scp" (see **[[Transfer Files|Transfer-Files]]** for the procedure).
+The development environment firmware can be loaded by dragging and dropping it in Windows, uploading via the device website, or for expert users, using "scp" (see **[[Transfer Files]]** for the procedure).
 
 The development environment firmware takes ~6-7 minutes to install once the file is copied/uploaded, during which time the LEDs on the front will blink in a variety of patterns. DO NOT REMOVE POWER DURING THE FIRMWARE UPDATE OPERATION.
 

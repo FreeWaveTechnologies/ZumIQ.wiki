@@ -1,7 +1,9 @@
-All ZumLink Z9-P Series products support a CLI (command-line interface) for configuration and management of the device. This section covers CLI usage common for app development tasks. 
+All products that support ZumIQ include the ZumLink command-line interface (CLI) for configuration and management of the device. This section covers CLI usage common for app development tasks. 
 
-* See the **[[Logging In|Logging-In]]** procedure to access the CLI.
+* See the **[[Logging In]]** procedure to access the CLI.
 * See the the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for information about general CLI use and a list of all configurable settings.
+
+**NOTE:** Many settings in the CLI are applicable only to the Z9-P Series radio products and will have no effect on the behavior of the ZumIQ Application Server.
 
 #### Contents
 
@@ -12,7 +14,7 @@ All ZumLink Z9-P Series products support a CLI (command-line interface) for conf
     - [Dump Format](#dump-format)
     - [Settings Layout](#settings-layout)
 * **Configuration Commands**
-    - [Rebooting the Radio](#rebooting-the-radio)
+    - [Rebooting the Device](#rebooting-the-device)
     - [Setting Factory Defaults](#setting-factory-defaults)
     - [Saving Configuration Changes](#saving-configuration-changes)
 * **Developer Environment Commands**
@@ -29,7 +31,7 @@ All ZumLink Z9-P Series products support a CLI (command-line interface) for conf
 
 ## System Commands
 
-Once in the ZumLink CLI, there are a number of commands that can be issued and settings that can be configured. This section describes the commands and settings most pertinent to app development. Details on commands and settings can be found in the [ZumLink Z9-P/Z9-PE User Manual]( http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
+Once in the CLI, there are a number of commands that can be issued and settings that can be configured. This section describes the commands and settings most pertinent to app development. Details on commands and settings can be found in the [ZumLink Z9-P/Z9-PE User Manual]( http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
 
 ### Getting Help
 
@@ -120,26 +122,26 @@ Results in:
 
 #### Page Descriptions
 
-| **Page**             | **Description**
-| -------------------- | ----------------------------------------------------------------|
-| Com1                 | Configuration of COM1 serial port                               |
-| Com2                 | Configuration of COM2 serial port                               |
-| config               | Commands to manage configuration                                |
-| dataPath             | Configuration of how data is handled                            |
-| date                 | Contains assorted date and time parameters                      |
-| encryption           | Configuration of radio encryption parameters                    |
-| license              | Configuration of license settings                               |
-| localDiagnostics     | Read-only local diagnostics information                         |
-| network              | Configuration of Ethernet port and other network settings       |
-| networkStats         | Read-only network statistics                                    |
-| ntp                  | Configuration of Network Time Protocol settings                 |
-| radioSettings        | Configuration of the radio module                               |
-| radioSettingsHelpers | Gives feedback on validity of radio settings                    |
-| security             | Configuration of miscellaneous security settings                |
-| services             | Configuration of miscellaneous services                         |
-| snmp                 | Configuration of SNMP security settings                         |
-| system               | System-level commands                                           |
-| systemInfo           | Mostly read-only device description and identification settings |
+**Page**             | **Description**
+-------------------- | ----------------------------------------------------------------
+Com1                 | Configuration of COM1 serial port
+Com2                 | Configuration of COM2 serial port
+config               | Commands to manage configuration
+dataPath             | Configuration of how data is handled
+date                 | Contains assorted date and time parameters
+encryption           | Configuration of radio encryption parameters
+license              | Configuration of license settings
+localDiagnostics     | Read-only local diagnostics information
+network              | Configuration of Ethernet port and other network settings
+networkStats         | Read-only network statistics
+ntp                  | Configuration of Network Time Protocol settings
+radioSettings        | Configuration of the radio module
+radioSettingsHelpers | Gives feedback on validity of radio settings
+security             | Configuration of miscellaneous security settings
+services             | Configuration of miscellaneous services
+snmp                 | Configuration of SNMP security settings
+system               | System-level commands
+systemInfo           | Mostly read-only device description and identification settings
 
 
 ### Seeing All Settings
@@ -279,29 +281,29 @@ The general form is:
 
 
 
-| **Metadata Type** | **Description** |
-|-------------------|-----------------|
-| default           | The default value of this setting. |
-| description       | A detailed description of the setting. |
-| max               | The maximum allowable value. |
-| min               | The minimum allowable value. |
-| modbus            | The Modbus register holding the value of the setting. |
-| options           | A dictionary of discrete options for multiple-choice settings. When read, the name of the option will be returned, but the option can be set either by its name or its numeric value. |
-| size              | The size of text field in characters. |
-| tags              | A collection of tags indicating the scope of this setting. |
-| title             | A short description of the setting. |
-| type              | Internal data type representing this setting. Settings of type "execute" are commands that do some additional internal processing that may or may not return a value. |
+**Metadata Type** | **Description** 
+----------------- | ---------------
+default           | The default value of this setting.
+description       | A detailed description of the setting.
+max               | The maximum allowable value.
+min               | The minimum allowable value.
+modbus            | The Modbus register holding the value of the setting.
+options           | A dictionary of discrete options for multiple-choice settings. When read, the name of the option will be returned, but the option can be set either by its name or its numeric value.
+size              | The size of text field in characters.
+tags              | A collection of tags indicating the scope of this setting.
+title             | A short description of the setting.
+type              | Internal data type representing this setting. Settings of type "execute" are commands that do some additional internal processing that may or may not return a value.
 
 
 ## Configuration Commands
 
 There are a number of configuration commands on the **config** page. The most commonly use are these three:
 
-* Rebooting the Radio
+* Rebooting the Device
 * Setting Factory Defaults
 * Persisting Configuration Changes
 
-### Rebooting the Radio
+### Rebooting the Dadio
 
 Execute the **reset now** command:
 
@@ -311,13 +313,13 @@ Execute the **reset now** command:
     devuser@freewave-ib:~$ exit
 
 
-**NOTE:**  Unlike other CLI commands, there is no RESULT line that follows this command. The radio simply reboots.
+**NOTE:**  Unlike other CLI commands, there is no RESULT line that follows this command. The device simply reboots.
 
 ### Setting Factory Defaults
 
 **WARNING!** Factory defaults are applied immediately.
 
-When connected to the radio using a network connection, that network connection is lost, and you won't be able to contact the radio again. This command should only be executed when you have physical access to the radio and can configure it via Micro-USB port.
+When connected to the device using a network connection, that network connection is lost, and you won't be able to contact the device again. This command should only be executed when you have physical access to the device and can configure it via Micro-USB port.
 
 Execute the **factoryDefaults set** command:
 
@@ -328,7 +330,7 @@ Execute the **factoryDefaults set** command:
 
     freewave-ib login:
 
-**NOTE:** Resetting factory defaults only affects the ZumLink CLI settings. It does NOT impact any files or apps in the Linux filesystem.
+**NOTE:** Resetting factory defaults only affects the CLI settings. It does NOT impact any files or apps in the Linux filesystem.
 
 ### Saving Configuration Changes
 
@@ -346,38 +348,14 @@ Execute the **save now** command to save changes to flash, so that the changes a
 
 ### Resetting the Linux File System
 
-To completely reset the Linux File System to a pristine state, the **rteReset** command is used. ("rte" is the abbreviation for Runtime Environment). This provides a factory default version useful for development and testing, with the exception of the */ptp* directory, which is not affected.
+To completely reset the Linux File System to a pristine state, the same procedure to activate ZumIQ can be used.
 
-**WARNING:** Back up all files or data prior to resetting the developer environment.
-
- The */ptp* directory can be used to back up files on the device since it is preserved between resets. All other directories off of "/" are wiped out and reset. 
+**WARNING:** This will erase all files in the Linux file system EXCEPT the */ptp* directory, which can be used to back up any critical files on the unit itself. All other directories off of "/" are wiped out and reset. 
  
-**FreeWave Recommends:** Create a single **tar** file for storage in the */ptp* directory to minimize interference with ZumLink system files.
+**FreeWave Recommends:** When backing up files in the */ptp* directory, create a single **tar** file for storage to minimize interference with system files.
 
-1. Execute **rteReset Hard** to stage the reset
-2. Execute **reset now** to reboot the radio and restore a pristine copy of the developer Linux filesystem:
+Once any files are backed up, follow the procedure described in **[[Activating ZumIQ]]** to reset the Linux file system.
 
-```
->rteReset Hard
-rteReset=Runtime environment hard reset scheduled for next boot.
-RESULT:0:OK
->
->reset now
-
-The system is going down for reboot NOW!(console) (Fri Aug 25 21:59:19 2017):
-```
-
-To cancel the reset after executing **rteReset Hard** but before rebooting, execute the **rteReset Cancel** command:
-
-```
->rteReset Hard
-rteReset=Runtime environment hard reset scheduled for next boot.
-RESULT:0:OK
->
->rteReset Cancel
-rteReset=Runtime environment reset cancelled.
-RESULT:0:OK
-```
 
 ## Key Settings
 
@@ -400,11 +378,11 @@ The SystemInfo page contains (mostly) read-only properties related to the identi
 
 **Setting**           | **Description**
 --------------------- | ---------------
-serialNumber          | The device serial number.
-radioFirmwareVersion  | The radio module firmware version.
+serialNumber          | The device serial number (Z9-P/PE only).
+radioFirmwareVersion  | The radio module firmware version (Z9-P/PE only).
 deviceName            | The user-supplied device name (writable).
 deviceId              | The Modbus ID of the device (writable).
-deviceFirmwareVersion | The base ZumLink firmware.
+deviceFirmwareVersion | The base device firmware version.
 rteVersion            | The running version of the developer environment.
 rteTemplateVersion    | The developer environment template version.
 license               | This lists any licenses applied to this unit. <br>**NOTE:** "Custom Apps" indicates that the unit is licensed for app development.
@@ -412,7 +390,7 @@ license               | This lists any licenses applied to this unit. <br>**NOTE
 
 ### COM1 and COM2 Pages
 
-These pages contain configurable parameters for the two serial ports on the front of the Z9-P/PE.
+These pages contain configurable parameters for the two serial ports on the front of the device.
 
 **NOTE:** Most serial port settings are familiar. The **handler** setting requires additional explanation.
 
@@ -437,9 +415,9 @@ nameserver_address2 | Secondary DNS server IP address.
 
 ### NTP Page
 
-Accurate system time is critical to many applications and is generally required when installing packages using **apt-get** from the Linux command line. By default, the ZumLink unit will attempt to retrieve its time from a network time server (*time.nist.gov* is the default). 
+Accurate system time is critical to many applications and is generally required when installing packages using **apt-get** from the Linux command line. By default, device will attempt to retrieve its time from a network time server (*time.nist.gov* is the default). 
 
-**IMPORTANT:** The Z9-P/PE has no battery backed real-time clock. Its time MUST BE synchronized with network time servers whenever it is power cycled.
+**IMPORTANT:** There is no battery backed real-time clock. Time MUST BE synchronized with network time servers whenever it is power cycled.
 
 **NOTE:** Using the **setdate.sh** script at the Linux command line will attempt to set the time while the system remains powered. However, to ensure that settings are available at boot, they MUST BE configured using the NTP page.
 
@@ -456,9 +434,9 @@ ntpDate     | Forces a sync with NTP servers.
 
 ### Security Page
 
-These settings support disabling interfaces to reduce the attack surface of the Z9-P/PE.
+These settings support disabling interfaces to reduce the attack surface of the device.
 
-**NOTE**: Changes to settings on the **security** page require a reboot to take effect, either by executing "**reset now**" in the CLI or by power-cycling the Z9-P/PE.
+**NOTE**: Changes to settings on the **security** page require a reboot to take effect, either by executing "**reset now**" in the CLI or by power-cycling the device.
 
 **enablePtpInterface**
 
@@ -469,7 +447,7 @@ Controls whether or not the PTP interface is available
 true      | PTP (drag-and-drop) interface is enabled.
 false     | PTP (drag-and-drop) interface is disabled.
 
-**NOTE:** When disabled, the ZumLink device will not be present in Windows File Explorer, and drag-and-drop configuration will not be available
+**NOTE:** When disabled, the device will not be present in Windows File Explorer, and drag-and-drop configuration will not be available
 
 **enableEthernetLogin**
 
@@ -487,5 +465,5 @@ false     | SSH logins are disabled.
 
 **timeOutCli**
 
-This setting defines the amount of time (in seconds) that the CLI remains active without any user input. After this timeout expires, the user is dropped back to the Bash shell (if logged in as "devuser"), or the connection to the ZumLink device is closed (if logged in as "admin")
+This setting defines the amount of time (in seconds) that the CLI remains active without any user input. After this timeout expires, the user is dropped back to the Bash shell (if logged in as "devuser"), or the connection to the device is closed (if logged in as "admin")
 
