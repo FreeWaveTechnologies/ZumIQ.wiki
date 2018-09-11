@@ -8,7 +8,7 @@ This wiki and associated sample code are intended to provide an introduction to 
 
 Additional details are in the [More Information](#more-information) section.
 
-For supported device and runtime environmnent fimrware versions, see the **[[Release Notes]]**.
+For supported device and runtime environment firmware versions, see the **[[Release Notes]]**.
 
 If you've just obtained a new ZumIQ-enabled device, start with **[[Activating ZumIQ]]** to enable the developer account.
 

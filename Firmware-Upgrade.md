@@ -1,6 +1,6 @@
 This is the basic procedure to upgrade firmware on a ZumIQ-enabled device. It assumes that your device is already licensed for ZumIQ functionality. 
 
-### Firmware Compatability
+### Firmware Compatibility
 
 * Device firmware versions 1.0.4.x and v1.0.6.0 **ARE NOT** RF compatible with device firmware version v1.1.0.1 when operating at 250 kbps and 500 kbps data rates. 
 * Device firmware versions 1.0.4.x and v1.0.6.0 **ARE** compatible with device firmware version v1.1.0.1 when operating at 115.2 kbps, 1 Mbps, and 4 Mbps data rates. 
@@ -40,7 +40,7 @@ The radio firmware take only a few seconds to install once the files are copied/
 
 ### 3) Load development environment firmware package
 
-**NOTE:** Loading a new development environment firmware is not necessary when upgrading the base device firmware if you are not using the ZumIQ functionality or if you already have an application running in the ZumIQ environment on your device that you are satisifed with.
+**NOTE:** Loading a new development environment firmware is not necessary when upgrading the base device firmware if you are not using the ZumIQ functionality or if you already have an application running in the ZumIQ environment on your device that you are satisfied with.
 
 The development environment firmware package contains a template for a Debian Linux-based development sandbox. It must be installed after the base firmware package with the corresponding firmware version. The file has the naming convention:
 

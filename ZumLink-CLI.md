@@ -303,7 +303,7 @@ There are a number of configuration commands on the **config** page. The most co
 * Setting Factory Defaults
 * Persisting Configuration Changes
 
-### Rebooting the Dadio
+### Rebooting the Radio
 
 Execute the **reset now** command:
 
