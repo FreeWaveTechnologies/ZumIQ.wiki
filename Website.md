@@ -87,17 +87,17 @@ To change settings:
 
 ### Network Diagnostics
 
-This page gives control over the behavior of network diagnostic features.
+This page displays network diagnostics information.
 
 <img src="images/ZLweb-network-diagnostics.png" />
 
 **Download Support Bundle** - Downloads a zip file containing various configuration, system diagnostics, and network diagnostics information. This is a snapshot of the status of the unit, and should be provided to FreeWave customer support if there are issues or questions regarding system performance.
 
-**Clear Stats** - *TBD*
+**Clear Stats** - Clears several diagnostics counters.
 
-**Refresh Network Diagnostics** - *TBD*
+**Refresh Network Diagnostics** - Scans the network and displays a list of all radios detected along with their diagnostics information. This may take some time to run. **NOTE** There must be a radio configured as a Gateway in the network for this feature to work.
 
-**Save Network Diagnostics** - *TBD*
+**Save Network Diagnostics** - Exports diagnostics information to a file in JSON format.
 
 ### Help
 
