@@ -112,5 +112,8 @@ If the runtime environment template version is not the expected value, contact [
 
 ### Licenses (licenses)
 
-From the factory, a unit purchased with the ZumIQ feature enabled will have **Custom Applications** listed in the Licenses property. If you are interested in upgrading an existing unit to have ZumIQ functionality, or if you purchased a ZumIQ-enabled unit and this field is blank, contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
+From the factory, a unit purchased with the ZumIQ feature will not have a license key installed and this field will be blank. If you are interested in enabling the ZumIQ functionality, contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
+
+
+Once licensed, this field will display **"Custom Apps"**.
 

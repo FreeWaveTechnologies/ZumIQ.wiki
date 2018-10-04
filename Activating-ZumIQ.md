@@ -1,4 +1,4 @@
-As a security measure, ZumIQ-enabled products are shipped with ZumIQ functionality installed, but not enabled. Before the ZumIQ **[[Linux Environment]]** can be accessed, it must first be activated.
+As a security measure, ZumIQ-enabled products are shipped with ZumIQ functionality installed, but not licensed or activated. Before the ZumIQ **[[Linux Environment]]** can be accessed, you must first obtain and install a license key from [FreeWave Customer Support](http://www.freewave.com/support/), and then activate ZumIQ.
 
 **NOTE:** This procedure can also be used to refresh the Linux environment on a previously activated unit. In this case, be sure to back up any files from the Linux environment first. See [[Resetting the Linux File System|ZumLink CLI#resetting-the-linux-file-system]] for more information.
 
@@ -30,7 +30,7 @@ RESULT:0:OK
 >
 ```
 
-The following settings should have these values on a new ZumIQ-enabled device:
+The following settings should have these values on a new ZumIQ licensed and activated device:
 
 **Setting**           | **Value (1.0.6)**           | **Value (1.1.0)**
 --------------------- | --------------------------- | ------------------------------
@@ -40,7 +40,9 @@ rteVersion            | (blank)                     | (blank)
 rteTemplateVersion    | FWT1060TB.68                | FWT1100TP.2
 licenses              | Custom Apps                 | Custom Apps
 
-(For a previously-activated unit, "rteVersion" will be the same as "rteTemplateVersion")
+**NOTE:** For an unlicensed unit, the "licenses" field will be blank.
+
+**NOTE:** For a previously-activated unit, "rteVersion" will be the same as "rteTemplateVersion".
 
 If any of these settings are incorrect, see [[Troubleshooting firmware version or license issues|Check-Version#troubleshooting-firmware-version-or-license-issues]].
 
