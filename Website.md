@@ -56,7 +56,7 @@ This page allows the user to explore settings organized by the device page. The 
 * [[Drag-and-Drop|Transfer-Files#upload-via-ptp-drag-and-drop-interface]] a config file onto the device folder in File Explorer.
 * Use the **[[ZumLink CLI]]** via a [[serial connection|Logging-In#serial-connection]] through the USB port.
 * Use the **[[ZumLink CLI]]** via an [[SSH connection|Logging-In#ssh-connection]] over the network.
-* Use [Configuration Mode](#configuration-mode). 
+* Use the [Configuration](#configuration) page. 
 * Use the [Web CLI](#web-cli).
 
 <img src="images/ZLwebpic4.png" />
