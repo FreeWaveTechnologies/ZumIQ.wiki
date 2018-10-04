@@ -7,7 +7,7 @@ This document contains frequently asked questions about using the ZumIQ developm
 - [Why can I copy a file larger than 1GB onto the unit, but I can't create one larger than 1GB from the unit?](#why-can-i-copy-a-file-larger-than-1gb-onto-the-unit-but-i-cant-create-one-larger-than-1gb-from-the-unit)
 - [I used **passwordRestoreDefaults** to reset my password, but I still can't log in](#i-used-passwordrestoredefaults-to-reset-my-password-but-i-still-cant-log-in)
 - [Why does the CLI show me logged in as admin when I enter it using cliBridge from the devuser account?](#why-does-the-cli-show-me-logged-in-as-admin-when-i-enter-it-using-clibridge-from-the-devuser-account)
-- [Serial communication using Com2 works, but not using Com1 with the same settings](#serial-communication-using-com2-works--but-not-using-com1-with-the-same-settings)
+- [Serial communication using Com2 works, but not using Com1 with the same settings](#serial-communication-using-com2-works-but-not-using-com1-with-the-same-settings)
 - [pip install fails with "No space left on device"](#pip-install-fails-with-no-space-left-on-device)
 - [How do I test for Internet connectivity?](#how-do-i-test-for-internet-connectivity)
 - [How do I change my password?](#how-do-i-change-my-password)
