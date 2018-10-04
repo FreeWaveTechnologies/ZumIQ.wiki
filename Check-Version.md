@@ -106,7 +106,7 @@ If after activation the runtime environment version is not the expected value, c
 
 ### Rte Template Version (rteTemplateVersion)
 
-As the name suggests, this it the template of the runtime **[[Linux Environment]]**. It will be copied into the Runtime Environment when ZumIQ is activated for the first time (See **[[Activating ZumIQ]]**, or whenever the Linux environment is reset (see [Resetting the Linux File System](#resetting-the-linux-file-system)).
+As the name suggests, this it the template of the runtime **[[Linux Environment]]**. It will be copied into the Runtime Environment when ZumIQ is activated for the first time (See **[[Activating ZumIQ]]**, or whenever the Linux environment is reset (see [[Resetting the Linux File System|ZumLink CLI#resetting-the-linux-file-system]]).
 
 If the runtime environment template version is not the expected value, contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
 
