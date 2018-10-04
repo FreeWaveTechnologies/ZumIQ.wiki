@@ -1,4 +1,4 @@
-The device website provides a means to quickly view or change settings and upload files and firmware updates. It operates in two modes. By default, device settings cannot be changed directly. In configuration mode, however, device settings can be changed. [[Configuration Mode|Website#configuration-mode]] is discussed below.
+The device website provides a means to quickly view or change settings and upload files and firmware updates. It operates in two modes. By default, device settings cannot be changed directly.
 
 Additional information on website use can be found in the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
 
@@ -7,8 +7,8 @@ Additional information on website use can be found in the [ZumLink Z9-P/Z9-PE Us
 
 #### Contents
 
-- [Pages](#pages)]
-    - [User Data - Drag and Drop Files](#user-data-drag-and-drop-files)
+- [Pages](#pages)
+    - [User Data - Drag and Drop Files](#user-data---drag-and-drop-files)
     - [File Upload](#file-upload)
     - [System Info](#system-info)
     - [Configuration](#configuration)
