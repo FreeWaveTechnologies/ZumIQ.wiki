@@ -303,7 +303,7 @@ There are a number of configuration commands on the **config** page. The most co
 * Setting Factory Defaults
 * Persisting Configuration Changes
 
-### Rebooting the Radio
+### Rebooting the Device
 
 Execute the **reset now** command:
 
