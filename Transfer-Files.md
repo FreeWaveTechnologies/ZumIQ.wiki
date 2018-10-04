@@ -8,20 +8,6 @@ There are three different ways to transfer files from your computer to a ZumIQ-e
 - [Upload via SCP](#upload-via-scp)
 - [Download via SCP](#download-via-scp)
 
-* [**Upload via Website**](#upload-via-website)
-* [**Download via Website**](#download-via-website)
-    - Uses the **File Upload** feature of the website for uploading files.
-    - Uses the **User Data - Drag and Drop Files** page for downloading files.
-    - Requires an IP network connection to the unit.
-    - File must be transferred via the */ptp* directory in the development environment.
-
-* [**Upload via SCP**](#upload-via-scp)
-* [**Download via SCP**](#download-via-scp)
-    - Uses **scp** to upload to or download from the unit.
-    - Requires an IP network connection to the unit.
-    - Files can be transferred via any directory in the development environment.
-
-
 ## Upload via PTP Drag-and-Drop Interface
 
 **1.** Using a Micro-USB cable, connect the Micro-USB port on the device to a USB port on your computer.
