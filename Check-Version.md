@@ -2,7 +2,7 @@ These are instructions to check a unit's ZumIQ version and license status.
 
 #### Contents
 
-* [Check version from the CLI](check-version-from-the-cli)
+* [Check version from the CLI](#check-version-from-the-cli)
 * [Check version from the Website](#check-version-from-the-website)
 * [Troubleshooting firmware version or license issues](#troubleshooting-firmware-version-or-license-issues)
 
