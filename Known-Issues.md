@@ -2,8 +2,8 @@ This document contains known issues of ZumIQ-enabled devices and the ZumIQ devel
 
 #### Contents
 
-- [Downgrade 1.0.6 to earlier versions of ZumLink firmware is not supported](#downgrade-1-0-6-to-earlier-versions-of-zumlink-firmware-is-not-supported)
-- [The web page isn't available for several minutes after the unit comes up from a reboot](#the-web-page-isn-t-available-for-several-minutes-after-the-unit-comes-up-from-a-reboot)
+- [Downgrade 1.0.6 to earlier versions of ZumLink firmware is not supported](#downgrade-106-to-earlier-versions-of-zumlink-firmware-is-not-supported)
+- [The web page isn't available for several minutes after the unit comes up from a reboot](#the-web-page-isnt-available-for-several-minutes-after-the-unit-comes-up-from-a-reboot)
 - [Security page settings require a reboot to take effect](#security-page-settings-require-a-reboot-to-take-effect)
 - [RSA (SSH) id changes on firmware upgrade/downgrade](#rsa-ssh-id-changes-on-firmware-upgradedowngrade)
 - [Reboot required after applying a license file](#reboot-required-after-applying-a-license-file)
