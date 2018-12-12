@@ -399,7 +399,7 @@ These pages contain configurable parameters for the two serial ports on the fron
 TerminalServer | The default setting. Serial data is passed through to the Ethernet port on the TCP port assigned to the TerminalServerPort setting.
 Cli            | The FreeWave CLI is exposed on the serial port.
 Trace          | The FreeWave CLI is exposed on the serial port with trace enabled (for FreeWave internal use only).
-Setup          | The serial port is setup and then released to the operating system for control. When set for COM1, COM1 will be accessible as */dev/ttyO5*. When set for COM2, COM1 will be accessible as */dev/ttyO1* |
+Setup          | The serial port is setup and then released to the operating system for control. When set for COM1, COM1 will be accessible as */dev/ttyO5*. When set for COM2, COM2 will be accessible as */dev/ttyO1* |
 
 
 ### Network Page
