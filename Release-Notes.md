@@ -4,6 +4,7 @@ ZumIQ is supported by the following firmware versions:
 ----------- | ------------------ | ------------------------ | ----------------
 1.0.6       | FWT1060TB.68       | FWT1060TB.68             | October 2017
 1.1.0       | FWT1101TB.17       | FWT1100TP.2              | September 2018
+1.1.1       | FWT1112TB.45       | FWT1112TP.55             | January 2019
 
 Note that either runtime environment version will run on either device version.
 
@@ -35,6 +36,18 @@ Note that either runtime environment version will run on either device version.
 * nano
 * Beta OpenPLC install script
 
+## 1.1.1 (January 2019)
+
+**[[Installed Packages|Installed-Packages-(1.1.1)]]**
+
+### Notable Changes
+*TBD*
+  
+### Notable Additions
+*TBD*
+
+### Notable Removals
+*TBD*
 
 
 
