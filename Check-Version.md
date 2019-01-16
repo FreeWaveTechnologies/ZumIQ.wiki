@@ -41,13 +41,13 @@ Results in something similar to:
 
 **3.** Verify the following settings:
 
-**Setting**           | **Value (1.0.6)**           | **Value (1.1.0)**
---------------------- | --------------------------- | ------------------------------
-radioFirmwareVersion  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only)
-deviceFirmwareVersion | FWT1060TB.68                | FWT1101TB.17
-rteVersion            | FWT1060TB.68                | FWT1100TP.2
-rteTemplateVersion    | FWT1060TB.68                | FWT1100TP.2
-licenses              | Custom Apps                 | Custom Apps
+**Setting**           | **Value (1.0.6)**           | **Value (1.1.0)**              | **Value (1.1.1)**
+--------------------- | --------------------------- | ------------------------------ | ------------------------------
+radioFirmwareVersion  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.35 (Z9-P/PC/PE only)
+deviceFirmwareVersion | FWT1060TB.68                | FWT1101TB.17                   | FWT1112TB.45
+rteVersion            | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55
+rteTemplateVersion    | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55
+licenses              | Custom Apps                 | Custom Apps                    | Custom Apps
 
 If all the settings match, the radio is currently enabled for ZumIQ.
 
@@ -63,13 +63,13 @@ If any settings do not match, see [Troubleshooting firmware version or license i
 
 **2.** Verify the following settings:
 
-**Setting**             | **Value (1.0.6)**           | **Value (1.1.0)**
------------------------ | --------------------------- | ------------------------------
-Radio Firmware Version  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only)
-Device Firmware Version | FWT1060TB.68                | FWT1101TB.17
-Rte Version             | FWT1060TB.68                | FWT1100TP.2
-Rte Template Version    | FWT1060TB.68                | FWT1100TP.2
-Licenses                | Custom Apps                 | Custom Apps
+**Setting**             | **Value (1.0.6)**           | **Value (1.1.0)**              | **Value (1.1.1)**
+----------------------- | --------------------------- | ------------------------------ | ------------------------------
+Radio Firmware Version  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.35 (Z9-P/PC/PE only)
+Device Firmware Version | FWT1060TB.68                | FWT1101TB.17                   | FWT1112TB.45
+Rte Version             | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55
+Rte Template Version    | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55
+Licenses                | Custom Apps                 | Custom Apps                    | Custom Apps
 
 If all the settings match, the radio is currently enabled for ZumIQ. 
 
