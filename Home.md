@@ -34,6 +34,7 @@ If you've just obtained a new ZumIQ-enabled device, start with **[[Activating Zu
 * **[[Release Notes]]** - Supported firmware versions and changes between versions.
 * **[[Installed Packages (1.0.6)]]** - All Linux software packages included by default in version 1.0.6.
 * **[[Installed Packages (1.1.0)]]** - All Linux software packages included by default in version 1.1.0
+* **[[Installed Packages (1.1.1)]]** - All Linux software packages included by default in version 1.1.1
 
 ## More Information
 
