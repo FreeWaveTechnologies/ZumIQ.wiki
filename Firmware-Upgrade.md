@@ -2,9 +2,9 @@ This is the basic procedure to upgrade firmware on a ZumIQ-enabled device. It as
 
 ### Firmware Compatibility
 
-* Device firmware versions 1.0.4.x and v1.0.6.0 **ARE NOT** RF compatible with device firmware version v1.1.0.1 when operating at 250 kbps and 500 kbps data rates. 
-* Device firmware versions 1.0.4.x and v1.0.6.0 **ARE** compatible with device firmware version v1.1.0.1 when operating at 115.2 kbps, 1 Mbps, and 4 Mbps data rates. 
-* Device firmware versions 1.0.7.0 and v1.1.0.1 **ARE** RF compatible at all data rates 
+* Device firmware versions 1.0.4.x and v1.0.6.0 **ARE NOT** RF compatible with device firmware version v1.1.0.1 (and later) when operating at 250 kbps and 500 kbps data rates. 
+* Device firmware versions 1.0.4.x and v1.0.6.0 **ARE** compatible with device firmware version v1.1.0.1 (and later) when operating at 115.2 kbps, 1 Mbps, and 4 Mbps data rates. 
+* Device firmware versions 1.0.7.0 and v1.1.0.1 (and later) **ARE** RF compatible at all data rates 
 
 **WARNING:** DO NOT downgrade to non-ZumIQ capable versions of ZumLink firmware (1.0.3.x, 1.0.4.x, and 1.0.7.x). Doing so could render the device non-functional. See **[[Known Issues]]** for more information.
 
