@@ -40,18 +40,17 @@ in the official instructions, as noted below.
       **AmazonRootCA1.pem** file stored in a directory on your PC. To
       create the **AmazonRootCA1.pem** file:
 
-      i. In the "Certificate Created!" window, click "A root CA for
-         AWS Download".
+       i. In the "Certificate Created!" window, click "A root CA for AWS Download".
 
-      ii. Click "AmazonRootCA1".
+       ii. Click "AmazonRootCA1".
 
-      iii. The webpage will display the contents of the root CA. Press
-         Control-S on your keyboard to save the root CA as a file, 
-         in  the same directory as your certificates.
+       iii. The webpage will display the contents of the root CA. Press
+           Control-S on your keyboard to save the root CA as a file, 
+           in  the same directory as your certificates.
 
-      iv. If steps i. and ii. opened two additional tabs in your
-         browser, close the tabs.
-
+       iv. If steps i. and ii. opened two additional tabs in your
+          browser, close the tabs.
+ 
    d. Step 9 - on the Create a Policy page, again give it a
       meaningful name, like "ZumIQ policy".
 
