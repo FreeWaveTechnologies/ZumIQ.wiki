@@ -26,6 +26,7 @@ If you've just obtained a new ZumIQ-enabled device, start with **[[Activating Zu
 * **[[Transfer Files]]** - Transfer files to/from the ZumIQ development environment.
 * **[[Firmware Upgrade]]** - Firmware upgrade procedure.
 * **[[Check Version]]** - Check firmware and license to verify support for ZumIQ functionality.
+* **[[Installing AWS IoT Core]]** - Install AWS IoT Core and AWS CLI on ZumIQ.
 
 ### Reference
 
