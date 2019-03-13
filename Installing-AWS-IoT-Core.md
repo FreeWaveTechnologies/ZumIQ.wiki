@@ -28,22 +28,30 @@ in the official instructions, as noted below.
 
 2. Register your device by following the instructions [here.](https://docs.aws.amazon.com/iot/latest/developerguide/register-device.html)
    **Note the following details.**
+
    a. Step 2 - If you've already created a Thing, then you won't see
       the "You don't have any things yet" message. Click on "Create" in
       the upper-right corner to create a new Thing.
+
    b. Step 4 - Give it a  name like "ZumIQ3050", where "ZumIQ" is
       the model name and "3050" is the last 4 digits of the serial number.
+
    c. Step 6 - You want to end up with three (3) certificates and an
       **AmazonRootCA1.pem** file stored in a directory on your PC. To
       create the **AmazonRootCA1.pem** file:
+
       i. In the "Certificate Created!" window, click "A root CA for
          AWS Download".
+
       ii. Click "AmazonRootCA1".
+
       iii. The webpage will display the contents of the root CA. Press
          Control-S on your keyboard to save the root CA as a file, 
          in  the same directory as your certificates.
+
       iv. If steps i. and ii. opened two additional tabs in your
          browser, close the tabs.
+
    d. Step 9 - on the Create a Policy page, again give it a
       meaningful name, like "ZumIQ policy".
 
