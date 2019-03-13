@@ -117,7 +117,7 @@ in the official instructions, as noted below.
 ```
    The version numbers may be different, but none of the lines should be
    blank, and the `rteVersion` and `rteTemplateVersion` values should be
-   identical. If any of these lines are blank, or i` the `rteVersion` and
+   identical. If any of these lines are blank, or the `rteVersion` and
    `rteTemplateVersion` values are not identical, contact
    [support@freewave.com.](mailto:support@freewave.com)
 
