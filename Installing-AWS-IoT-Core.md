@@ -222,13 +222,13 @@ Now the device is ready for compiling and running the sample program.
 ```
     // Get from console
     // =================================================
-    #define AWS_IOT_MQTT_HOST "a3vddaxafv3egr-ats.iot.us-west-2.amazonaws.com"
+    #define AWS_IOT_MQTT_HOST "a3vddxxxxxxxxx-ats.iot.us-west-2.amazonaws.com"
     #define AWS_IOT_MQTT_PORT              443 ///< default port for MQTT/S
     #define AWS_IOT_MQTT_CLIENT_ID         "zumiq"
     #define AWS_IOT_MY_THING_NAME          "ZumIQ"
     #define AWS_IOT_ROOT_CA_FILENAME       "AmazonRootCA1.pem"
-    #define AWS_IOT_CERTIFICATE_FILENAME "870f96ebfa-certificate.pem.crt.txt"
-    #define AWS_IOT_PRIVATE_KEY_FILENAME   "870f96ebfa-private.pem.key"
+    #define AWS_IOT_CERTIFICATE_FILENAME "xxxxxxxxxx-certificate.pem.crt.txt"
+    #define AWS_IOT_PRIVATE_KEY_FILENAME   "xxxxxxxxxx-private.pem.key"
     // =================================================
 ```
 
@@ -244,7 +244,7 @@ Now the device is ready for compiling and running the sample program.
    * `AWS_IOT_MQTT_CLIENT_ID` is whatever you want. Make it meaningful.
    * `AWS_IOT_MQTT_MY_THING_NAME` is whatever you want. Make it meaningful.
    * `AWS_IOT_ROOT_CA_FILENAME` is the name of the root CA file in 'certs'.
-   * AWS_IOT_CERTIFICATE_FILENAME` is the name of the certificate file in 'certs'.
+   * `AWS_IOT_CERTIFICATE_FILENAME` is the name of the certificate file in 'certs'.
    * `AWS_IOT_PRIVATE_KEY_FILENAME` is the name of the private key file in 'certs'.
 
 3. The **Makefile** is in the same directory as **aws_iot_config.h**. 
