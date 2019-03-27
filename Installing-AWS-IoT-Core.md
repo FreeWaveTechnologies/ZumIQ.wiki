@@ -202,8 +202,8 @@ in the official instructions, as noted below.
    contents of the 'certs' directory should be something like this:
 ```
     $ ls
-    870f96ebfa-certificate.pem.crt.txt
-    870f96ebfa-private.pem.key
+    xxxxxxxxxx-certificate.pem.crt.txt
+    xxxxxxxxxx-private.pem.key
     AmazonRootCA1.pem
     README.txt
 ```
