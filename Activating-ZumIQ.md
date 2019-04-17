@@ -32,13 +32,13 @@ RESULT:0:OK
 
 The following settings should have these values on a new ZumIQ licensed and activated device:
 
-**Setting**           | **Value (1.0.6)**           | **Value (1.1.0)**              | **Value (1.1.1)**
---------------------- | --------------------------- | ------------------------------ | ------------------------------
-radioFirmwareVersion  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.35 (Z9-P/PC/PE only)
-deviceFirmwareVersion | FWT1060TB.68                | FWT1101TB.17                   | FWT1112TB.45
-rteVersion            | (blank)                     | (blank)                        | (blank)
-rteTemplateVersion    | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55
-licenses              | Custom Apps                 | Custom Apps                    | Custom Apps
+**Setting**           | **Value (1.0.6)**           | **Value (1.1.0)**              | **Value (1.1.1)**             | ** Value (1.1.2)**
+--------------------- | --------------------------- | ------------------------------ | ------------------------------| ---------------------
+radioFirmwareVersion  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | WFT1071TR.42 (Z9-P/PC/PE only)
+deviceFirmwareVersion | FWT1060TB.68                | FWT1101TB.17                   | FWT1112TB.45                  | FWT1122TB.66
+rteVersion            | (blank)                     | (blank)                        | (blank)                       | (blank)
+rteTemplateVersion    | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55                  | FWT1122TP.16
+licenses              | Custom Apps                 | Custom Apps                    | Custom Apps                   | Custom Apps
 
 **NOTE:** For an unlicensed unit, the "licenses" field will be blank.
 
