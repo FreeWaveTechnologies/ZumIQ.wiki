@@ -20,9 +20,9 @@ For example, (_pandavro example goes here_)
 
 You may reach a point where you run out of memory for either your application or for the packages you need to run the application. At this point, you will start looking around for things you can throw out, packages and tools and libraries that you don't need. 
 
-Or you may be ready to deploy your application, but you don't want your jail to be cluttered with unnecessary stuff.
+Or you may be ready to deploy your application, but you don't want your jail to be cluttered with all the extra stuff that makes up the IQ developer environment.
 
-What you really need is an environment like the developer environment, but without only the stuff needed for your application. You're ready for the Minimum Jail.
+What you really need is an environment like the developer environment, but with only the stuff needed for your application. You're ready for the Minimum Jail.
 
 FreeWave have created an environment like the developer environment, but with most of the development tools stripped out. This is an official FreeWave product, but it's not for sale, and therefore it doesn't have a fancy name: it's just called the Minimum Jail. It is intended for use after you have reached one of the milestones described above.
 
