@@ -6,13 +6,15 @@ FreeWave recommends that developers use the IQ developer environment (https://gi
 
 You may find that a package that you need is not available in the developer environment. Since IQ runs on Debian, you can use **apt** or **apt-get** to install additional packages.
 
+Some packages will not work with ZumLink, because the packages require drivers or hardware features which are absent on ZumLink. Some packages may simply be too big for ZumLink. If you need the functionality of these packages, search the Internet for smaller alternatives which offer the functionality that you need, without all the extra baggage.
+
 ## Adding More Python Packages with pip
 
 You can install additional Python packages as binaries with **apt** or **apt-get**, but their versions usually lag behind the versions you can install using **pip**.
 
 The IQ environment includes Python 2 and Python 3, but it only includes **pip** for Python 2. You will have to install **pip3** before you can use **pip** to install Python 3 packages. (_More on how to install pip3 and use it._)
 
-One caveat when installing additional packages: because of the way Python and pip manage memory during installation, a package with a large number of dependencies may fail to install, and return a "Not enough memory" error. If this happens, try installing the dependencies first, one at a time, and then installing the top-level package.
+One caveat when installing additional packages: because of the way Python and pip manage memory during installation, a package with a large number of dependencies may fail to install, and return a _"Not enough memory"_ error. If this happens, try installing the dependencies first, one at a time, and then installing the top-level package.
 
 For example, (_pandavro example goes here_)
 
