@@ -1,6 +1,6 @@
 ## The IQ Developer Environment
 
-FreeWave recommends that developers use the IQ developer environment (link to https://github.com/FreeWaveTechnologies/ZumIQ/wiki/Linux-Environment goes here) for their app development. The developer environment contains a wealth of development tools suited for ZumLink's resources.
+FreeWave recommends that developers use the IQ developer environment (https://github.com/FreeWaveTechnologies/ZumIQ/wiki/Linux-Environment) for their app development. The developer environment contains a wealth of development tools suited for ZumLink's resources.
 
 ## Adding More Packages with apt and apt-get
 
@@ -10,11 +10,11 @@ You may find that a package that you need is not available in the developer envi
 
 You can install additional Python packages as binaries with **apt** or **apt-get**, but their versions usually lag behind the versions you can install using *pip*.
 
-The IQ environment includes Python 2 and Python 3, but it only includes pip for Python 2. You will have to install pip3 before you can use pip to install Python 3 packages. (More on how to install pip3 and use it.)
+The IQ environment includes Python 2 and Python 3, but it only includes pip for Python 2. You will have to install pip3 before you can use pip to install Python 3 packages. (_More on how to install pip3 and use it._)
 
 One caveat when installing additional packages: because of the way Python and pip manage memory during installation, a package with a large number of dependencies may fail to install, and return a "Not enough memory" error. If this happens, try installing the dependencies first, one at a time, and then installing the top-level package.
 
-For example, (pandavro example goes here)
+For example, (_pandavro example goes here_)
 
 ## Switching from the Developer Environment to the Minimum Jail
 
@@ -59,9 +59,11 @@ Install any packages or dependencies that you need, then copy your work from its
 
 ## IMPORTANT LEGAL STUFF GOES HERE
 
-You may use the minimum jail for development and deployment of your application(s), and your application(s) only. You may not transfer it or distribute copies of it to anyone else outside of your organization. You may make additional copies of the Minimum Jail, but only for use within your organization.
+**The Minimum Jail is the property of FreeWave Technology. By supplying you with a link to download the Minimum Jail, FreeWave grants you and your organization, and ONLY you and your organization, the right to use the Minimum Jail.
 
-The Minimum Jail is not intended for redistribution. If someone outside of your organization asks for a copy of the Minimum Jail, you should redirect them to support@freewave.com to obtain their own copy of it.
+You may use the minimum jail for development and deployment of your application(s), and your application(s) only. You may make additional copies of the Minimum Jail, but only for use within your organization. You may NOT transfer it or distribute copies of it to anyone outside of your organization.
+
+The Minimum Jail is not intended for redistribution. If someone outside of your organization asks for a copy of the Minimum Jail, you must redirect them to support@freewave.com to obtain their own copy.**
 
 ## Contents of Minimum Jail
 
