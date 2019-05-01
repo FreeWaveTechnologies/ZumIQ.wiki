@@ -8,9 +8,9 @@ You may find that a package that you need is not available in the developer envi
 
 ## Adding More Python Packages with pip
 
-You can install additional Python packages as binaries with **apt** or **apt-get**, but their versions usually lag behind the versions you can install using *pip*.
+You can install additional Python packages as binaries with **apt** or **apt-get**, but their versions usually lag behind the versions you can install using **pip**.
 
-The IQ environment includes Python 2 and Python 3, but it only includes pip for Python 2. You will have to install pip3 before you can use pip to install Python 3 packages. (_More on how to install pip3 and use it._)
+The IQ environment includes Python 2 and Python 3, but it only includes **pip** for Python 2. You will have to install **pip3** before you can use **pip** to install Python 3 packages. (_More on how to install pip3 and use it._)
 
 One caveat when installing additional packages: because of the way Python and pip manage memory during installation, a package with a large number of dependencies may fail to install, and return a "Not enough memory" error. If this happens, try installing the dependencies first, one at a time, and then installing the top-level package.
 
