@@ -53,6 +53,8 @@ $ cliBridge systeminfo
 ```
 and verifying that the `rteVersion` is now `FWT1000MJ.xx`.
 
+## Using the Minimum Jail
+
 Install any packages or dependencies that you need, then copy your work from its backup location to **/home/devuser**.
 
 ## IMPORTANT LEGAL STUFF GOES HERE
