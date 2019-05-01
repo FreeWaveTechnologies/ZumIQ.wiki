@@ -1,4 +1,4 @@
-The Minimum Jail contains the following packages. (This is a copy of the **manifests.txt** file generated when the Minimum Jail is built.)
+This is a copy of the **manifests.txt** file generated when the Minimum Jail is built.
 ```
 adduser	3.115	add and remove users and groups	,GPL-2,GPL-2,GPL-3
 apt:armhf	1.4.9	commandline package manager	,GPL-2,GPL-2,GPL-3,GPLv2+
