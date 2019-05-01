@@ -1,4 +1,5 @@
 The Minimum Jail contains the following packages. (This is a copy of the **manifests.txt** file generated when the Minimum Jail is built.)
+```
 adduser	3.115	add and remove users and groups	,GPL-2,GPL-2,GPL-3
 apt:armhf	1.4.9	commandline package manager	,GPL-2,GPL-2,GPL-3,GPLv2+
 apt-transport-https:armhf	1.4.9	https download transport for APT	,GPL-2,GPL-2,GPL-3,GPLv2+
@@ -153,3 +154,4 @@ wget:armhf	1.18-5+deb9u2	retrieves files from the web	,GFDL-1.2, GPL-3,GPL-3.,GP
 xxd:armhf	2:8.0.0197-4+deb9u1	tool to make (or reverse) a hex dump	,GPL-2,GPL-2.,GPL-3
 xz-utils:armhf	5.2.2-1.2+b1	XZ-format compression utilities	,, Autoconf, GPL-2, GPL-2+, LGPL-2.1+, PD, PD-debian, config-h, noderivs, none, permissive-fsf, permissive-nowarranty, probably-PD,GPL-2, GPL-3, LGPL-2, LGPL-2.1,GPL-2, GPL-2+, GPL-3, LGPL-2, LGPL-2.1, LGPL-2.1+, public domain,GPL-3,, Autoconf, GPL-2, GPL-2+, LGPL-2.1+, PD, PD-debian, config-h, noderivs, none, permissive-fsf, permissive-nowarranty, probably-PD
 zlib1g:armhf	1:1.2.8.dfsg-5	compression library - runtime	unknown
+```
