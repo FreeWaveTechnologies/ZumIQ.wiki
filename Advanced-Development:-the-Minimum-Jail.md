@@ -1,0 +1,66 @@
+## The IQ Developer Environment
+
+FreeWave recommends that developers use the IQ developer environment (link to https://github.com/FreeWaveTechnologies/ZumIQ/wiki/Linux-Environment goes here) for their app development. The developer environment contains a wealth of development tools suited for ZumLink's resources.
+
+## Adding More Packages with apt and apt-get
+
+You may find that a package that you need is not available in the developer environment. Since IQ runs on Debian, you can use **apt **or **apt-get** to install additional packages.
+
+## Adding More Python Packages with pip
+
+You can install additional Python packages as binaries with **apt** or **apt-get**, but their versions usually lag behind the versions you can install using *pip*.
+
+The IQ environment includes Python 2 and Python 3, but it only includes pip for Python 2. You will have to install pip3 before you can use pip to install Python 3 packages. (More on how to install pip3 and use it.)
+
+One caveat when installing additional packages: because of the way Python and pip manage memory during installation, a package with a large number of dependencies may fail to install, and return a "Not enough memory" error. If this happens, try installing the dependencies first, one at a time, and then installing the top-level package.
+
+For example, (pandavro example goes here)
+
+## Switching from the Developer Environment to the Minimum Jail
+
+You may reach a point where you run out of memory for either your application or for the packages you need to run the application. At this point, you will start looking around for things you can throw out, packages and tools and libraries that you don't need. 
+
+Or you may be ready to deploy your application, but you don't want your jail to be cluttered with unnecessary stuff.
+
+What you really need is an environment like the developer environment, but without only the stuff needed for your application. You're ready for the Minimum Jail.
+
+FreeWave have created an environment like the developer environment, but with most of the development tools stripped out. This is an official FreeWave product, but it's not for sale, and therefore it doesn't have a fancy name: it's just called the Minimum Jail. It is intended for use after you have reached one of the milestones described above.
+
+You can obtain the Minimum Jail by sending a request to support@freewave.com.
+
+## Installing the Minimum Jail
+
+The Minimum Jail is distributed as a package file called **fw_devuser_applications-FWT1000MJ.xx.pkg**.
+
+Installing the Minimum Jail will delete everything in the **/home/devuser** directory. This is where most, if not all, of your application and your development work reside. Therefore, before installing the Minimum Jail, move or copy all of your work from **/home/devuser** to someplace safe. You may be able to copy it to the **/ptp** directory, which is persistent storage and survives reboots and jail installations. It's slower, but safer, to use **scp** to copy it from the ZumLink to your workstation or a server.
+
+Once all your work is safely moved, you can **scp** the package file to the **/ptp** directory, or if you're using Windows, drag and drop it onto the device in the File Explorer window.
+
+The TX and RX LEDs will blink in unison while the ZumLink is installing the Minimum Jail. After the LEDs go dark and the CD LED is a solid red or green, login as **admin**. At the Freewave Shell, type the command
+```
+> systemInfo
+```
+and verify that the `rteTemplateVersion` is `FWT1000MJ.xx`. Then type the following two commands:
+```
+rteReset=hard
+reset=now
+```
+to reset the ZumLink and load the Minimum Jail.
+
+Login as **devuser** and verify that the Minimum Jail has loaded, by typing the command
+```
+$ cliBridge systeminfo
+```
+and verifying that the `rteVersion` is now `FWT1000MJ.xx`.
+
+Install any packages or dependencies that you need, then copy your work from its backup location to **/home/devuser**.
+
+## IMPORTANT LEGAL STUFF GOES HERE
+
+You may use the minimum jail for development and deployment of your application(s), and your application(s) only. You may not transfer it or distribute copies of it to anyone else outside of your organization. You may make additional copies of the Minimum Jail, but only for use within your organization.
+
+The Minimum Jail is not intended for redistribution. If someone outside of your organization asks for a copy of the Minimum Jail, you should redirect them to support@freewave.com to obtain their own copy of it.
+
+## Contents of Minimum Jail
+
+The contents of the minimum jail are listed here.
