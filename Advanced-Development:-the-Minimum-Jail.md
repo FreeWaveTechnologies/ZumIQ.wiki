@@ -63,12 +63,12 @@ Install any packages or dependencies that you need, then copy your work from its
 
 ## IMPORTANT LEGAL STUFF GOES HERE
 
-**The Minimum Jail is the property of FreeWave Technology. By supplying you with a link to download the Minimum Jail, FreeWave grants you and your organization, and ONLY you and your organization, the right to use the Minimum Jail.
+**The Minimum Jail is the property of FreeWave Technology. By supplying you with a link to download the Minimum Jail, FreeWave grants you and your organization, and ONLY you and your organization, the right to use the Minimum Jail.**
 
-You may use the minimum jail for development and deployment of your application(s), and your application(s) only. You may make additional copies of the Minimum Jail, but only for use within your organization. You may NOT transfer it or distribute copies of it to anyone outside of your organization.
+**You may use the minimum jail for development and deployment of your application(s), and your application(s) only. You may make additional copies of the Minimum Jail, but only for use within your organization. You may NOT transfer it or distribute copies of it to anyone outside of your organization.**
 
-The Minimum Jail is not intended for redistribution. If someone outside of your organization asks for a copy of the Minimum Jail, you must redirect them to support@freewave.com to obtain their own copy.**
+**The Minimum Jail is not intended for redistribution. If someone outside of your organization asks for a copy of the Minimum Jail, you must redirect them to support@freewave.com to obtain their own copy.**
 
 ## Contents of Minimum Jail
 
-The contents of the minimum jail are listed here.
+The contents of the minimum jail are listed on the [[Contents of Minimum Jail]] page.
