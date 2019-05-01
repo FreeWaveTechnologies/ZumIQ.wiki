@@ -34,7 +34,7 @@ You can obtain the Minimum Jail by sending a request to support@freewave.com.
 
 The Minimum Jail is distributed as a package file called **fw_devuser_applications-FWT1000MJ.xx.pkg**.
 
-Installing the Minimum Jail will delete everything in the **/home/devuser** directory. This is where most, if not all, of your application and your development work reside. Therefore, before installing the Minimum Jail, move or copy all of your work from **/home/devuser** to someplace safe. 
+Installing the Minimum Jail will delete and replace everything in the **/home/devuser** directory. This is where most, if not all, of your application and your development work reside. Therefore, before installing the Minimum Jail, move or copy all of your work from **/home/devuser** to someplace safe. 
 * You may be able to fit it in the **/ptp** directory, which is persistent storage and survives reboots and jail installations. **WARNING:** The ZumLink uses the **/ptp** directory during firmware upgrades. If the ZumLink attempts a firmware upgrade and there's not enough room in the **/ptp** directory, the firmware upgrade will fail and the ZumLink may brick. Therefore, always try to keep 1 GB free in the **/ptp** directory.
 * It's slower, but it may be safer, to use **scp** to move your work completely off the ZumLink.
 
