@@ -36,7 +36,7 @@ Installing the Minimum Jail will delete everything in the **/home/devuser** dire
 * You may be able to fit it in the **/ptp** directory, which is persistent storage and survives reboots and jail installations. **WARNING:** The ZumLink uses the **/ptp** directory during firmware upgrades. If the ZumLink attempts a firmware upgrade and there's not enough room in the **/ptp** directory, the firmware upgrade will fail and the ZumLink may brick. Therefore, always try to keep 1 GB free in the **/ptp** directory.
 * It's slower, but it may be safer, to use **scp** to move your work completely off the ZumLink.
 
-Once all your work is safely moved, you can **scp** the package file to the **/ptp** directory, or if you're using Windows, drag and drop it onto the device in the File Explorer window.
+Once all your work is safely moved, you can either **scp** the package file to the **/ptp** directory, or, if you're using Windows, drag and drop the package file onto the device in the File Explorer window.
 
 The TX and RX LEDs will blink in unison while the ZumLink is installing the Minimum Jail. After the LEDs go dark and the CD LED is a solid red or green, login as **admin**. At the Freewave Shell, type the command
 ```
