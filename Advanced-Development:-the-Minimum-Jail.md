@@ -4,7 +4,7 @@ FreeWave recommends that developers use the IQ developer environment (https://gi
 
 ## Adding More Packages with apt and apt-get
 
-You may find that a package that you need is not available in the developer environment. Since IQ runs on Debian, you can use **apt **or **apt-get** to install additional packages.
+You may find that a package that you need is not available in the developer environment. Since IQ runs on Debian, you can use **apt** or **apt-get** to install additional packages.
 
 ## Adding More Python Packages with pip
 
