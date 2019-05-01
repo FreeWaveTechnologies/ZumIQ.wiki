@@ -17,7 +17,7 @@
 * [[Firmware Upgrade]]
 * [[Check Version]]
 * [[Installing AWS IoT Core]]
-* [[Minimum Jail]]
+* [[Advanced Development: the Minimum Jail]]
 
 
 #### Reference
