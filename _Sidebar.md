@@ -16,6 +16,9 @@
 * [[Transfer Files]]
 * [[Firmware Upgrade]]
 * [[Check Version]]
+* [[Installing AWS IoT Core]]
+* [[Minimum Jail]]
+
 
 #### Reference
 
