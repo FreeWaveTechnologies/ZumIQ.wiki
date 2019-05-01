@@ -61,6 +61,8 @@ and verifying that the `rteVersion` is now `FWT1000MJ.xx`.
 
 Install any packages or dependencies that you need, then copy your work from its backup location to **/home/devuser**.
 
+The directory **/home/devuser/bin** contains the same helper scripts as in the developer environment, fot installing some commonly used tools.
+
 ## IMPORTANT LEGAL STUFF GOES HERE
 
 **The Minimum Jail is the property of FreeWave Technology. By supplying you with a link to download the Minimum Jail, FreeWave grants you and your organization, and ONLY you and your organization, the right to use the Minimum Jail.**
