@@ -1,6 +1,6 @@
-**ZumIQ** is Linux-based programmable application environment running on supported FreeWave products.
+**IQ** (formerly **ZumIQ**) is a Linux-based programmable application environment running on supported FreeWave products.
 
-This wiki and associated sample code are intended to provide an introduction to the programmability of the ZumIQ environment, which is supported on the following FreeWave products:
+This wiki and associated sample code are intended to provide an introduction to the programmability of the IQ environment, which is supported on the following FreeWave products:
 
 * [ZumLink 900 Series Z9-P and Z9-PE](http://www.freewave.com/products/zumlink-900-series-z9-p-pe/)
 * [ZumLink 900 Series Z9-PC and Z9-PC-SR001](http://www.freewave.com/products/zumlink-900-series-z9-pc-sr001/)
@@ -10,7 +10,7 @@ Additional details are in the [More Information](#more-information) section.
 
 For supported device and runtime environment firmware versions, see the **[[Release Notes]]**.
 
-If you've just obtained a new ZumIQ-enabled device, start with **[[Activating ZumIQ]]** to enable the developer account.
+If you've just obtained a new IQ-enabled device, start with **[[Activating IQ]]** to enable the developer account.
 
 ### Features
 
@@ -21,9 +21,9 @@ If you've just obtained a new ZumIQ-enabled device, start with **[[Activating Zu
 
 ### Procedures
 
-* **[[Activating ZumIQ]]** - First-time activation needed to enable development.
+* **[[Activating IQ]]** - First-time activation needed to enable development.
 * **[[Logging In]]** - How to login to the CLI and Linux environment.
-* **[[Transfer Files]]** - Transfer files to/from the ZumIQ development environment.
+* **[[Transfer Files]]** - Transfer files to/from the IQ development environment.
 * **[[Firmware Upgrade]]** - Firmware upgrade procedure.
 * **[[Check Version]]** - Check firmware and license to verify support for ZumIQ functionality.
 * **[[Installing AWS IoT Core]]** - Install AWS IoT Core and AWS CLI on ZumIQ.
@@ -32,7 +32,7 @@ If you've just obtained a new ZumIQ-enabled device, start with **[[Activating Zu
 ### Reference
 
 * **[[Usage FAQ]]** - Frequently-asked questions about development environment usage.
-* **[[Known Issues]]** - Known issues of the ZumIQ development environment.
+* **[[Known Issues]]** - Known issues of the IQ development environment.
 * **[[Release Notes]]** - Supported firmware versions and changes between versions.
 * **[[Installed Packages (1.0.6)]]** - All Linux software packages included by default in version 1.0.6.
 * **[[Installed Packages (1.1.0)]]** - All Linux software packages included by default in version 1.1.0
