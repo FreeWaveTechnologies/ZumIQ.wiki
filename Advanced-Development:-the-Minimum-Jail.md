@@ -65,14 +65,14 @@ Copy your work from its backup location to **/home/devuser**.
 
 The directory **/home/devuser/bin** contains the same helper scripts as in the IQ developer environment.
 
-## IMPORTANT LEGAL STUFF GOES HERE
+## IMPORTANT LEGAL STUFF
 
-**The Minimum Jail is the property of FreeWave Technology. By supplying you with a link to download the Minimum Jail, FreeWave grants you and your organization, and ONLY you and your organization, the right to use the Minimum Jail.**
+**The Minimum Jail is the property of FreeWave Technology. By supplying you with a link to download the Minimum Jail, FreeWave grants to you and your organization, and ONLY you and your organization, the right to use the Minimum Jail.**
 
-**You may use the minimum jail for development and deployment of your application(s), and your application(s) only. You may make additional copies of the Minimum Jail, but only for use within your organization. You may NOT transfer it or distribute copies of it to anyone outside of your organization.**
+**You may use the Minimum Jail for development and deployment of your application(s), and your application(s) only. You may make additional copies of the Minimum Jail, but only for use within your organization. You may NOT transfer it or distribute copies of it to anyone outside of your organization.**
 
-**The Minimum Jail is not intended for redistribution. If someone outside of your organization asks for a copy of the Minimum Jail, you must redirect them to support@freewave.com to obtain their own copy.**
+**The Minimum Jail is not authorized for redistribution outside of your organization. If someone outside of your organization asks for a copy of the Minimum Jail, you must redirect them to support@freewave.com to obtain their own copy.**
 
 ## Contents of Minimum Jail
 
-The contents of the minimum jail are listed on the [[Contents of Minimum Jail]] page.
+The contents of the Minimum Jail are listed on the [[Contents of Minimum Jail]] page.
