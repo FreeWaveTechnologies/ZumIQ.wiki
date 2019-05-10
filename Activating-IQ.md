@@ -1,4 +1,4 @@
-As a security measure, ZumIQ-enabled products are shipped with ZumIQ functionality installed, but not licensed or activated. Before the ZumIQ **[[Linux Environment]]** can be accessed, you must first obtain and install a license key from [FreeWave Customer Support](http://www.freewave.com/support/), and then activate ZumIQ.
+As a security measure, IQ-enabled products are shipped with IQ functionality installed, but not licensed or activated. Before the IQ **[[Linux Environment]]** can be accessed, you must first obtain and install a license key from [FreeWave Customer Support](http://www.freewave.com/support/), and then activate IQ.
 
 **NOTE:** This procedure can also be used to refresh the Linux environment on a previously activated unit. In this case, be sure to back up any files from the Linux environment first. See [[Resetting the Linux File System|ZumLink CLI#resetting-the-linux-file-system]] for more information.
 
@@ -30,7 +30,7 @@ RESULT:0:OK
 >
 ```
 
-The following settings should have these values on a new ZumIQ licensed and activated device:
+The following settings should have these values on a new IQ licensed and activated device:
 
 **Setting**           | **Value (1.0.6)**           | **Value (1.1.0)**              | **Value (1.1.1)**             | ** Value (1.1.2)**
 --------------------- | --------------------------- | ------------------------------ | ------------------------------| ---------------------
