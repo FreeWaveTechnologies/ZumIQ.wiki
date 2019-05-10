@@ -1,4 +1,4 @@
-All products that support ZumIQ include the ZumLink command-line interface (CLI) for configuration and management of the device. This section covers CLI usage common for app development tasks. 
+All products that support IQ include the ZumLink command-line interface (CLI) for configuration and management of the device. This section covers CLI usage common for app development tasks. 
 
 * See the **[[Logging In]]** procedure to access the CLI.
 * See the the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for information about general CLI use and a list of all configurable settings.
@@ -348,13 +348,13 @@ Execute the **save now** command to save changes to flash, so that the changes a
 
 ### Resetting the Linux File System
 
-To completely reset the Linux File System to a pristine state, the same procedure to activate ZumIQ can be used.
+To completely reset the Linux File System to a pristine state, the same procedure to activate IQ can be used.
 
 **WARNING:** This will erase all files in the Linux file system EXCEPT the */ptp* directory, which can be used to back up any critical files on the unit itself. All other directories off of "/" are wiped out and reset. 
  
 **FreeWave Recommends:** When backing up files in the */ptp* directory, create a single **tar** file for storage to minimize interference with system files.
 
-Once any files are backed up, follow the procedure described in **[[Activating ZumIQ]]** to reset the Linux file system.
+Once any files are backed up, follow the procedure described in **[[Activating IQ]]** to reset the Linux file system.
 
 
 ## Key Settings
