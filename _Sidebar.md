@@ -11,7 +11,7 @@
 
 #### Procedures
 
-* [[Activating ZumIQ]]
+* [[Activating IQ]]
 * [[Logging In]]
 * [[Transfer Files]]
 * [[Firmware Upgrade]]
