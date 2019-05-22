@@ -29,6 +29,10 @@ If you've just obtained a new IQ-enabled device, start with **[[Activating IQ]]*
 * **[[Installing AWS IoT Core]]** - Install AWS IoT Core and AWS CLI on ZumIQ.
 * **[[Advanced Development: the Minimum Jail]]** - When the IQ development environment isn't enough
 
+### Hints and Tips
+
+* **[[Serial IO]]** - Using the serial ports COM1 and COM2 in your application
+
 ### Reference
 
 * **[[Usage FAQ]]** - Frequently-asked questions about development environment usage.
