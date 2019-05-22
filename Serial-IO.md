@@ -42,15 +42,17 @@ Options for the COM1 and COM2 Handler setting are summarized in Table 1 below.
 
 ## Modbus RTU, Modbus TCP, Modbus RTU over TCP
 
-## Example 1: Serial port connected to a terminal
+## Programming Examples
 
-## Example 2: Terminal Server Relay
+### Example 1: Serial port connected to a terminal
 
-## Example 3A: Modbus RTU
+### Example 2: Terminal Server Relay
 
-## Example 3B: Modbus TCP
+### Example 4: Modbus RTU
 
-## Example 3C: Modbus RTU over TCP
+### Example 5: Modbus TCP
+
+### Example 6: Modbus RTU over TCP
 
 ## Notes
 1. Handler off: The app will not configure or open the port for direct access. However, this only applies to RS-232 direct access. Behavior for other modes of access is undefined and should not be assumed to be deterministic or predictable.
