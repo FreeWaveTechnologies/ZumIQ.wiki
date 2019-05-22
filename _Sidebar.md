@@ -20,6 +20,11 @@
 * [[Advanced Development: the Minimum Jail]]
 
 
+#### Hints and Tips
+
+* [[Serial IO]]
+
+
 #### Reference
 
 * [[Usage FAQ|Usage-FAQ]]
