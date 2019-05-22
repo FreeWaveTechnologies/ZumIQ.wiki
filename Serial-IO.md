@@ -4,7 +4,7 @@ Most of the information you need to access the serial ports in your applications
 
 ## Handler Settings
 
-Options for the COM1 and COM2 Handler setting are summarized in Table 1 below.
+Options for the COM1 and COM2 Handler setting are summarized in Table 1 below. 
 
 | Setting        | Description |
 |----------------|-------------|
@@ -16,15 +16,41 @@ Options for the COM1 and COM2 Handler setting are summarized in Table 1 below.
 | Setup          | Sets the port and then frees it for direct access (RS-232/422 only)   |
 | off            | Port will not be configured or opened (RS-232 only - see note below)  |
 
-## Direct access to the serial ports
+## Handler Settings - More Detail
 
-## Accessing the serial ports using the IP stack
+### ModbusRTU
+
+### TerminalServer
+
+### Cli
+
+### ModbusPassthru
+
+### Trace
+
+### Setup
+
+### off
+
+## Direct Access to the Serial Ports
+
+## Accessing the Serial Ports Using the IP Stack
+
+## RS-485 Half-Duplex vs. RS-422
+
+(Derived from Marc Martin's work and input)
 
 ## Modbus RTU, Modbus TCP, Modbus RTU over TCP
 
 ## Example 1: Serial port connected to a terminal
 
 ## Example 2: Terminal Server Relay
+
+## Example 3A: Modbus RTU
+
+## Example 3B: Modbus TCP
+
+## Example 3C: Modbus RTU over TCP
 
 ## Notes
 1. Handler off: The app will not configure or open the port for direct access. However, this only applies to RS-232 direct access. Behavior for other modes of access is undefined and should not be assumed to be deterministic or predictable.
