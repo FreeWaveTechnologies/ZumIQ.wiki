@@ -60,7 +60,7 @@ com1.handler=Setup
 duplex=Full
 ```
 
-COM1 can be accessed as **/dev/ttyO5**, and COM2 can be accessed as **/dev/ttyO1**. That's an "oh" for "output", not a "zero".
+COM1 can be accessed as **/dev/ttyO5**, and COM2 can be accessed as **/dev/ttyO1**. That's an "oh" as in "output", not a "zero".
 
 The following simple Python script demonstrates how to directly access the serial port. Two different serial libraries exist for Python, `serial` and `pyserial`. The `pyserial` library is preferred, and should be installed using `pip` before running this program.
 
