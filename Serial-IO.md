@@ -111,9 +111,7 @@ print(text) # should print hello
 
 ## RS-485 vs. RS-422
 
-(Derived from Marc Martin's work and input)
-
-The COM1 Mode settings offer only two options: RS232 and RS485. However, RS-422 communication is possible. See the section **Serial Pinout Assignments** in the User Manual.
+The COM1 Mode settings offer only two options: RS232 and RS485. However, the ZumLink also supports RS-422 communication. See the section **Serial Pinout Assignments** in the User Manual.
 
 To set up RS-422 communications on the ZumLink, configure the serial port with the following settings. Settings not shown are at the user's discretion. Substitute `com1` for `com2` if configuring the COM2 port.
 ```
@@ -123,6 +121,10 @@ com1.handler=Setup
 duplex=Full
 ```
 In RS-422 mode, the ports can be accessed either directly or using the IP stack.
+
+(Derived from Marc Martin's work and input)
+
+Since RS-422 and RS-485 are both differential-voltage signals, there are reports that it *may be* possible to spoof the ZumLink into using direct access for RS-485 by connecting the RX+ and TX+ signals, and the RX- and TX- signals at the ZumLink. This will also require setting the duplex to Half.
 
 ## Modbus RTU, Modbus TCP, Modbus RTU over TCP
 
