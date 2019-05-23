@@ -2,7 +2,7 @@
 
 Most of the information you need to access the serial ports in your applications can be found in the User Manual. This document goes into more depth about a few important considerations.
 
-## Handler Settings
+## Handler Settings - Summary
 
 Options for the COM1 and COM2 Handler setting are summarized in Table 1 below. 
 
@@ -16,17 +16,27 @@ Options for the COM1 and COM2 Handler setting are summarized in Table 1 below.
 | Setup          | Sets the port and then frees it for direct access (RS-232/422 only)   |
 | off            | Port will not be configured or opened (RS-232 only - see note below)  |
 
-## Handler Settings - More Detail
+## Handler Settings - Detail
 
 ### ModbusRTU
+
+This allows the ZumLink to receive, process, and respond to Modbus RTU commands. The ZumLink's Modbus registers are listed in the User's manual. They can also be listed using the CLI command ** modbus.modbusLayout**.
 
 ### TerminalServer
 
 ### Cli
 
+This puts the FreeWave Shell CLI on the port. This is the same command-line interface that the user accesses through the USB/serial connection or through an **ssh** connection.
+
 ### ModbusPassthru
 
+In ModbusPassthru mode, the ZumLink takes commands that come in through Modbus RTU (the other COM port), MOdbus TCP (port 502) or MOdbus RTU over TCP (port) 5021. 
+
+If a command is intended for a Modbus device ID other than the ZumLink, it passes the command to the Modbus device and returns the response to the sender. If a command is intended for the ZumLink (default Modbus Device ID is 1), it processes the command itself and returns a response to the sender. 
+
 ### Trace
+
+Similar to Cli, but it also puts a trace on the serial port.
 
 ### Setup
 
