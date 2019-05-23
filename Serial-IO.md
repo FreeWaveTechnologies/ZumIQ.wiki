@@ -52,7 +52,7 @@ Closes the serial port. With Handler set to off, an application cannot configure
 
 ## Direct Access to the Serial Ports
 
-In RS-232 or RS-422 mode, configure the serial port with the following settings. Settings not shown are at the user's discretion. Substitute `com1` for `com2` if configuring the COM2 port.
+In RS-232, configure the serial port with the following settings. Settings not shown are at the user's discretion. Substitute `com1` for `com2` if configuring the COM2 port.
 ```
 com1.mode=RS232
 com1.handler=Setup
@@ -64,12 +64,12 @@ COM1 can be accessed as **/dev/ttyO5**, and COM2 can be accessed as **/dev/ttyO1
 
 The following simple Python script demonstrates how to directly access the serial port. Two different serial libraries exist for Python, `serial` and `pyserial`. The `pyserial` library is preferred, and should be installed using `pip` before running this program.
 
-__DISCLAIMER: This page is still under construction, and this code has not been thoroughly vetted yet. The code is offered as is. This disclaimer will be removed after the code is vetted.__
+*DISCLAIMER: This page is still under construction, and this code has not been thoroughly vetted yet. The code is offered as is. This disclaimer will be removed after the code is vetted.*
 ```
 include serial
 
 ser = serial.Serial('/dev/ttyO5', 9600) # open serial port
-message = b'Hello'
+message = b'hello'
 ser.write(message)                      # write message to serial port
 response = ser.read(100)                # read response from serial port
 ser.close()                             # never leave a serial port dangling open
@@ -82,7 +82,7 @@ In RS-485 mode, configure the serial port with the following settings. Settings 
 
 RS-232 and RS-422 can use either direct access or socket access. For RS-485, socket access is the only option.
 ```
-com1.mode=RS485
+com1.mode=RS485            # or RS232 if in RS-232 mode
 com1.handler=TerminalServer
 ...
 duplex=Half
@@ -93,6 +93,7 @@ COM1 can be accessed as **5041**, and COM2 can be accessed as **5042**. Note tha
 
 The following simple Python script demonstrates how to connect to the serial port through the IP stack. 
 
+*DISCLAIMER: This page is still under construction, and this code has not been thoroughly vetted yet. The code is offered as is. This disclaimer will be removed after the code is vetted.*
 ```
 import socket
 conn = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
@@ -108,23 +109,44 @@ text = conn.recv(5) # receive 5 bytes from socket connection
 print(text) # should print hello
 
 
-## RS-485 Half-Duplex vs. RS-422
+## RS-485 vs. RS-422
 
 (Derived from Marc Martin's work and input)
 
+The COM1 Mode settings offer only two options: RS232 and RS485. However, RS-422 communication is possible. See the section **Serial Pinout Assignments** in the User Manual.
+
+To set up RS-422 communications on the ZumLink, configure the serial port with the following settings. Settings not shown are at the user's discretion. Substitute `com1` for `com2` if configuring the COM2 port.
+```
+com1.mode=RS485
+com1.handler=Setup
+...
+duplex=Full
+```
+In RS-422 mode, the ports can be accessed either directly or using the IP stack.
+
 ## Modbus RTU, Modbus TCP, Modbus RTU over TCP
 
-## Programming Examples
+## Examples
 
 ### Example 1: Serial port connected to a terminal
 
+To test the samples of code, connect the ZumLink to a PC using the proper interface cable (RS-232, RS-422, or RS-485). Start a terminal emulator on the PC, such as Hyperterm, Tera Term, PuTTy, or MobaXterm. Open a serial connection in the terminal emulator program, selecting PC's COM port corresponding to the COM1 or COM2 connection on the ZumLink. 
+
+(Take care not to select the PC's COM port corresponding to the USB/serial connection on the ZumLink.)
+
+In a separate window, execute the Python script on your ZumLink. For example, if you have saved the program as `serialtest.py`, then execute the command:
+```
+python serialtest.py
+```
+on the ZumLink.
+
+You should see the text **"hello"** appear in the terminal window. If you type something in the terminal window, you should see the text appear in the window from which you executed the script.
+
 ### Example 2: Terminal Server Relay
 
-### Example 4: Modbus RTU
+### Example 3: Modbus RTU
 
-### Example 5: Modbus TCP
+### Example 4: Modbus TCP
 
-### Example 6: Modbus RTU over TCP
+### Example 5: Modbus RTU over TCP
 
-## Notes
-1. Handler off: 
