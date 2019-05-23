@@ -52,7 +52,7 @@ Closes the serial port. With Handler set to off, an application cannot configure
 
 ## Direct Access to the Serial Ports
 
-In RS-232 or RS-485 mode, configure the serial port with the following settings. Settings not shown are at the user's discretion.
+In RS-232 or RS-422 mode, configure the serial port with the following settings. Settings not shown are at the user's discretion. Substitute `com1` for `com2` if configuring the COM2 port.
 ```
 com1.mode=RS232
 com1.handler=Setup
@@ -64,8 +64,49 @@ COM1 can be accessed as **/dev/ttyO5**, and COM2 can be accessed as **/dev/ttyO1
 
 The following simple Python script demonstrates how to directly access the serial port. Two different serial libraries exist for Python, `serial` and `pyserial`. The `pyserial` library is preferred, and should be installed using `pip` before running this program.
 
+__DISCLAIMER: This page is still under construction, and this code has not been thoroughly vetted yet. The code is offered as is. This disclaimer will be removed after the code is vetted.__
+```
+include serial
+
+ser = serial.Serial('/dev/ttyO5', 9600) # open serial port
+message = b'Hello'
+ser.write(message)                      # write message to serial port
+response = ser.read(100)                # read response from serial port
+ser.close()                             # never leave a serial port dangling open
+print('Response is:', response)
+```
 
 ## Accessing the Serial Ports Using the IP Stack
+
+In RS-485 mode, configure the serial port with the following settings. Settings not shown are at the user's discretion. Substitute `com1` for `com2` if configuring the COM2 port.
+
+RS-232 and RS-422 can use either direct access or socket access. For RS-485, socket access is the only option.
+```
+com1.mode=RS485
+com1.handler=TerminalServer
+...
+duplex=Half
+com1.terminalServerPort=5041
+```
+
+COM1 can be accessed as **5041**, and COM2 can be accessed as **5042**. Note that these are default settings, and can also be changed at the user's discretion.
+
+The following simple Python script demonstrates how to connect to the serial port through the IP stack. 
+
+```
+import socket
+conn = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+conn.connect((‘127.0.0.1’, 5041)) # use 5041 for com1, 5042 for com2
+
+# to send bytes from Zumlink to PC
+conn.send(‘hello’.encode())
+# ‘hello’ should now be received by serial port on PC
+
+# to receive bytes on Zumlink from PC
+# Write ‘hello’ to serial port through tera term or elsewhere
+text = conn.recv(5) # receive 5 bytes from socket connection
+print(text) # should print hello
+
 
 ## RS-485 Half-Duplex vs. RS-422
 
