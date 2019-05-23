@@ -98,6 +98,7 @@ The following simple Python script demonstrates how to connect to the serial por
 import socket
 conn = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 conn.connect((‘127.0.0.1’, 5041)) # use 5041 for com1, 5042 for com2
+```
 
 # to send bytes from Zumlink to PC
 conn.send(‘hello’.encode())
