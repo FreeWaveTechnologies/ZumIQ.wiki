@@ -140,7 +140,7 @@ Start a terminal emulator on the PC, such as Hyperterm, Tera Term, PuTTy, or Mob
 
 (Take care not to select the PC's COM port corresponding to the USB/serial connection on the ZumLink.)
 
-In a separate window, execute the Python script on your ZumLink. For example, if you have saved the program as `serialtest.py`, then execute the command:
+In a separate window, with a USB/serial or ssh connection to the ZumLink, execute the Python script on the ZumLink. For example, if you have saved the program as `serialtest.py`, then execute the command:
 ```
 python serialtest.py
 ```
