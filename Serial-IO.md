@@ -124,7 +124,7 @@ In RS-422 mode, the ports can be accessed either directly or using the IP stack.
 
 (Derived from Marc Martin's work and input)
 
-Since RS-422 and RS-485 are both differential-voltage signals, there are reports that it *may be* possible to spoof the ZumLink into using direct access for RS-485 by connecting the RX+ and TX+ signals, and the RX- and TX- signals at the ZumLink. This will also require setting the duplex to Half.
+Since RS-422 and RS-485 are both differential-voltage signals, there are reports that it *may be* possible to spoof the ZumLink into using direct access for RS-485 by connecting the RX+ and TX+ signals, and the RX- and TX- signals at the ZumLink. *DISCLAIMER: This page is still under construction, and this trick has not been thoroughly vetted yet. However, it works on another FreeWave product. This disclaimer will be removed after the connection has been vetted.*
 
 ## Modbus RTU, Modbus TCP, Modbus RTU over TCP
 
