@@ -98,7 +98,6 @@ The following simple Python script demonstrates how to connect to the serial por
 import socket
 conn = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 conn.connect((‘127.0.0.1’, 5041)) # use 5041 for com1, 5042 for com2
-```
 
 # to send bytes from Zumlink to PC
 conn.send(‘hello’.encode())
@@ -108,7 +107,7 @@ conn.send(‘hello’.encode())
 # Write ‘hello’ to serial port through tera term or elsewhere
 text = conn.recv(5) # receive 5 bytes from socket connection
 print(text) # should print hello
-
+```
 
 ## RS-485 vs. RS-422
 
