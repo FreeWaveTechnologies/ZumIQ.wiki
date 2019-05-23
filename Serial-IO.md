@@ -130,7 +130,11 @@ In RS-422 mode, the ports can be accessed either directly or using the IP stack.
 
 ### Example 1: Serial port connected to a terminal
 
-To test the samples of code, connect the ZumLink to a PC using the proper interface cable (RS-232, RS-422, or RS-485). Start a terminal emulator on the PC, such as Hyperterm, Tera Term, PuTTy, or MobaXterm. Open a serial connection in the terminal emulator program, selecting PC's COM port corresponding to the COM1 or COM2 connection on the ZumLink. 
+Follow these steps to test the code examples above.
+
+Connect the ZumLink to a PC using the proper interface cable (RS-232, RS-422, or RS-485). Set the proper settings in the COM1 or COM2 configuration menu.
+
+Start a terminal emulator on the PC, such as Hyperterm, Tera Term, PuTTy, or MobaXterm. Open a serial connection in the terminal emulator program, selecting PC's COM port corresponding to the COM1 or COM2 connection on the ZumLink. 
 
 (Take care not to select the PC's COM port corresponding to the USB/serial connection on the ZumLink.)
 
