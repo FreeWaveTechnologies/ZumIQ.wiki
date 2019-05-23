@@ -80,7 +80,7 @@ print('Response is:', response)
 
 In RS-485 mode, configure the serial port with the following settings. Settings not shown are at the user's discretion. Substitute `com1` for `com2` if configuring the COM2 port.
 
-RS-232 and RS-422 can use either direct access or socket access. For RS-485, socket access is the only option.
+RS-232 and RS-422 can use either direct access or IP access. For RS-485, IP access is the only option.
 ```
 com1.mode=RS485            # or RS232 if in RS-232 mode
 com1.handler=TerminalServer
