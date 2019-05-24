@@ -82,10 +82,10 @@ In RS-485 mode, configure the serial port with the following settings. Settings 
 
 RS-232 and RS-422 can use either direct access or IP access. For RS-485, IP access is the only option.
 ```
-com1.mode=RS485            # or RS232 if in RS-232 mode
+com1.mode=RS485            # RS232 for RS-232, RS485 for RS-422 or RS-485
 com1.handler=TerminalServer
 ...
-duplex=Half
+duplex=Half                # Full for RS-232 or RS-422, Half for RS-485
 com1.terminalServerPort=5041
 ```
 
@@ -114,9 +114,9 @@ s.close()                   # don't leave the socket hanging
 print(response)
 ```
 
-## RS-485 vs. RS-422
+## RS-422
 
-The COM1 Mode settings offer only two options: RS232 and RS485. However, the ZumLink also supports RS-422 communication. See the section **Serial Pinout Assignments** in the User Manual.
+The ZumLink also supports RS-422 communication. See the section **Serial Pinout Assignments** in the User Manual.
 
 To set up RS-422 communications on the ZumLink, configure the serial port with the following settings. Settings not shown are at the user's discretion. Substitute `com1` for `com2` if configuring the COM2 port.
 ```
@@ -127,9 +127,8 @@ duplex=Full
 ```
 In RS-422 mode, the ports can be accessed either directly or using the IP stack.
 
-(Derived from Marc Martin's work and input)
-
-Since RS-422 and RS-485 are both differential-voltage signals, there are reports that it *may be* possible to spoof the ZumLink into using direct access for RS-485 by connecting the RX+ and TX+ signals, and the RX- and TX- signals at the ZumLink. *DISCLAIMER: This page is still under construction, and this trick has not been thoroughly vetted yet. However, it works on another FreeWave product. This disclaimer will be removed after the connection has been vetted.*
+*Investigation in progress:*
+Since RS-422 and RS-485 are both differential-voltage signals, there are reports that it *may be* possible to spoof the ZumLink into using direct access for RS-485 by connecting the RX+ and TX+ signals, and the RX- and TX- signals at the ZumLink. *DISCLAIMER: This page is still under construction, and this connection has not been thoroughly tested and vetted yet. However, it works on another FreeWave product. This disclaimer will be removed after the connection has been vetted.*
 
 ## Modbus RTU, Modbus TCP, Modbus RTU over TCP
 
