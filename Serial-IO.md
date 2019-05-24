@@ -132,6 +132,8 @@ Since RS-422 and RS-485 are both differential-voltage signals, there are reports
 
 ## Modbus RTU, Modbus TCP, Modbus RTU over TCP
 
+to be determined
+
 ## Examples
 
 ### Example 1: Serial port connected to a terminal
@@ -154,9 +156,17 @@ You should see the text **"hello"** appear in the terminal window. If you type s
 
 ### Example 2: Terminal Server Relay
 
+to be determined
+
 ### Example 3: Modbus RTU
+
+to be determined
 
 ### Example 4: Modbus TCP
 
+to be determined
+
 ### Example 5: Modbus RTU over TCP
+
+to be determined
 
