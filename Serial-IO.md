@@ -65,15 +65,15 @@ COM1 can be accessed as **/dev/ttyO5**, and COM2 can be accessed as **/dev/ttyO1
 The following simple Python script demonstrates how to directly access the serial port. Two different serial libraries exist for Python, `serial` and `pyserial`. The `pyserial` library is preferred, and should be installed using `pip` before running this program.
 
 ```
-include serial
+import serial
 
 ser = serial.Serial('/dev/ttyO5', 9600) # open serial port
-message = b'Hello - Type 10 characters\r\n'
-ser.write(message)                      # write message to serial port
-response = ser.read(10)                 # read response from serial port
-ser.write(b'\r\n')                       # advance cursor to a new line
-ser.close()                             # never leave a serial port dangling open
-print('Response is:', response)
+message = b'Hello - type 10 characters\r\n'
+ser.write(message)          # write message to serial port
+response = ser.read(10)     # read response from serial port
+ser.write(b'\r\n')
+ser.close()                 # never leave a serial port dangling open
+print(response)
 ```
 
 ## Accessing the Serial Ports Using the IP Stack
@@ -93,20 +93,25 @@ COM1 can be accessed as **5041**, and COM2 can be accessed as **5042**. Note tha
 
 The following simple Python script demonstrates how to connect to the serial port through the IP stack. 
 
-*DISCLAIMER: This page is still under construction, and this code has not been thoroughly vetted yet. The code is offered as is. This disclaimer will be removed after the code is vetted.*
 ```
 import socket
-conn = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-conn.connect((‘127.0.0.1’, 5041)) # use 5041 for com1, 5042 for com2
 
-# to send bytes from Zumlink to PC
-conn.send(‘hello’.encode())
-# ‘hello’ should now be received by serial port on PC
+s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+# s.connect(('127.0.0.1', 5041)) # use 5041 for com1, 5042 for com2
+s.connect(('localhost', 5041)) # use 5041 for com1, 5042 for com2
 
-# to receive bytes on Zumlink from PC
-# Write ‘hello’ to serial port through tera term or elsewhere
-text = conn.recv(5) # receive 5 bytes from socket connection
-print(text) # should print hello
+message = 'Hello - type 10 characters\r\n'
+s.send(message.encode())    # write message to serial port
+
+response = ''
+while True:
+    response += s.recv(16)  # read response from serial port
+    if len(response) >= 10:
+        break
+
+s.send(b'\r\n')
+s.close()                   # don't leave the socket hanging
+print(response)
 ```
 
 ## RS-485 vs. RS-422
