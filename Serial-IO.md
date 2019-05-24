@@ -64,14 +64,14 @@ COM1 can be accessed as **/dev/ttyO5**, and COM2 can be accessed as **/dev/ttyO1
 
 The following simple Python script demonstrates how to directly access the serial port. Two different serial libraries exist for Python, `serial` and `pyserial`. The `pyserial` library is preferred, and should be installed using `pip` before running this program.
 
-*DISCLAIMER: This page is still under construction, and this code has not been thoroughly vetted yet. The code is offered as is. This disclaimer will be removed after the code is vetted.*
 ```
 include serial
 
 ser = serial.Serial('/dev/ttyO5', 9600) # open serial port
-message = b'hello'
+message = b'Hello - Type 10 characters\r\n'
 ser.write(message)                      # write message to serial port
-response = ser.read(100)                # read response from serial port
+response = ser.read(10)                 # read response from serial port
+ser.write(b'\r\n')                       # advance cursor to a new line
 ser.close()                             # never leave a serial port dangling open
 print('Response is:', response)
 ```
