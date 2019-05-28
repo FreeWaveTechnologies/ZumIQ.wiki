@@ -32,7 +32,7 @@ This puts the FreeWave Shell CLI on the port. This is the same command-line inte
 
 ### ModbusPassthru
 
-In ModbusPassthru mode, the ZumLink takes commands that come in through Modbus RTU (the other COM port), MOdbus TCP (port 502) or Modbus RTU over TCP (port) 5021. 
+In ModbusPassthru mode, the ZumLink takes commands that come in through Modbus RTU (the other COM port), Modbus TCP (port 502) or Modbus RTU over TCP (port) 5021. 
 
 If a command is intended for a Modbus device ID other than the ZumLink, it passes the command to the Modbus device and returns the response to the sender. If a command is intended for the ZumLink (its default Modbus Device ID is 1), it processes the command itself and returns a response to the sender. 
 
