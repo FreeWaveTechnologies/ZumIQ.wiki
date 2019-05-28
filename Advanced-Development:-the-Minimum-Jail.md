@@ -27,6 +27,7 @@ pip3 install --user numpy -b /ptp/pandavro_install
 pip3 install --user pandas -b /ptp/pandavro_install
 pip3 install --user fastavro -b /ptp/pandavro_install
 pip3 install --user pandavro -b /ptp/pandavro_install
+rm -rf /ptp/pandavro_install            # clean up after installation
 ```
 
 ## Switching from the Developer Environment to the Minimum Jail
