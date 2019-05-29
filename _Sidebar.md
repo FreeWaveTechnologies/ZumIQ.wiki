@@ -23,6 +23,7 @@
 #### Hints and Tips
 
 * [[Serial IO]]
+* [[Nameservers and ZumIQ]]
 
 
 #### Reference
