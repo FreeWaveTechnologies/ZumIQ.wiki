@@ -16,7 +16,7 @@ nameserver 10.0.0.100
 nameserver 8.8.8.8
 ```
 
-The /etc/resolv.conf file in the OS cannot be edited directly; however, the nameserver addresses contained in the file can be edited from either the web interface, Network configuration page, or from the FreeWave shell, as `network.nameserver_address1` and `network.nameserver_address2`. These nameserver addresses are primarily used to find NTP servers. Be sure to click **Update** or execute `save` after editing, to save the new addresses in nonvolatile memory.
+The /etc/resolv.conf file in the OS cannot be edited directly; however, the nameserver addresses stored in the file can be edited from either the web interface, Network configuration page, or from the FreeWave shell, as `network.nameserver_address1` and `network.nameserver_address2`. These nameserver addresses are primarily used to find NTP servers. Be sure to click **Update** or execute `save` after editing, to save the new addresses in nonvolatile memory.
 
 ## 2. Hostname
 
