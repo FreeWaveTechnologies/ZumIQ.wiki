@@ -32,6 +32,7 @@ If you've just obtained a new IQ-enabled device, start with **[[Activating IQ]]*
 ### Hints and Tips
 
 * **[[Serial IO]]** - Using the serial ports COM1 and COM2 in your application
+* **[[Nameservers and ZumIQ]]]** - Accessing nameservers from inside and outside the ZumIQ
 
 ### Reference
 
