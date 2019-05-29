@@ -7,6 +7,7 @@ Directly editing **/etc/resolv.conf** using the command `sudo nano /etc /resolv.
 * your PC is configured as a nameserver and is at 192.168.137.12,
 * your local or corporate nameserver is at 10.0.0.100,
 * and Google is at 8.8.8.8,
+
 you may edit **/etc/resolv.conf** to look like this:
 ```
 domain localdomain
