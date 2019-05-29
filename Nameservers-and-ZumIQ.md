@@ -1,6 +1,6 @@
 ## 1. Nameservers
 
-Nameserver addresses are actually recorded in two different places on the ZumLink: one is in the **/etc/resolv.conf** file in the developer environment, the IQ developer environment; and the other is in the underlying OS and cannot be directly accessed by the end user, except as noted below.
+Nameserver addresses are actually recorded in two different places on the ZumLink: one is in the **/etc/resolv.conf** file in the IQ developer environment; and the other is in the underlying OS and cannot be directly accessed by the end user, except as noted below.
 
 Directly editing **/etc/resolv.conf** using the command `sudo nano /etc /resolv.conf` is the correct way to point to a local or corporate nameserver from the IQ developer environment. Nameserver order matters, so list the nameserver closest to the ZumIQ first, and the most distant (or most general, or global) nameserver last. For example:
 * if your ZumIQ is at 192.168.137.3,
