@@ -106,10 +106,12 @@ Then change the password as above:
 
 ### How do I manually set the time?
 
-The ZumLink can use either an NTP server or a local clock as its reference. In order to set the date manually, you have to set the reference to the local clock. Use the `save` command to save the setting to nonvolatile memory.
+First of all, the Linux ```date``` command will not work. You will need to set the date from the CLI.
+
+The ZumLink can use either an NTP server or a local clock as its reference. In order to set the date manually, you have to set the reference to the local clock. Use the ```save``` command to save the setting to nonvolatile memory.
 
 ```
-ntp.ntpReference=REFCLK_LOCALCLOCK
-save
-date.time=1561656486 # or another time string - see 'help date.time' for more details
+>ntp.ntpReference=REFCLK_LOCALCLOCK
+>save
+>date.time=1561656486 # or another time string - see 'help date.time' for more details
 ```
