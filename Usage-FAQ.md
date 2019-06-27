@@ -11,6 +11,7 @@ This document contains frequently asked questions about using the ZumIQ developm
 - [pip install fails with "No space left on device"](#pip-install-fails-with-no-space-left-on-device)
 - [How do I test for Internet connectivity?](#how-do-i-test-for-internet-connectivity)
 - [How do I change my password?](#how-do-i-change-my-password)
+- [How do I manually set the time?](#how-do-i-manually-set-the-time)
 
 ### How do I get to the Linux shell if I log in as "admin"?
 
@@ -102,3 +103,13 @@ Then change the password as above:
 ```
 
 **NOTE:** The password is not obfuscated when using the ```password``` command on the CLI.
+
+### How do I manually set the time?
+
+The ZumLink can use either an NTP server or a local clock as its reference. In order to set the date manually, you have to set the reference to the local clock. Use the `save` command to save the setting to nonvolatile memory.
+
+```
+ntp.ntpReference=REFCLK_LOCALCLOCK
+save
+date.time=1561656486 # or another time string - see 'help date.time' for more details
+```
