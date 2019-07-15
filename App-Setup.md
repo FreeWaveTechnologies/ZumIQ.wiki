@@ -212,7 +212,7 @@ Services can be managed with a finer grain of control using the capabilities pro
 
 Assuming that the HelloDemo app is up and running, stop the service using the following command:
 ```bash
-sv down ~/services/HelloDemo
+sv down ~/service/HelloDemo
 ```
 Note that the full path to the service directory must be provided. Running `ps -ef` now indicates that only the "python hello.py" process has been terminated. The "runsv HelloDemo" service manager is still active, waiting for signals from the **sv** program:
 
@@ -225,7 +225,7 @@ Note that the full path to the service directory must be provided. Running `ps -
 
 Start the service back up using the following command:
 ```bash
-sv up ~/services/HelloDemo
+sv up ~/service/HelloDemo
 ```
 Again, running `ps -ef` will show that the "python hello.py" process has been started:
 
