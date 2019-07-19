@@ -25,7 +25,7 @@ Results in something similar to:
    radioModelCode=0
    radioFirmwareVersion=FWT1071TR.42
    radioSerialNumber=4026711635
-   deviceName=Demo GW
+   deviceName=
    deviceModel=Z9-PE-DEV
    deviceConfiguration=R1
    deviceFirmwareVersion=FWT1122TB.66
@@ -59,7 +59,7 @@ If any settings do not match, see [Troubleshooting firmware version or license i
 
 **1.** Using a web browser, navigate to ``http://<device-ip-address>``. The home page shows system information similar to the following:
 
-<img src="images/website-home-1060.png" />
+<img src="images/website-home-1122.png" />
 
 **2.** Verify the following settings:
 
@@ -73,7 +73,7 @@ Licenses                | Custom Apps                 | Custom Apps             
 
 If all the settings match, the radio is currently enabled for ZumIQ. 
 
-**NOTE**: If "Rte Version" is blank but other settings match, see **[[Activating ZumIQ]]**.
+**NOTE**: If "Rte Version" is blank but other settings match, see **[[Activating IQ]]**.
 
 If any settings do not match, see [Troubleshooting firmware version or license issues](#troubleshooting-firmware-version-or-license-issues).
 
