@@ -18,36 +18,36 @@ systemInfo
 
 Results in something similar to:
 ```
-    [Page=systemInfo]
-        serialNumber=4026711656
-        modelCode=0
-        radioModel=AMT0100AA
-        radioModelCode=0
-        radioFirmwareVersion=FWT1040TA.11
-        radioSerialNumber=4026711656
-        deviceName=
-        deviceModel=Z9-PE-DEV
-        deviceConfiguration=R1
-        deviceFirmwareVersion=FWT1060TB.68
-        deviceId=1
-        layoutHash=529070878
-        resetInfo=
-        hopTableVersion=SET0001HT
-        rteVersion=
-        rteTemplateVersion=FWT1060TB.68
-        licenses=Custom Apps
-    RESULT:0:OK
+[Page=systemInfo]
+   serialNumber=4026711635
+   modelCode=0
+   radioModel=AMT0100AA
+   radioModelCode=0
+   radioFirmwareVersion=FWT1071TR.42
+   radioSerialNumber=4026711635
+   deviceName=Demo GW
+   deviceModel=Z9-PE-DEV
+   deviceConfiguration=R1
+   deviceFirmwareVersion=FWT1122TB.66
+   deviceId=10
+   layoutHash=325426040
+   resetInfo=
+   hopTableVersion=SET0001HT
+   rteVersion=FWT1122TP.16
+   rteTemplateVersion=FWT1122TP.16
+   licenses=Custom Apps
+   themeVersion=FWT1122TB.66
 ```
 
 **3.** Verify the following settings:
 
-**Setting**           | **Value (1.0.6)**           | **Value (1.1.0)**              | **Value (1.1.1)**
---------------------- | --------------------------- | ------------------------------ | ------------------------------
-radioFirmwareVersion  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.35 (Z9-P/PC/PE only)
-deviceFirmwareVersion | FWT1060TB.68                | FWT1101TB.17                   | FWT1112TB.45
-rteVersion            | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55
-rteTemplateVersion    | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55
-licenses              | Custom Apps                 | Custom Apps                    | Custom Apps
+**Setting**           | **Value (1.0.6)**           | **Value (1.1.0)**              | **Value (1.1.1)**              **Value (1.1.1)**
+--------------------- | --------------------------- | ------------------------------ | ------------------------------ | ------------------------------
+radioFirmwareVersion  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.42 (Z9-P/P2/PC/PE/PE2 only)
+deviceFirmwareVersion | FWT1060TB.68                | FWT1101TB.17                   | FWT1112TB.45                   | FWT1122TB.66
+rteVersion            | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55                   | FWT1122TP.16
+rteTemplateVersion    | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55                   | FWT1122TP.16
+licenses              | Custom Apps                 | Custom Apps                    | Custom Apps                    | Custom Apps
 
 If all the settings match, the radio is currently enabled for ZumIQ.
 
