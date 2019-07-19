@@ -51,7 +51,7 @@ licenses              | Custom Apps                 | Custom Apps               
 
 If all the settings match, the radio is currently enabled for ZumIQ.
 
-**NOTE**: If "rteVersion" is blank but other settings match, see **[[Activating ZumIQ]]**.
+**NOTE**: If "rteVersion" is blank but other settings match, see **[[Activating IQ]]**.
 
 If any settings do not match, see [Troubleshooting firmware version or license issues](#troubleshooting-firmware-version-or-license-issues).
 
