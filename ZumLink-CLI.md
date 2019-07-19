@@ -1,7 +1,7 @@
 All products that support IQ include the ZumLink command-line interface (CLI) for configuration and management of the device. This section covers CLI usage common for app development tasks. 
 
 * See the **[[Logging In]]** procedure to access the CLI.
-* See the the [ZumLink Z9-P/Z9-PE User Manual](https://github.com/FreeWaveTechnologies/ZumIQ/wiki#more-information) for information about general CLI use and a list of all configurable settings.
+* See the the [ZumLink or ZumIQ User Manual](https://github.com/FreeWaveTechnologies/ZumIQ/wiki#more-information) for information about general CLI use and a list of all configurable settings.
 
 **NOTE:** Many settings in the CLI are applicable only to the Z9-P/PC/PE radio products and will have no effect on the behavior of the ZIQ-P/PE Application Server.
 
