@@ -56,7 +56,7 @@ Note that either runtime environment version will run on either device version.
 **[[Installed Packages|Installed-Packages-(1.1.2)]]**
 
 ### Notable Changes
-* Node.js is upgraded to 8.15
+* Node.js upgraded to 8.15
   
 ### Notable Additions
 * kmod
