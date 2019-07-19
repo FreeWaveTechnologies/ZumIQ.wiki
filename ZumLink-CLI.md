@@ -1,7 +1,7 @@
 All products that support IQ include the ZumLink command-line interface (CLI) for configuration and management of the device. This section covers CLI usage common for app development tasks. 
 
 * See the **[[Logging In]]** procedure to access the CLI.
-* See the the [ZumLink or ZumIQ User Manual](https://github.com/FreeWaveTechnologies/ZumIQ/wiki#more-information) for information about general CLI use and a list of all configurable settings.
+* See the [ZumLink or ZumIQ User Manual](https://github.com/FreeWaveTechnologies/ZumIQ/wiki#more-information) for information about general CLI use and a list of all configurable settings.
 
 **NOTE:** Many settings in the CLI are applicable only to the Z9-P/PC/PE radio products and will have no effect on the behavior of the ZIQ-P/PE Application Server.
 
@@ -31,7 +31,7 @@ All products that support IQ include the ZumLink command-line interface (CLI) fo
 
 ## System Commands
 
-Once in the CLI, there are a number of commands that can be issued and settings that can be configured. This section describes the commands and settings most pertinent to app development. Details on commands and settings can be found in the [ZumLink Z9-P/Z9-PE User Manual]( http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
+Once in the CLI, there are a number of commands that can be issued and settings that can be configured. This section describes the commands and settings most pertinent to app development. Details on commands and settings can be found in the [ZumLink or ZumIQ User Manual](https://github.com/FreeWaveTechnologies/ZumIQ/wiki#more-information).
 
 ### Getting Help
 
@@ -101,23 +101,27 @@ A list of all pages can be found by executing the **pages** command. Type:
 Results in:
 
     Pages
-        system
-        systemInfo
-        radioSettings
-        encryption
-        dataPath
-        localDiagnostics
-        config
-        services
-        network
-        networkStats
-        ntp
-        Com1
-        Com2
-        date
-        snmp
-        security
-        runtimeEnvironment
+       system
+       systemInfo
+       radioSettings
+       radioSettingsHelpers
+       encryption
+       dataPath
+       localDiagnostics
+       config
+       services
+       network
+       networkStats
+       ntp
+       Com1
+       Com2
+       TerminalServerRelay
+       date
+       snmp
+       security
+       runtimeEnvironment
+       Modbus
+       ioExCom
     RESULT:0:OK
 
 #### Page Descriptions
@@ -130,16 +134,20 @@ config               | Commands to manage configuration
 dataPath             | Configuration of how data is handled
 date                 | Contains assorted date and time parameters
 encryption           | Configuration of radio encryption parameters
+ioExCom              | Manages communications with external IO modules
 license              | Configuration of license settings
 localDiagnostics     | Read-only local diagnostics information
+Modbus               | Manages the internal Modbus server
 network              | Configuration of Ethernet port and other network settings
 networkStats         | Read-only network statistics
 ntp                  | Configuration of Network Time Protocol settings
 radioSettings        | Configuration of the radio module
 radioSettingsHelpers | Gives feedback on validity of radio settings
+runtimeEnvironment   | Manages upgrade or reset of the runtime developer environment
 security             | Configuration of miscellaneous security settings
 services             | Configuration of miscellaneous services
 snmp                 | Configuration of SNMP security settings
+TerminalServerRelay  | Options for streaming between serial device servers
 system               | System-level commands
 systemInfo           | Mostly read-only device description and identification settings
 
@@ -359,7 +367,7 @@ Once any files are backed up, follow the procedure described in **[[Activating I
 
 ## Key Settings
 
-See the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for a comprehensive list of all Z9-P/PE settings and commands
+See the [ZumLink or ZumIQ User Manual](https://github.com/FreeWaveTechnologies/ZumIQ/wiki#more-information) for a comprehensive list of all ZumLink and ZumIQ settings and commands.
 
 Setting most relevant for app development are listed in these pages:
 
