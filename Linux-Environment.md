@@ -1,4 +1,4 @@
-For app development, ZumIQ provides a semi-privileged **devuser** account on the Z9-P/PC/PE and ZIQ-P/PE devices when the "Custom Apps" license has been applied. Logging in with this account opens a Linux Bash shell prompt. (See the **[[Logging In]]** page for details on logging in.)
+For app development, IQ provides a semi-privileged **devuser** account on the ZumIQ devices, or on the ZumLink devices when the "Custom Apps" license has been applied. Logging in with this account opens a Linux Bash shell prompt. (See the **[[Logging In]]** page for details on logging in.)
 
 The developer environment is based on Debian Linux. In general, documentation, procedures, How-to topics, etc. that apply to Debian Linux and its variants also apply to the ZumIQ development environment. This document contains notable differences.
 
@@ -81,7 +81,7 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 **setdate.sh**
 - Utility script that ensures the system date is set properly by contacting a network time server. 
 
-**IMPORTANT:** The Z9-P/PC/PE and ZIQ-P/PE devices do NOT maintain the system date through a power cycle, and must resynchronize with a network time server after a cold boot.
+**IMPORTANT:** The ZumLink and ZumIQ devices do NOT maintain the system date through a power cycle, and must resynchronize with a network time server after a cold boot.
 
 By default, NTP is configured in the **[[ZumLink CLI]]** to contact a network time server. This script is useful **only** if the default behavior is disabled and NTP must be set up directly.
 
@@ -103,7 +103,7 @@ By default, NTP is configured in the **[[ZumLink CLI]]** to contact a network ti
 
 **NOTE:** Some versions of Windows have PTP drivers that do not recognize the the ".pkg", ".cfg", and ".fcf" extensions. Appending ".txt" to the filename will work around this issue and allow Windows to transfer the file to the device.
 
-See detailed information about the individual files in the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
+See detailed information about the individual files in the [ZumLink or ZumIQ User Manual](https://github.com/FreeWaveTechnologies/ZumIQ/wiki#more-information).
 
 ### PTP directory Files
 
