@@ -9,23 +9,24 @@ As a security measure, IQ-enabled products are shipped with IQ functionality ins
 ```
 >systeminfo
 [Page=systemInfo]
-   serialNumber=4026711656
+   serialNumber=4026711635
    modelCode=0
    radioModel=AMT0100AA
    radioModelCode=0
-   radioFirmwareVersion=FWT1040TA.11
-   radioSerialNumber=4026711656
+   radioFirmwareVersion=FWT1071TR.42
+   radioSerialNumber=4026711635
    deviceName=
    deviceModel=Z9-PE-DEV
    deviceConfiguration=R1
-   deviceFirmwareVersion=FWT1060TB.68
-   deviceId=1
-   layoutHash=529070878
+   deviceFirmwareVersion=FWT1122TB.66
+   deviceId=10
+   layoutHash=325426040
    resetInfo=
    hopTableVersion=SET0001HT
    rteVersion=
-   rteTemplateVersion=FWT1060TB.68
+   rteTemplateVersion=FWT1122TP.16
    licenses=Custom Apps
+   themeVersion=FWT1122TB.66
 RESULT:0:OK
 >
 ```
