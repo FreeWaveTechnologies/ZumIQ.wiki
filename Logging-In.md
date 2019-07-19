@@ -15,7 +15,7 @@ devuser       | devuser              | App Developer        | **[[Linux Environm
 
 ### Serial Connection
 
-To use the serial connection, use a serial terminal application. [Tera Term](http://ttssh2.osdn.jp/index.html.en) and [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) are popular at FreeWave.
+To use the serial connection, use a serial terminal application. For Windows, [Tera Term](http://ttssh2.osdn.jp/index.html.en) and [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) are popular at FreeWave. For Linux, the [screen](https://www.gnu.org/software/screen/) utility is useful.
 
 **1.** Connect a Micro-USB cable between your computer and the device.
 
