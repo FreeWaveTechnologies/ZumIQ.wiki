@@ -44,9 +44,12 @@ Note that either runtime environment version will run on either device version.
 ### Notable Changes
 * Node.js upgraded to 8.12
 * Python3 upgraded to 3.5.3
+* Expanded MIB and SNMP agent
   
 ### Notable Additions
+* iproute
 * nano is back
+* Modbus support
 
 ### Notable Removals
 *TBD*
@@ -56,10 +59,16 @@ Note that either runtime environment version will run on either device version.
 **[[Installed Packages|Installed-Packages-(1.1.2)]]**
 
 ### Notable Changes
+* Web interface redesign
 * Node.js upgraded to 8.15
+* directory structure rearranged
+  * **/ptp** directory now has 4.4 GB instead of 1.8 GB
+  * applications reside in **/persist** directory
   
 ### Notable Additions
 * kmod
+* iputils-arping
+* net-tools
 * vlan
 
 ### Notable Removals
