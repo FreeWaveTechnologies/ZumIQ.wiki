@@ -2,8 +2,8 @@
 
 This wiki and associated sample code are intended to provide an introduction to the programmability of the IQ environment, which is supported on the following FreeWave products:
 
-* [ZumLink IQ Edge Intelligent Radio Z9-P, Z9-PE, Z9-P2, and Z9-PE2](https://www.freewave.com/products/zumlink-900-series-future-ready-industrial-radio/)
-* [ZumLink Board Level Unit Z9-PC and Z9-PC-SR001](https://www.freewave.com/products/zumlink-900-series-future-ready-industrial-radio/)
+* [ZumLink IQ Edge Intelligent Radio Z9-P, Z9-PE, Z9-P2, and Z9-PE2](https://www.freewave.com/products/zumlink-900-series-iq-edge-radio/)
+* [ZumLink 900 Series Future-Ready Industrial Radio](https://www.freewave.com/products/zumlink-900-series-future-ready-industrial-radio/)
 * [ZumIQ Edge Computer ZIQ-P, ZIQ-PE, ZIQ-P2, and ZIQ-PE2](https://www.freewave.com/products/zumiq-edge-computer/)
 Additional details are in the [More Information](#more-information) section.
 
