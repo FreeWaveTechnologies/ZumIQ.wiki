@@ -86,7 +86,7 @@ There are a number of different moving parts needed to support ZumIQ functionali
 
 This is the firmware that runs on the radio module itself. In general, all radios in a network must have the same radio firmware version to have full compatibility with one another.
 
-**NOTE:** This setting is only applicable to Z9-P/PC/PE radio devices. It will be "0" for the ZIQ-P/PE Application Server.
+**NOTE:** This setting is only applicable to Z9-P/P2/PC/PE/PE2 radio devices. It will be "0" for the ZIQ-P/P2/PE/PE2 Edge Computer.
 
 If the radio firmware version is not the expected value, contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
 
@@ -100,19 +100,19 @@ If the device firmware version is not the expected value, contact [FreeWave Cust
 
 This is the version of the runtime **[[Linux Environment]]**. It is accessed when logging in as "devuser".
 
-**NOTE:** From the factory, a unit purchased with the ZumIQ feature will have firmware matching the above version numbers (with the exception that **Rte Version (rteVersion)** will be blank -- see **[[Activating ZumIQ]]** for first-time activation instructions).
+**NOTE:** From the factory, a unit purchased with the IQ feature will have firmware matching the above version numbers (with the exception that **Rte Version (rteVersion)** will be blank -- see **[[Activating IQ]]** for first-time activation instructions).
 
 If after activation the runtime environment version is not the expected value, contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
 
 ### Rte Template Version (rteTemplateVersion)
 
-As the name suggests, this it the template of the runtime **[[Linux Environment]]**. It will be copied into the Runtime Environment when ZumIQ is activated for the first time (See **[[Activating ZumIQ]]**, or whenever the Linux environment is reset (see [[Resetting the Linux File System|ZumLink CLI#resetting-the-linux-file-system]]).
+As the name suggests, this it the template of the runtime **[[Linux Environment]]**. It will be copied into the Runtime Environment when IQ is activated for the first time (See **[[Activating IQ]]**, or whenever the Linux environment is reset (see [[Resetting the Linux File System|ZumLink CLI#resetting-the-linux-file-system]]).
 
 If the runtime environment template version is not the expected value, contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
 
 ### Licenses (licenses)
 
-From the factory, a unit purchased with the ZumIQ feature will not have a license key installed and this field will be blank. If you are interested in enabling the ZumIQ functionality, contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
+From the factory, a unit purchased with the IQ feature will not have a license key installed and this field will be blank. If you are interested in enabling the IQ functionality, contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
 
 
 Once licensed, this field will display **"Custom Apps"**.
