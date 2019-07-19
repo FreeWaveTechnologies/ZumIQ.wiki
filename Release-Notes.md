@@ -5,6 +5,7 @@ ZumIQ is supported by the following firmware versions:
 1.0.6       | FWT1060TB.68       | FWT1060TB.68             | October 2017
 1.1.0       | FWT1101TB.17       | FWT1100TP.2              | September 2018
 1.1.1       | FWT1112TB.45       | FWT1112TP.55             | January 2019
+1.1.2       | FWT1122TB.66       | FWT1112TP.16             | July 2019
 
 Note that either runtime environment version will run on either device version.
 
@@ -41,13 +42,28 @@ Note that either runtime environment version will run on either device version.
 **[[Installed Packages|Installed-Packages-(1.1.1)]]**
 
 ### Notable Changes
-*TBD*
+* Node.js upgraded to 8.12
+* Python3 upgraded to 3.5.3
   
 ### Notable Additions
-*TBD*
+* nano is back
 
 ### Notable Removals
 *TBD*
+
+## 1.1.2 (July 2019)
+
+**[[Installed Packages|Installed-Packages-(1.1.2)]]**
+
+### Notable Changes
+* Node.js is upgraded to 8.15
+  
+### Notable Additions
+* kmod
+* vlan
+
+### Notable Removals
+* manpages and manpages-dev 4.10-2
 
 
 
