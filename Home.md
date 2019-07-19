@@ -47,8 +47,7 @@ If you've just obtained a new IQ-enabled device, start with **[[Activating IQ]]*
 
 * [ZumLink IQ Edge Intelligent Radio Z9-P, Z9-PE, Z9-P2, and Z9-PE2](https://www.freewave.com/products/zumlink-900-series-iq-edge-radio/)
 * [ZumLink 900 Series Future-Ready Industrial Radio](https://www.freewave.com/products/zumlink-900-series-future-ready-industrial-radio/)
-* [ZumIQ Edge Computer ZIQ-P, ZIQ-PE, ZIQ-P2, and ZIQ-PE2](https://www.freewave.com/products/zumiq-edge-computer/)
-Additional details are in the [More Information](#more-information) section.
+* [ZumIQ Edge Computer ZIQ-P, ZIQ-PE, ZIQ-P2, and ZIQ-PE2](https://www.freewave.com/products/zumiq-edge-computer/)0
 * [ZumLink Z9-P/Z9-PE User Manual](https://support.freewave.com/knowledge-base/z9-p-and-z9-pe-user-reference-manual-firmware-v1-1-1-2/)
 * [ZumIQ ZIQ-P/ZIQ-PE User Manual](https://support.freewave.com/knowledge-base/user-reference-manual-ziq-p-and-ziq-pe-v1-1-2-2/)
 * [ZumLink Z9-P2/Z9-PE2 User Manual](https://support.freewave.com/knowledge-base/user-reference-manual-z9-p2-and-z9-pe2-v1-1-2-2/)
