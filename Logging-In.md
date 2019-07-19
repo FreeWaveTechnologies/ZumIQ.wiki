@@ -36,7 +36,7 @@ Flow Control  | None
 
 To use the SSH connection, use an SSH terminal application. [Tera Term](http://ttssh2.osdn.jp/index.html.en) and [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) also provide this functionality, or use the **ssh** command line utility if it is installed on your system.
 
-**1.** Ensure that the device is on a subnet reachable from your computer. This can be done either by changing the network settings of your computer (if connected directly via an Ethernet cable), or by changing the network settings of the device itself. Refer to the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for more information.
+**1.** Ensure that the device is on a subnet reachable from your computer. This can be done either by changing the network settings of your computer (if connected directly via an Ethernet cable), or by changing the network settings of the device itself. Refer to the [ZumLink or ZumIQ User Manual](https://github.com/FreeWaveTechnologies/ZumIQ/wiki#more-information) for more information.
 
 **2.** Verify that you have a network connection to the device (this example assumes that the computer has an IP address in 192.168.111.* subnet and the radio is using the default IP address of 192.168.111.100):
 ```powershell
