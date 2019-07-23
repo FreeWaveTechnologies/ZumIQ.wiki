@@ -53,7 +53,7 @@ There are three different ways to transfer files from your computer to a ZumIQ-e
 
 **1.** Open a web browser and enter the IP address of the desired device in the address bar.
 
-**NOTE:** The default IP address of the device is 192.168.111.100. See the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for detailed instructions on how to configure network settings.
+**NOTE:** The default IP address of the device is 192.168.111.100. See the [ZumLink or ZumIQ User Manual](https://github.com/FreeWaveTechnologies/ZumIQ/wiki#more-information) for detailed instructions on how to configure network settings.
 
 **2.** Select the **File Upload** link.
 
@@ -87,7 +87,7 @@ There are three different ways to transfer files from your computer to a ZumIQ-e
 
 **3.** Open a web browser and enter the IP address of the desired device in the address bar.
 
-**NOTE:** The default IP address of the device is 192.168.111.100. See the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/) for detailed instructions on how to configure the device network settings.
+**NOTE:** The default IP address of the device is 192.168.111.100. See the [ZumLink or ZumIQ User Manual](https://github.com/FreeWaveTechnologies/ZumIQ/wiki#more-information) for detailed instructions on how to configure network settings.
 
 **4.** Select the **User Data - Drag and Drop Files** link.
 
