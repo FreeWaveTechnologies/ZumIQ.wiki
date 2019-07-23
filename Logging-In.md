@@ -1,4 +1,4 @@
-There are three different ways to login to the ZumIQ-enabled device:
+There are three different ways to login to the IQ-enabled device:
 
 * [Serial Connection](#serial-connection) using the Micro-USB port on the device.
 * [SSH Connection](#ssh-connection) via network (either Ethernet connection or over-the-air).
