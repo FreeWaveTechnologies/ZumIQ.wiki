@@ -75,7 +75,8 @@ There are three different ways to transfer files from your computer to a ZumIQ-e
 ```bash
     devuser@freewave-ib:~$ cd /ptp
     devuser@freewave-ib:/ptp$ ls
-    boot_results.txt  config.txt  fw_upgrade_result.txt  help.txt  layout.txt  sys_info.txt
+    boot_results.txt       fw_upgrade_result.txt   help.txt           sys_info.txt
+    config.txt             hello.py                layout.txt
     devuser@freewave-ib:/ptp$
 ```
 
