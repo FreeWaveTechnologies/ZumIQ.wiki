@@ -63,7 +63,7 @@ If any settings do not match, see [Troubleshooting firmware version or license i
 
 **2.** Verify the following settings:
 
-**Setting**             | **Value (1.0.6)**           | **Value (1.1.0)**              | **Value (1.1.1)** | **Value 1.1.12)
+**Setting**             | **Value (1.0.6)**           | **Value (1.1.0)**              | **Value (1.1.1)** | **Value 1.1.12)**
 ----------------------- | --------------------------- | ------------------------------ | ------------ | -----
 Radio Firmware Version  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.42 (Z9-x only)
 Device Firmware Version | FWT1060TB.68                | FWT1101TB.17                   | FWT1112TB.45 | FWT1122TB.66
