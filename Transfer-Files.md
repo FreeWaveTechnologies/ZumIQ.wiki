@@ -71,7 +71,7 @@ There are three different ways to transfer files from your computer to a ZumIQ-e
 
 <img src="images/website-send-file.png" />
 
-**7.**The file is now available on the device in the */ptp* directory:
+**7.** The file is now available on the device in the */ptp* directory:
 ```bash
     devuser@freewave-ib:~$ cd /ptp
     devuser@freewave-ib:/ptp$ ls
