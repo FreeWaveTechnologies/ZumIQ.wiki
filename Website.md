@@ -1,7 +1,6 @@
 The device website provides a means to quickly view or change settings and upload files and firmware updates. It operates in two modes. By default, device settings cannot be changed directly.
 
-Additional information on website use can be found in the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
-
+Additional information on website use can be found in the [ZumLink or ZumIQ User Manual](https://github.com/FreeWaveTechnologies/ZumIQ/wiki#more-information).
 
 **NOTE:** Many settings in the website are applicable only to the Z9-P/PC/PE radio products and will have no effect on the behavior of the ZIQ-P/PE Application Server.
 
@@ -73,7 +72,7 @@ Each page contains settings of three different types:
 * drop-down multiple-choice lists
 * read-only parameters (such as diagnostic or identity parameters)
 
-The settings are identical to those available in the CLI, and are described in detail in the [ZumLink Z9-P/Z9-PE User Manual](http://support.freewave.com/knowledge-base/z9-pe-user-manual/).
+The settings are identical to those available in the CLI, and are described in detail in the [ZumLink or ZumIQ User Manual](https://github.com/FreeWaveTechnologies/ZumIQ/wiki#more-information).
 
 **NOTE:** There is NO validation of user input in the website. Settings are validated by the device before being applied, but if invalid settings are sent to the device, there is no feedback to the user in the website at this time.
 
