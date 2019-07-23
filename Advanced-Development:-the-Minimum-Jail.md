@@ -1,6 +1,6 @@
 ## The IQ Developer Environment
 
-FreeWave recommends that developers use the IQ developer environment (https://github.com/FreeWaveTechnologies/ZumIQ/wiki/Linux-Environment) for their app development. The developer environment contains a wealth of development tools suited for ZumLink's resources.
+FreeWave recommends that developers use the [IQ developer environment](https://github.com/FreeWaveTechnologies/ZumIQ/wiki/Linux-Environment) for their app development. The developer environment contains a wealth of development tools suited for ZumLink's resources.
 
 ## Adding More Packages with apt and apt-get
 
