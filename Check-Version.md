@@ -1,4 +1,4 @@
-These are instructions to check a unit's ZumIQ version and license status.
+These are instructions to check a unit's IQ version and license status.
 
 #### Contents
 
@@ -8,7 +8,7 @@ These are instructions to check a unit's ZumIQ version and license status.
 
 ## Check version from the CLI
 
-**1.** Log in to the ZumLink CLI as "admin" (see **[[Logging In]]** for details)
+**1.** Log in to the CLI as "admin" (see **[[Logging In]]** for details)
 
 **2.** Use the "systemInfo" command to view all of the system information settings:
 
@@ -41,15 +41,15 @@ Results in something similar to:
 
 **3.** Verify the following settings:
 
-**Setting**           | **Value (1.0.6)**           | **Value (1.1.0)**              | **Value (1.1.1)**              | **Value (1.1.1)**
+**Setting**           | **Value (1.0.6)**           | **Value (1.1.0)**              | **Value (1.1.1)**              | **Value (1.1.2)**
 --------------------- | --------------------------- | ------------------------------ | ------------------------------ | ------------------------------
-radioFirmwareVersion  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.42 (Z9-P/P2/PC/PE/PE2 only)
+radioFirmwareVersion  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.35 (Z9-x only) | FWT1071TR.42 (Z9-x only)
 deviceFirmwareVersion | FWT1060TB.68                | FWT1101TB.17                   | FWT1112TB.45                   | FWT1122TB.66
 rteVersion            | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55                   | FWT1122TP.16
 rteTemplateVersion    | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55                   | FWT1122TP.16
 licenses              | Custom Apps                 | Custom Apps                    | Custom Apps                    | Custom Apps
 
-If all the settings match, the radio is currently enabled for ZumIQ.
+If all the settings match, the radio is currently enabled for IQ.
 
 **NOTE**: If "rteVersion" is blank but other settings match, see **[[Activating IQ]]**.
 
@@ -63,15 +63,15 @@ If any settings do not match, see [Troubleshooting firmware version or license i
 
 **2.** Verify the following settings:
 
-**Setting**             | **Value (1.0.6)**           | **Value (1.1.0)**              | **Value (1.1.1)**
------------------------ | --------------------------- | ------------------------------ | ------------------------------
-Radio Firmware Version  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.35 (Z9-P/PC/PE only)
-Device Firmware Version | FWT1060TB.68                | FWT1101TB.17                   | FWT1112TB.45
-Rte Version             | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55
-Rte Template Version    | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55
-Licenses                | Custom Apps                 | Custom Apps                    | Custom Apps
+**Setting**             | **Value (1.0.6)**           | **Value (1.1.0)**              | **Value (1.1.1)** | **Value 1.1.12)
+----------------------- | --------------------------- | ------------------------------ | ------------ | -----
+Radio Firmware Version  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.42 (Z9-x only)
+Device Firmware Version | FWT1060TB.68                | FWT1101TB.17                   | FWT1112TB.45 | FWT1122TB.66
+Rte Version             | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55 | FWT1122TP.16
+Rte Template Version    | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55 | FWT1122TP.16
+Licenses                | Custom Apps                 | Custom Apps                    | Custom Apps  | Custom Apps
 
-If all the settings match, the radio is currently enabled for ZumIQ. 
+If all the settings match, the radio is currently enabled for IQ. 
 
 **NOTE**: If "Rte Version" is blank but other settings match, see **[[Activating IQ]]**.
 
@@ -80,13 +80,13 @@ If any settings do not match, see [Troubleshooting firmware version or license i
 
 ## Troubleshooting firmware version or license issues
 
-There are a number of different moving parts needed to support ZumIQ functionality. Since radios tend to move around, switch hands, or have firmware upgraded or downgraded, sometimes the firmware versions will not necessarily be what is expected. The following describes each of the key firmware and license settings, and what to do if something doesn't have the expected value.
+There are a number of different moving parts needed to support IQ functionality. Since radios tend to move around, switch hands, or have firmware upgraded or downgraded, sometimes the firmware versions will not necessarily be what is expected. The following describes each of the key firmware and license settings, and what to do if something doesn't have the expected value.
 
 ### Radio Firmware Version (radioFirmwareVersion)
 
 This is the firmware that runs on the radio module itself. In general, all radios in a network must have the same radio firmware version to have full compatibility with one another.
 
-**NOTE:** This setting is only applicable to Z9-P/P2/PC/PE/PE2 radio devices. It will be "0" for the ZIQ-P/P2/PE/PE2 Edge Computer.
+**NOTE:** This setting is only applicable to ZumLink (Z9-x) radio devices. It will be "0" for the ZumIQ Edge Computer.
 
 If the radio firmware version is not the expected value, contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
 
