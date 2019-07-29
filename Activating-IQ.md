@@ -47,10 +47,10 @@ licenses              | Custom Apps                 | Custom Apps               
 
 If any of these settings are incorrect, see [[Troubleshooting firmware version or license issues|Check-Version#troubleshooting-firmware-version-or-license-issues]].
 
-**3.** Execute **rteReset Hard** to stage the reset:
+**3.** Execute **rteReset=Hard** to stage the reset:
 
 ```
->rteReset Hard
+>rteReset=Hard
 rteReset=Runtime environment hard reset scheduled for next boot.
 RESULT:0:OK
 >
@@ -64,7 +64,7 @@ RESULT:0:OK
 The system is going down for reboot NOW!(console) (Fri Aug 25 21:59:19 2017):
 ```
 
-**NOTE:** To cancel the reset after executing **rteReset Hard** but before rebooting, execute the **rteReset Cancel** command:
+**NOTE:** To cancel the reset after executing **rteReset=Hard** but before rebooting, execute the **rteReset Cancel** command:
 
 ```
 >rteReset Cancel
