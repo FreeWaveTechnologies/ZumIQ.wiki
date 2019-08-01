@@ -2,7 +2,7 @@
 
 Most users, in their initial enthusiasm to use their ZumLink or ZumIQ devices, connect them to their corporate network something like this:
 
-**FIRST CONNECTION PICTURE GOES HERE**
+![ZumLinks attached to corporate network](images/ns_before.png)
 
 Then they find that one or both devices run _sloooooooow_. Sometimes they even find that connecting the devices to the network brings the whole network to its knees. There are two reasons for this behavior. 
 
@@ -12,7 +12,7 @@ Second, if the PC connected to Zum #2 is also connected to the corporate network
 
 The solution is to connect Zum #1, not directly to the corporate network, but to a PC equipped with two network connections, like this:
 
-**SECOND CONNECTION PICTURE GOES HERE**
+![ZumLinks attached to NAT](images/ns_after.png)
 
 This is easy to do with Linux, but not so easy with Windows. Since most users have Windows, and the windows setup is more difficult, what follows is a description of the procedure to follow with Windows 10.
 
@@ -20,7 +20,7 @@ This is easy to do with Linux, but not so easy with Windows. Since most users ha
 
 You’re going to connect Zum #1 to a second Ethernet port on the new PC, instead of connecting it directly to your corporate network. Most PCs don’t have two network cards, but a USB-to-Ethernet dongle works nicely. Any of them on the market will do. FreeWave engineers use several different models. One example is the Linksys USB3GIG.
 
-**LINKSYS USB3GIG PICTURE GOES HERE**
+![Linksys USB3GIG](images/ns_linksys_usb3gig.png)
  
 This next part gets a little tricky.
  
@@ -36,7 +36,7 @@ Almost as easy(?) to remember is this method:
  
 You should see a window that looks similar to this one:
 
-**NETWORK CONNECTIONS SCREENSHOT GOES HERE**
+![Network Connections window](images/ns_networkconnections.png)
 
 You’re going to end up using this page a lot, so just create a shortcut for it on the desktop of the PC.
  
@@ -48,7 +48,7 @@ For the second Ethernet port, your PC is going to act as the network gateway. Th
  
 Double-click on the icon for the second Ethernet port, **Ethernet 5** in this example. Click **Properties**, then scroll down to **Internet Protocol Version 4 (TCP/IPv4)**. Double-click it, or click it once and then click **Properties**. In the TCP/IPv4 Properties window, click **Advanced**. In the Advanced TCP/IP settings, click **Add** if no IP addresses are listed, or select an IP address and click **Edit**.
 
-**TCPIP_settings SCREENSHOT GOES HERE**
+![TCPIP Settings window](images/ns_tcpip_settings.png)
 
 In the TCP/IP Address window, enter `192.168.137.1` (or whatever) for the IP address, and `255.255.255.0` for the Subnet mask. Click **OK** four times, and then click **Close**. 
  
@@ -56,7 +56,7 @@ In the TCP/IP Address window, enter `192.168.137.1` (or whatever) for the IP add
  
 You’ll connect this second Ethernet port to the corporate network in a minute. First, you’ll need to connect to Zum #1 and change the gateway IP address to match the IP address you just entered. Connect the PC to Zum #1 with a USB-to-serial cable, and open a serial connection. 
 
-**USB TO MICRO USB CABLE GOES HERE**
+![USB to micro-USB cable](images/ns_usb_microusb.png)
 
 Login as **admin** , so that Zum #1 opens in the Freewave shell. When you type the `network` command, you will get a response like this:
 
@@ -100,7 +100,7 @@ Log out, and log in again as **devuser**. You should be able to ping the PC from
  
 You’ll still want to get to the Internet from both Zum devices, for things like **apt** and **pip**, so you’ll need to enable network sharing. In the **Network Connections** window, double-click on the first Ethernet port, Ethernet 2 in this example, and select **Properties** . At the top of the Ethernet 2 Properties window, click **Sharing** .
 
-**CONNECTION SHARING SCREENSHOT GOES HERE**
+![Connection Sharing window](images/ns_connection_sharing.png)
 
 Enable sharing by clicking the **Allow other network users to connect …** checkbox. You will then have to select the second Ethernet connection from a drop-down menu. Click **OK** , then **Close** .
  
