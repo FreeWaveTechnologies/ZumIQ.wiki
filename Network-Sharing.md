@@ -54,9 +54,9 @@ In the TCP/IP Address window, enter `192.168.137.1` (or whatever) for the IP add
  
 *Whew*. 
  
-You’ll connect this second Ethernet port to the corporate network in a minute. First, you’ll need to connect to Zum #1 and change the gateway IP address to match the IP address you just entered. Connect the PC to Zum #1 with a USB-to-serial cable, and open a serial connection. 
+You’ll connect this second Ethernet port to the corporate network in a minute. First, you’ll need to connect to Zum #1 and change the gateway IP address to match the IP address you just entered. Connect the PC to Zum #1 with a micro-USB cable, and open a serial connection. 
 
-![USB to micro-USB cable](images/ns_usb_microusb.png)
+![micro-USB cable](images/ns_usb_microusb.png)
 
 Login as **admin** , so that Zum #1 opens in the Freewave shell. When you type the `network` command, you will get a response like this:
 
