@@ -24,9 +24,9 @@ You’re going to connect Zum #1 to a second Ethernet port on the new PC, instea
  
 This next part gets a little tricky.
  
-## Opening the Network Connections page
+## Opening the Network Connections window
  
-To set up the second Ethernet port, you need to find the **Network Connections** page (no, not the easy-to-find one, a different one) in Windows 10. Here’s the official Microsoft way to do it:
+To set up the second Ethernet port, you need to find the **Network Connections** window (no, not the easy-to-find one, a different one) in Windows 10. Here’s the official Microsoft way to do it:
  
 > Go to Control Panel, go to the Network and Sharing Center, and click on the link in the left pane to "Change adapter settings."
  
@@ -38,7 +38,7 @@ You should see a window that looks similar to this one:
 
 ![Network Connections window](images/ns_networkconnections.png)
 
-You’re going to end up using this page a lot, so just create a shortcut for it on the desktop of the PC.
+You’re going to end up using this window a lot, so just create a shortcut for it on the desktop of the PC.
  
 One of these Ethernet connections is the connection from the PC to your corporate network &mdash; in this example, it’s Ethernet 2. Another one is (or will be) the connection from the PC to Zum #1 &mdash; in this example, it’s Ethernet 5.
  
