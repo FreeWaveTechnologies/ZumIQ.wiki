@@ -14,7 +14,7 @@ The solution is to connect Zum #1, not directly to the corporate network, but to
 
 ![ZumLinks attached to NAT](images/ns_after.png)
 
-This is easy to do with Linux, but not so easy with Windows. Since most users have Windows, and the windows setup is more difficult, what follows is a description of the procedure to follow with Windows 10.
+This is easy to do with Linux, but not so easy with Windows. Since most users have Windows, and the Windows setup is more difficult, what follows is a description of the procedure to follow with Windows 10.
 
 ## Second Ethernet port - procuring the hardware
 
@@ -98,7 +98,7 @@ Log out, and log in again as **devuser**. You should be able to ping the PC from
  
 ## Enabling network sharing on the PC
  
-You’ll still want to get to the Internet from both Zum devices, for things like **apt** and **pip**, so you’ll need to enable network sharing. In the **Network Connections** window, double-click on the first Ethernet port, Ethernet 2 in this example, and select **Properties** . At the top of the Ethernet 2 Properties window, click **Sharing** .
+You’ll still want to get to the Internet from both Zum devices, for things like **apt-get** and **pip**, so you’ll need to enable network sharing. In the **Network Connections** window, double-click on the first Ethernet port, Ethernet 2 in this example, and select **Properties** . At the top of the Ethernet 2 Properties window, click **Sharing** .
 
 ![Connection Sharing window](images/ns_connection_sharing.png)
 
