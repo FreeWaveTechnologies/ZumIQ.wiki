@@ -77,6 +77,11 @@ Copy your work from its backup location to **/home/devuser**.
 
 The directory **/home/devuser/bin** contains the same helper scripts as in the IQ developer environment.
 
+The minimum jail, installed on a device running firmware v1.1.2.2, makes these resources available:
+* 4.0 GB of the 4.4 GB on **/ptp**.
+* 1.5 GB of the 1.9 GB on **/persist**.
+* All but 45.5 MB of RAM. That’s 452.5 MB on a Z9-PE, about 959 MB on a ZIQ-PE2, and about 957 MB on a Z9-PE2.
+
 ## IMPORTANT LEGAL STUFF
 
 **The Minimum Jail is the property of FreeWave Technology. By supplying you with a link to download the Minimum Jail, FreeWave grants to you and your organization, and ONLY you and your organization, the right to use the Minimum Jail.**
