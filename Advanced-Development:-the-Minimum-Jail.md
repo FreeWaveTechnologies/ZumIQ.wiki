@@ -36,9 +36,11 @@ mkdir /ptp/tmp
 export TMPDIR=/ptp/tmp                  # pip uses this for the initial build
 mkdir /ptp/pillow_install               # pip uses this for the final build
 pip3 install --user pillow -b /ptp/pillow_install
-rm -rf /ptp/tmp /ptp/pillow_install
+rm -rf /ptp/tmp /ptp/pillow_install      # clean up after installation
 export TMPDIR=''                         # Back to default value, /tmp
 ```
+
+**WARNING:** The ZumLink uses the **/ptp** directory during firmware upgrades. If the ZumLink attempts a firmware upgrade and there's not enough room in the **/ptp** directory, the firmware upgrade will fail and the ZumLink may brick. Therefore, always try to keep 1 GB free in the **/ptp** directory, and _always_ clear the **TMPDIR** variable and remove the temporary directories after using them in this fashion.
 
 ## Switching from the Developer Environment to the Minimum Jail
 
