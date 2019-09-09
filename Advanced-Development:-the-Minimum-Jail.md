@@ -30,6 +30,16 @@ pip3 install --user pandavro -b /ptp/pandavro_install
 rm -rf /ptp/pandavro_install            # clean up after installation
 ```
 
+Even that won't help with huge packages like Pillow, since according to [the Pip documentation](https://pip.pypa.io/en/stable/reference/pip_install/), an initial build still takes place in the **/tmp** directory. One way around this is to change the **TMPDIR** environmental variable:
+```
+mkdir /ptp/tmp
+export TMPDIR=/ptp/tmp                  # pip uses this for the initial build
+mkdir /ptp/pillow_install               # pip uses this for the final build
+pip3 install --user pillow -b /ptp/pillow_install
+rm -rf /ptp/tmp /ptp/pillow_install
+export TMPDIR=''                         # Back to default value, /tmp
+```
+
 ## Switching from the Developer Environment to the Minimum Jail
 
 You may reach a point where you run out of memory for either your application or for the packages you need to run the application. At this point, you will start looking around for things you can throw out, packages and tools and libraries that you don't need. 
