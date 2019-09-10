@@ -11,7 +11,7 @@ devtmpfs        241M  4.0K  241M   1% /dev
 tmpfs            32M     0   32M   0% /tmp
 tmpfs            32M     0   32M   0% /run
 ```
-This gives you a 4.4 GB nonvolatile partition, a 1.9 GB nonvolatile partition, and a 32 MB temporary partition to work in.
+This gives you a 4.4 GB nonvolatile partition, a 1.9 GB nonvolatile partition, and a 32 MB temporary partition, to work in.
 
 The system uses the **/tmp** directory for its own purposes, including during software installation and updates using **apt**, **apt-get**, and **pip**. Since **/tmp** is only 32 MB, you may get "Out of memory" errors when trying to install or upgrade software. The contents of **/tmp** may or may not survive reboot.
 
