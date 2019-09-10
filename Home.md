@@ -34,6 +34,7 @@ If you've just obtained a new IQ-enabled device, start with **[[Activating IQ]]*
 * **[[Serial IO]]** - Using the serial ports COM1 and COM2 in your application
 * **[[Nameservers and ZumIQ]]** - Accessing nameservers from inside and outside the ZumIQ
 * **[[Network Sharing]] on a Windows 10 PC** - Setting up a NAT to avoid congestion and network loops
+* **[[Need More Memory? Read This]]**.
 
 ### Reference
 
