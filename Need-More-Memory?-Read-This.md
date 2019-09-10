@@ -17,6 +17,8 @@ The system uses the **/tmp** directory for its own purposes, including during so
 
 The **/persist** and **/ptp** directories are nonvolatile locations that you can use to store programs and data. You do not access the **/persist** directory directly, but through the **/home/devuser** directory. You can access the **/ptp** directory directly.
 
+## How to take advantage of /ptp
+
 If your program outgrows the available space in the 1.9 GB partition where **/home/devuser** is located, you may wish to move your files to the **/ptp** directory and create a symbolic link in the **/home/devuser** or **/home/devuser/apps** directory, like this:
 ```
 cd ~ # or cd ~/apps
@@ -26,6 +28,28 @@ ln -s /ptp/myprogram myprogram
 
 If, in the course of your development work, you hard-reset the IQ development environment often, you may wish to create a directory **/ptp/dotfiles** and store copies of your files **.bashrc** and **.bash_aliases** in the directory, so you can restore the files quickly after a hard reset.
 
+## Two warnings
+
 **WARNING! Always leave 1 GB free in /ptp and 256 MB free in /persist.** The system software uses these directories during firmware updates and hard resets (**rteReset=hard**, followed by **reset=now**). If there's insufficient space for the system software to complete the update, you may brick the unit.
 
 Also note that the system software interprets files in the **/ptp** directory with suffixes **.cfg**, **.lic**, **.pkg**, and sometimes **.zip** and **.txt**, as files intended for it to act upon. If you put a file with one of these suffixes on the base level of **/ptp** it may disappear without a warning and without a trace. Therefore, we suggest that you create a subdirectory in **/ptp** and put your file(s) in the subdirectory.
+
+## If you run out of memory during a pip install
+
+Installing Python libraries using **pip** uses a lot of space in **/tmp**. Installing large libraries, such as Pandavro, Numpy, or Pillow, can use up the entire 32 MB and cause **pip** to exit with a "Not enough memory" error.
+Here are a couple of workarounds, as described in the accompanying page [[Advanced Development: the Minimum Jail]].
+
+First, you can instruct **pip** to use an alternate location for its temporary storage:
+```
+mkdir /ptp/pip_install
+pip install -b /ptp/pip_install <library_name>
+rm -rf /ptp/pip_install
+```
+Second, according to the official **pip** documentation, **pip** also does a prebuild, using the location named in the environmental variable **TMPDIR**. Since **TMPDIR** is not predefined on ZumLink, you can create the variable for **pip**:
+```
+mkdir /ptp/tmp
+export TMPDIR=/ptp/tmp
+pip install <library_name>
+rm -rf $TMPDIR
+export TMPDIR=''
+```
