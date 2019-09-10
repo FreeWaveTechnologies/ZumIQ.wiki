@@ -1,6 +1,6 @@
 The ZumLink/ZumIQ has 512 MB (three-port version) or 1 GB (four-port version) of RAM.
 
-As of firmware version 1.1.2.2, The ZumLink/ZumIQ has about 8 GB of flash memory, organized in this fashion. The **Used** and **Avail** numbers will be different on your unit.
+As of firmware version 1.1.2.2, The ZumLink/ZumIQ has about 8 GB of flash memory, organized in this fashion. The **Used** and **Avail** numbers on your unit will be different from this example.
 ```
 devuser@freewave-ib:/ptp$ df -h
 Filesystem      Size  Used Avail Use% Mounted on
@@ -15,13 +15,14 @@ This gives you a 4.4 GB nonvolatile partition, a 1.9 GB nonvolatile partition, a
 
 The system uses the **/tmp** directory for its own purposes, including during software installation and updates using **apt**, **apt-get**, and **pip**. Since **/tmp** is only 32 MB, you may get "Out of memory" errors when trying to install or upgrade software. The contents of **/tmp** may or may not survive reboot.
 
-The **/persist** and **/ptp** directories are nonvolatile locations that you can use to store programs and data. You do not access the **/persist** directory directly, but through the **/home/devuser** directory. You can access the **/ptp** directory directly.
+The **/persist** and **/ptp** directories are nonvolatile locations that you can use to store programs and data. You do not need to access the **/persist** directory directly; you specify the **/home/devuser** directory instead. You can access the **/ptp** directory directly.
 
 ## How to take advantage of /ptp
 
-If your program outgrows the available space in the 1.9 GB partition where **/home/devuser** is located, you may wish to move your files to the **/ptp** directory and create a symbolic link in the **/home/devuser** or **/home/devuser/apps** directory, like this:
+If your program outgrows the available space in the 1.9 GB partition where **/home/devuser** is located, you can move your files to the **/ptp** directory and create a symbolic link to it in the **/home/devuser** or **/home/devuser/apps** directory, like this:
 ```
-cd ~ # or cd ~/apps
+cd ~
+(or cd ~/apps)
 mv myprogram /ptp
 ln -s /ptp/myprogram myprogram
 ```
@@ -30,9 +31,9 @@ If, in the course of your development work, you hard-reset the IQ development en
 
 ## Two warnings
 
-**WARNING! Always leave 1 GB free in /ptp and 256 MB free in /persist.** The system software uses these directories during firmware updates and hard resets (**rteReset=hard**, followed by **reset=now**). If there's insufficient space for the system software to complete the update, you may brick the unit.
+**Always leave 1 GB free in /ptp and 256 MB free in /persist.** The system software uses these directories during firmware updates and hard resets (**rteReset=hard**, followed by **reset=now**). If there's insufficient space for the system software to complete the update, you may brick the unit.
 
-Also note that the system software interprets files in the **/ptp** directory with suffixes **.cfg**, **.lic**, **.pkg**, and sometimes **.zip** and **.txt**, as files intended for it to act upon. If you put a file with one of these suffixes on the base level of **/ptp** it may disappear without a warning and without a trace. Therefore, we suggest that you create a subdirectory in **/ptp** and put your file(s) in the subdirectory.
+The system software interprets files in the **/ptp** directory with suffixes **.cfg**, **.lic**, **.pkg**, and sometimes **.zip** and **.txt**, as files intended for it to act upon. If you put a file with one of these suffixes on the base level of **/ptp** it may disappear without a warning and without a trace. Therefore, we suggest that you create a subdirectory in **/ptp** and put your file(s) in the subdirectory.
 
 ## If you run out of memory during a pip install
 
