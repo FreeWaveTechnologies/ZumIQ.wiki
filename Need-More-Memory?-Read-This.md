@@ -1,6 +1,6 @@
 The ZumLink/ZumIQ has 512 MB (three-port version) or 1 GB (four-port version) of RAM.
 
-As of firmware version 1.1.2.2, flash memory is organized like this. The **Used** and **Avail** numbers will be different on your unit, depending on the contents of memory.
+As of firmware version 1.1.2.2, The ZumLink/ZumIQ has about 8 GB of flash memory, organized in this fashion. The **Used** and **Avail** numbers will be different on your unit.
 ```
 devuser@freewave-ib:/ptp$ df -h
 Filesystem      Size  Used Avail Use% Mounted on
