@@ -48,9 +48,11 @@ rm -rf /ptp/pip_install
 ```
 Second, according to [the Pip documentation](https://pip.pypa.io/en/stable/reference/pip_install/), **pip** also does a prebuild, using the location named in the environmental variable **TMPDIR**. If **TMPDIR** is not defined, it defaults to **/tmp**. On the ZumLink/ZumIQ, **TMPDIR** is not predefined. You can create the variable in order to point **pip** at a different directory for prebuilds:
 ```
-mkdir /ptp/tmp
 export TMPDIR=/ptp/tmp
+mkdir $TMPDIR
 pip install <library_name>
 rm -rf $TMPDIR
 export TMPDIR=''
 ```
+
+You can also use the **-b** and **TMPDIR** workarounds together.
