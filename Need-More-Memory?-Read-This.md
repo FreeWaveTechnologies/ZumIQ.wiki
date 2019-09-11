@@ -33,7 +33,7 @@ If, in the course of your development work, you hard-reset the IQ development en
 
 **Always leave 1 GB free in /ptp and 256 MB free in /persist.** The system software uses these directories during firmware updates and hard resets (**rteReset=hard**, followed by **reset=now**). If there's insufficient space for the system software to complete the update, you may brick the unit.
 
-The system software interprets files in the **/ptp** directory with suffixes **.cfg**, **.lic**, **.pkg**, and sometimes **.zip** and **.txt**, as files intended for it to act upon. If you put a file with one of these suffixes on the base level of **/ptp** it may disappear without a warning and without a trace. Therefore, we suggest that you create a subdirectory in **/ptp** and put your file(s) in the subdirectory.
+The system software interprets files in the **/ptp** directory with suffixes **.fcf**, **.cfg**, **.lic**, **.pkg**, and sometimes **.zip** and **.txt**, as files intended for it to act upon. If you put a file with one of these suffixes on the base level of **/ptp** it may disappear without a warning and without a trace. Therefore, we suggest that you create a subdirectory in **/ptp** and put your file(s) in the subdirectory.
 
 ## If you run out of memory during a pip install
 
