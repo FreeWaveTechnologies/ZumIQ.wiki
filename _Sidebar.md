@@ -17,6 +17,7 @@
 * [[Firmware Upgrade]]
 * [[Check Version]]
 * [[Installing AWS IoT Core]]
+* [[Installing AWS IoT Greengrass]]
 * [[Advanced Development: the Minimum Jail]]
 
 
