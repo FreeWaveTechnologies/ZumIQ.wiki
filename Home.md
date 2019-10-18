@@ -27,6 +27,7 @@ If you've just obtained a new IQ-enabled device, start with **[[Activating IQ]]*
 * **[[Firmware Upgrade]]** - Firmware upgrade procedure.
 * **[[Check Version]]** - Check firmware and license to verify support for ZumIQ functionality.
 * **[[Installing AWS IoT Core]]** - Install AWS IoT Core and AWS CLI on ZumIQ.
+* **[[Installing AWS IoT Greengrass]]** - Install AWS IoT Greengrass on ZumIQ
 * **[[Advanced Development: the Minimum Jail]]** - When the IQ development environment isn't enough
 
 ### Hints and Tips
