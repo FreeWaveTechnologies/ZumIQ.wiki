@@ -183,7 +183,9 @@ devicetester_win_x86-64.exe run-suite --suite-id GGQ_1 --pool-id ZumIQ
 4. When the test completes, it gives you a summary of test results, 
   including which tests passed and failed. It also points you to 
   the location of an XML file, which is useful if you incorporate the
-  IDT into CI testing.
+  IDT into CI testing. All test results can be found in the directory
+  `devicetester_greengrass_win\results`.
+
 
 5. If the test failed, examine the output in the Command or PowerShell
   window for clues to the failure. Examine the log files pointed to
