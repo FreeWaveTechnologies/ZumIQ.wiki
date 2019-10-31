@@ -18,6 +18,7 @@
 * [[Check Version]]
 * [[Installing AWS IoT Core]]
 * [[Installing AWS IoT Greengrass]]
+* [[Running AWS IoT Device Tester]]
 * [[Advanced Development: the Minimum Jail]]
 
 
