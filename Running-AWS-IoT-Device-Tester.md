@@ -203,7 +203,3 @@ IoT Device Test on a Raspberry Pi, and compare the results for the two
 devices.
 
 You can also find help on the AWS Forums.
-
-Since MachineShop.io was our partner with AWS on getting Greengrass released
-on the Zum, the engineers at MachineShop.io may be able to help you if you get
-in a real bind.
