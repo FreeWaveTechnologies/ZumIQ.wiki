@@ -68,7 +68,7 @@ devuser ALL=(ALL) NOPASSWD: ALL
   new ones. It doesn't cost extra money, just extra time and effort.
 
 3. Add your AWS credentials to the credentials file at 
-  **C:\\Users\\<Username>\\.aws\\credentials**. The file should look like this:
+  **C:\\Users\\your_username\\.aws\\credentials**. The file should look like this:
 ```
 [default]
 aws_access_key_id = <your_access_key_id>
