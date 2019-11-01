@@ -78,7 +78,7 @@ sudo ./check_ggc_dependencies | more
 https://docs.aws.amazon.com/greengrass/latest/developerguide/what-is-gg.html#gg-core-download-tab .
 
 2. On your PC, copy the GG core package from step 1, and the 
-  <hash>-setup.tar.gz file to the ZumLink. The easiest way to do this is to open a Linux-like terminal window on the PC and use the `scp` utility.
+  _hashhashhash_-setup.tar.gz file to the ZumLink. The easiest way to do this is to open a Linux-like terminal window on the PC and use the `scp` utility.
 ```
 # cd to the directory containing the GG core package.
 scp greengrass-linux-armv7l-<version>.tar.gz devuser@<zumlinks_ip_address>:/ptp/.
