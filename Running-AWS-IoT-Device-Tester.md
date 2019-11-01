@@ -175,7 +175,7 @@ Fields you will need to edit:
 ```
 devicetester_win_x86-64.exe run-suite --suite-id GGQ_1 --pool-id ZumIQ
 ```
-  If you changed the "id" field in `device.json` from "ZumIQ" to something
+  If you changed the "id" field in **device.json** from "ZumIQ" to something
   else, then you must change the **--pool-id** option to match it.
 
 3. Leave the window open, while you go and do something else. It takes
