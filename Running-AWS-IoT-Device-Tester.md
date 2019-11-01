@@ -76,7 +76,7 @@ aws_access_key_id = <your_access_key_id>
 aws_secret_access_key = <your_secret_access_key>
 ```
 
-4. Edit the config.json file in directory 
+4. Edit the **config.json** file in directory 
   `devicetester_greengrass_win\configs`. It should look like this:
 ```
 {
@@ -100,11 +100,11 @@ aws_secret_access_key = <your_secret_access_key>
 }
 ```
 The `"method" : "file"` entry tells AWS to use the credentials in your
-`.aws\credentials` file.
+**.aws\credentials** file.
 
 ## Device configuration
 
-Now you need to edit the `device.json` file in directory 
+Now you need to edit the **device.json** file in directory 
   `devicetester_greengrass_win\configs`. It should look something like this:
 
 ```
