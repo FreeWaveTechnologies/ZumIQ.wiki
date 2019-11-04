@@ -58,6 +58,7 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 **install-node-red.sh**
 - Configures the [Node-RED](https://nodered.org/) service to run at startup. (Node-RED is included in the developer environment but is NOT enabled by default).
 - The default Node-RED location is: `http://<ip address>:1880`
+- Two lines in the script are commented out. Line 4 calls `npm` to re-install Node-RED. This is a leftover from early development, and it is rarely if ever needed. Line 13 calls `npm` to install additional nodes that may be useful. The nodes may be installed later by selecting **Manage Palette** from Node-RED's drop-down menu.
 - **IMPORTANT:** There is a known issue when running the default installation of Node-RED on slow or high-latency radio networks. See [Node-RED website timeout on slow networks](https://github.com/FreeWaveTechnologies/ZumIQ/wiki/Known-Issues#node-red-website-timeout-on-slow-networks) on the Known Issues page for more information.
 
 **install-node.sh**
