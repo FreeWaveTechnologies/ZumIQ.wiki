@@ -56,3 +56,17 @@ export TMPDIR=''
 ```
 
 You can also use the **-b** and **TMPDIR** workarounds together.
+
+## If you run out of memory installing Node-RED or during an npm install
+
+Node.js uses **npm** to install libraries. The included script **/home/devuser/bin/install-node-red.sh** uses **npm** to install Node-RED. Like **pip**, **npm** uses the **/tmp** directory. You may encounter a situation where **npm** uses up the entire 32 MB and exits with a "Not enough memory" error.
+
+In this case, set up a new **tmp** directory in **/ptp**:
+```
+sudo umount /tmp
+mkdir /ptp/tmp
+sudo chown -r devuser:devuser /ptp/tmp 
+sudo mount /ptp/tmp /tmp
+```
+
+After rebooting, the original **/tmp** directory is restored.
