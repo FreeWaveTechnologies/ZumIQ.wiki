@@ -62,6 +62,8 @@ duplex=Full
 
 COM1 can be accessed as **/dev/ttyO5**, and COM2 can be accessed as **/dev/ttyO1**. That's an "oh" as in "output", not a "zero".
 
+**NOTE:** Starting with firmware version 1.1.2.2, those assignments have changed. COM1 can be accessed as **/dev/ttyO1**, and COM2 can be accessed as **/dev/ttyO2**. That's an "oh" as in "output", not a "zero".
+
 The following simple Python script demonstrates how to directly access the serial port. Two different serial libraries exist for Python, `serial` and `pyserial`. The `pyserial` library is preferred, and should be installed using `pip` before running this program.
 
 ```
