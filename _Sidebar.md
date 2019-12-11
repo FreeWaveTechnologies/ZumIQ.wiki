@@ -7,7 +7,9 @@
 * [[ZumLink CLI]]
 * [[Linux Environment]]
 * [[Website]]
-* [[App Setup]]
+* [[App Setup Using runit]]
+* [[App Setup Using systemctl]]
+* [[App Setup Using Docker]]
 
 #### Procedures
 
