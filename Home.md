@@ -17,7 +17,9 @@ If you've just obtained a new IQ-enabled device, start with **[[Activating IQ]]*
 * **[[ZumLink CLI]]** - Overview of the device configuration and management command line interface.
 * **[[Linux Environment]]** - Overview of the developer environment and filesystem.
 * **[[Website]]** - Overview of the device configuration and management website.
-* **[[App Setup]]** - Describes how to get apps up and running on the device.
+* **[[App Setup Using runit]]** - Describes how to get apps up and running on the device using **runit**
+* **[[App Setup Using systemctl]]** - Describes how to get apps up and running on the device using **systemctl** (Firmware versions 1.3.1.1 and later)
+* **[[App Setup Using Docker]]** - Describes how to get apps up and running on the device using **Docker** (Firmware versions 1.3.1.1 and later)
 
 ### Procedures
 
