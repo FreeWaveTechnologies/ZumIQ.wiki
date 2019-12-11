@@ -1,6 +1,8 @@
-This procedure describes the basic steps needed to get an app installed and running in the ZumIQ environment.
+This procedure describes the basic steps needed to get an app installed and running in the ZumIQ environment using **runit**.
 
 Note that while this procedure uses the pre-installed "**[runit](http://smarden.org/runit/)**" package and the default directory structure (see **[[Linux Environment]]**), developers are under no obligation to follow this specific procedure. However, by using this procedure FreeWave technical support will be better able to help with app installation and operation issues should they arise.
+
+For firmware versions v1.3.1.1 and later, **systemctl** and **Docker** are also available. See the wiki pages [[App Setup using systemctl]] and [[App Setup Using Docker]].
 
 
 #### Contents
