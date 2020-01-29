@@ -1,4 +1,5 @@
 # Installing AWS IoT GreenGrass on a ZumLink or ZumIQ, running IQ2
+**IMPORTANT NOTE:** This version is superseded by [[Installing AWS IoT Greengrass newer version]].
 
 ## Introduction
 
