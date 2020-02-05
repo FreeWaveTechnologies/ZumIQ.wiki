@@ -99,7 +99,7 @@ sudo docker build -f <dockerfilename> -t <imagefilename>
 ```bash
 sudo docker run <path-to-imagefilename>
 ```
-For details on creating the dockerfile, and for more build and run options, see the resources at the end of this page.
+For details on creating the dockerfile, and for more build and run options, see the resources in the [For More Information](#for-more-information) section.
 
 ## Managing your Docker containers
 
