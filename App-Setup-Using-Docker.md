@@ -83,7 +83,7 @@ There may be times when you wish to pull the Docker container before running it.
 sudo docker pull hello-world
 sudo docker run hello-world
 ```
-The output should be similar to that shown in the *docker run* method.
+The output should be similar to that shown in the [Using *docker run*](#1-using-docker-run) method.
 
 ### 3. Installing your own Docker app
 
