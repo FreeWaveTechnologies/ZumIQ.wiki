@@ -26,7 +26,7 @@ root       114     1  0 Feb03 ?        00:05:51 /usr/bin/dockerd -H fd:// --cont
 
 ## Installing a Docker app
 
-A wide variety of Docker images are already available for installation from [DockerHub](http://www.dockerhub.org/). Any image tagged as an **ARM** image can be installed on the Zum device, as long as it fits the device's memory restrictions. 
+A wide variety of Docker images are already available for installation from [DockerHub](http://www.dockerhub.org/). Any image tagged as an **ARM** image can be installed on the Zum device, as long as it complies with the Zum's memory restrictions. 
 
 _**TO DO:** Add instructions on how to fit larger images on the Zum. We should be able to utilize the /data directory and, in the case of the newer four-port Zum devices, external USB storage._
 
