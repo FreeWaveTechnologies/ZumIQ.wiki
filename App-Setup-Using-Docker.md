@@ -122,6 +122,6 @@ sudo docker rm hello-world
 
 ## For More Information
 
-The main source for information is the [Docker](xxx) website.
-A list of Docker commands can be found at [https://docs.docker.com/engine/reference/commandline/docker/](https://docs.docker.com/engine/reference/commandline/docker/).
-DockerHub: https://www.docker.com/
+* The main source for information is the [Docker](https://www.docker.com/) website.
+* A list of Docker commands can be found at [https://docs.docker.com/engine/reference/commandline/docker/](https://docs.docker.com/engine/reference/commandline/docker/).
+* DockerHub: https://hub.docker.com/
