@@ -2,7 +2,7 @@ This procedure describes the basic steps needed to get an app installed and runn
 
 This ony works with firmware versions v1.3.1.1 and later. For earlier firmware versions, use **runit** instead of Docker. See the wiki page [[App Setup Using runit]].
 
-## Why Docker?
+## Why Should You Use Docker?
 
 Docker is an easy way to develop and deploy applications in a containerized environment. Similar to a jail or a virtual machine, Docker isolates your application from other applications on the Zumlink, giving your application its own root file system, with access to all of the Zum's resources, without interference from other applications. Docker is safer than running an application natively on the Zum, protecting the IQ environment from corruption by your or other applications.
 
@@ -111,13 +111,17 @@ sudo docker container ls -a
 sudo docker ps -a
 ```
 
-To stop a running Docker container:
+To stop a running Docker container, using the *hello-world* example:
 ```bash
-TBD
+sudo docker stop hello-world
 ```
-To remove / erase / delete a Docker image from the Zum:
+To remove / erase / delete a Docker image from the Zum, using the *hello-world* example:
 ```bash
-TBD
+sudo docker rm hello-world
 ```
 
 ## For More Information
+
+The main source for information is the [Docker](xxx) website.
+A list of Docker commands can be found at [https://docs.docker.com/engine/reference/commandline/docker/](https://docs.docker.com/engine/reference/commandline/docker/).
+DockerHub: https://www.docker.com/
