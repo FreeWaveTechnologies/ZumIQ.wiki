@@ -95,7 +95,7 @@ Description=Hello world systemd service.
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/python3 /home/devuser/HelloDemo/hello.py
+ExecStart=/usr/bin/python3 /home/devuser/apps/HelloDemo/hello.py
 
 [Install]
 WantedBy=multi-user.target
