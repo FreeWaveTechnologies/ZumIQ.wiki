@@ -38,7 +38,7 @@ sudo apt update
 sudo apt upgrade
 ```
 
-Python 3 is on the device by default, however for this example, pip, the Python package manager, needs to be manually installed:
+Python 3 is on the device by default. If pip3, the Python package manager, is not on the device, it will need needs to be manually installed:
 ```bash
 sudo apt install python3-pip
 ```
