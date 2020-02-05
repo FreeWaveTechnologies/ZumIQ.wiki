@@ -13,11 +13,9 @@ This ony works with firmware versions v1.3.1.1 and later. For earlier firmware v
 
 ### Hello World Example
 
-For the purpose of this procedure, we will use a simple Python 3 "Hello World" web app, following the procedure documented below.
+For the purpose of this procedure, we will use a simple Python 3 "Hello World" web app, built on the [Flask](http://flask.pocoo.org/) web framework. following the procedure documented below.
 
 ### Installing and Starting
-
-App installation and startup will be demonstrated by with a simple Python 2 web app, built on the [Flask](http://flask.pocoo.org/) web framework.
 
 The basic procedure is:
 
@@ -29,6 +27,8 @@ The basic procedure is:
 
 #### 1. Install Prerequisites
 
+Login to the device as **devuser** (see **[[Logging In]]**).
+
 First, ensure that the package index is up-to-date:
 ```bash
 sudo apt update
@@ -37,7 +37,6 @@ sudo apt update
 ```bash
 sudo apt upgrade
 ```
-
 Python 3 is on the device by default. If pip3, the Python package manager, is not on the device, it will need needs to be manually installed:
 ```bash
 sudo apt install python3-pip
@@ -49,15 +48,14 @@ sudo pip3 install flask
 
 #### 2. Create App Directory
 
-Login to the device as **devuser** (see **[[Logging In]]**)
-
 Change directory to /home/devuser/apps
 ```bash
 cd ~/apps
 ```
-Create an app directory using the template directory. (This will create a placeholder *run* script):
+Create an app directory.
 ```bash
-cp -r template HelloDemo
+mkdir HelloDemo
+cd HelloDemo
 ```
 
 #### 3. Copy App Files to Device
