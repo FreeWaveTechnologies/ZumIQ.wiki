@@ -7,8 +7,8 @@ This ony works with firmware versions v1.3.1.1 and later. For earlier firmware v
 * [Hello World Example](#hello-world-example) - Simple "Hello, World" examples in a variety of programming languages.
 * [Installing and Starting](#installing-and-starting) - Step-by-step procedure explaining how to get an app running.
 * [Installation Helper Script](#installation-helper-script) - Helper script that can automate parts of app installation and setup.
-* [Stopping the App](#stopping-the-app) - Simplest way to stop an app from automatically starting.
-* [Advanced App Control](#advanced-app-control) - More information on using tools from the "runit" package to manage services.
+* [Start the service when the system boots](#autostart-on-boot) - Enabling autostart.
+* [Advanced App Control](#advanced-app-control) - More information on using **systemd** tools to manage services.
 
 
 ### Hello World Example
