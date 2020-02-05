@@ -1,6 +1,6 @@
 This procedure describes the basic steps needed to get an app installed and running in the ZumIQ environment using Docker.
 
-This ony works with firmware versions v1.3.1.1 and later. For earlier firmware versions, use **runit** instead of systemctl. See the wiki page [[App Setup Using runit]].
+This ony works with firmware versions v1.3.1.1 and later. For earlier firmware versions, use **runit** instead of Docker. See the wiki page [[App Setup Using runit]].
 
 ## Why Docker?
 
