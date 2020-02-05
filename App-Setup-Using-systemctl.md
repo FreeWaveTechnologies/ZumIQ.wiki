@@ -87,7 +87,7 @@ if __name__ == "__main__":
 
 #### 4. Create systemd Service
 
-Create a **Unit file** to define a systemd service for your HelloDemo app. Call this file hellodemo.service. You can create the file in the ~/apps/HelloDemo directory:
+Create a **Unit file** to define a systemd service for your HelloDemo app. Call this file *hellodemo.service*. You can create the file in the */home/devuser/apps/HelloDemo* directory:
 
 ```bash
 [Unit]
