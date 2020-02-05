@@ -39,11 +39,12 @@ The first two examples use the classic ["Hello World" container on DockerHub](ht
 
 ### 1. Using *docker run*
 
-To install the Hello World container, simply type
+To install the Hello World container, simply type:
 ```bash
 sudo docker run hello-world
 ```
 (Note that on the Zum, all *docker* commands must be executed as root, and therefore prefaced with *sudo*.)
+
 You will see this response:
 ```
 Unable to find image 'hello-world:latest' locally
