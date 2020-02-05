@@ -152,6 +152,8 @@ sudo systemctl disable hellodemo.service
 
 ### Advanced App Control
 
-Services can be managed with a finer grain of control using the capabilities provided by the "**[runit](http://smarden.org/runit/)**" package. For comprehensive documentation on how to use those capabilities, including using the **sv** program to control service, see the documentation at the [**runit** web site](http://smarden.org/runit/).
+For more information about the Unit file and its available configuration options, see the [systemd documentation](https://www.freedesktop.org/wiki/Software/systemd/).
 
-For more information see the [sv man page](http://smarden.org/runit/sv.8.html) for details on using **sv** to manage running services.
+## Credit
+
+Much of the information on this page came from [Use systemd to Start a Linux Service at Boot](https://www.linode.com/docs/quick-answers/linux/start-service-at-boot/) from Linode.
