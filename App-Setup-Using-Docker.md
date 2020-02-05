@@ -4,7 +4,7 @@ This ony works with firmware versions v1.3.1.1 and later. For earlier firmware v
 
 ## Why Docker?
 
-Docker is _**TODO:** insert explanation here about what Docker is and why one would want to use it. Keep the explanation short and concise._
+Docker is an easy way to develop and deploy applications in a containerized environment. Similar to a jail or a virtual machine, Docker isolates your application from other applications on the Zumlink, giving your application its own root file system, with access to all of the Zum's resources, without interference from other applications. Docker is safer than running an application natively on the Zum, protecting the IQ environment from corruption by your or other applications.
 
 ## Install and Run Docker on the ZumLink or ZumIQ
 
