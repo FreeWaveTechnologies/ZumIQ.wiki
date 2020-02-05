@@ -117,24 +117,12 @@ sudo systemctl start hellodemo.service
 
 You can verify that the app is running by using **ps**:
 ```bash
-ps -ef
+ps -ef | grep hello
 ```
 This will result in something like the following:
-
-    UID        PID  PPID  C STIME TTY          TIME CMD
-    devuser   1448     1  0 Aug28 ?        00:00:01 runsvdir -P /home/devuser/service
-    devuser   1505  1493  0 15:18 pts/0    00:00:00 /bin/bash
-    devuser   1523  1448  0 15:18 ?        00:00:00 runsv HelloDemo
-    devuser   1524  1523  0 15:18 ?        00:00:00 /bin/sh ./run
-    devuser   1525  1524  1 15:18 ?        00:00:01 python hello.py
-    devuser   1532  1505  0 15:20 pts/0    00:00:00 ps -ef
-
-Note that there are three processes involved:
-
-1. "runsvdir -P /home/devuser/service" monitors the service directory for services to run.
-2. "runsv HelloDemo" is the service wrapper for the app.
-3. "python hello.py" is the actual running app process.
-
+```bash
+root       864     1 38 18:10 ?        00:00:05 /usr/bin/python3 /home/devuser/apps/HelloDemo/hello.py
+```
 Finally, to verify that the app is actually functioning as expected, in a web browser, go to ``<IP address>:5000``. The website should respond with "Hello, World!":
 
 <img src="images/ZLpic7.png" />
