@@ -31,16 +31,16 @@ The basic procedure is:
 
 First, ensure that the package index is up-to-date:
 ```bash
-sudo apt-get update
+sudo apt update
 ```
 (Optional) Upgrade any existing packages:
 ```bash
-sudo apt-get upgrade
+sudo apt upgrade
 ```
 
-Python 3 is on the device by default, however for this example, pip, the Python package manager, needs to be manually installed. Skip this step if using version 1.1.0 or higher:
+Python 3 is on the device by default, however for this example, pip, the Python package manager, needs to be manually installed:
 ```bash
-sudo apt-get install python3-pip
+sudo apt install python3-pip
 ```
 Finally, use **pip3** to install the Flask module:
 ```bash
