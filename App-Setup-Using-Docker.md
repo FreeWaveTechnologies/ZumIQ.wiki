@@ -28,7 +28,7 @@ root       114     1  0 Feb03 ?        00:05:51 /usr/bin/dockerd -H fd:// --cont
 
 A wide variety of Docker images are already available for installation from [DockerHub](http://www.dockerhub.org/). Any image tagged as an **ARM** image can be installed on the Zum device, as long as it complies with the Zum's memory restrictions. 
 
-_**TO DO:** Add instructions on how to fit larger images on the Zum. We should be able to utilize the /data directory and, in the case of the newer four-port Zum devices, external USB storage._
+_The ZumLink and ZumIQ have a limited amount of space available for storing Docker images. Models Z9-P2, Z9-PE2, ZIQ-P2 and ZIQ-PE2 can accommodate a USB memory device. If you find yourself with a Docker image too large to fit in the Zum, contact [Freewave support](support@freewave.com) about configuring the Zum to utilize a USB memory device for expanded storage._
 
 The procedures on this page illustrate:
 * how to install a Docker container from DockerHub using just the _docker run_ command,
@@ -89,7 +89,7 @@ The output should be similar to that shown in the [Using *docker run*](#1-using-
 
 While this is not a complicated procedure, it is rather involved. Basically, it consists of four steps:
 
-1. Create a *dockerfile*, a recipe that describes how to build the container. The default filename is `dockerfile`, but it be any name.
+1. Create a *dockerfile*, a recipe that describes how to build the container. The default filename is `dockerfile`, but it can be any valid filename.
 2. Build the image:
 ```bash
 sudo docker build -f <dockerfilename> -t <imagefilename>
