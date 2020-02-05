@@ -4,7 +4,7 @@ This ony works with firmware versions v1.3.1.1 and later. For earlier firmware v
 
 ## Why Docker?
 
-Docker is _insert explanation here about what Docker is and why one would want to use it. Keep the explanation short and concise._
+Docker is _**TODO:** insert explanation here about what Docker is and why one would want to use it. Keep the explanation short and concise._
 
 ## Install and Run Docker on the ZumLink or ZumIQ
 
@@ -18,7 +18,7 @@ cd ~/bin
 ./install-docker.sh
 ps -ef | grep docker
 ```
-If the docker installation was successful, you will see this response to the *ps -ef* query:
+If the docker installation was successful, you will see this response to the `ps -ef` query:
 ```
 devuser@freewave-ib:~$ ps -ef | grep docker
 root       114     1  0 Feb03 ?        00:05:51 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
@@ -26,9 +26,14 @@ root       114     1  0 Feb03 ?        00:05:51 /usr/bin/dockerd -H fd:// --cont
 
 ## Installing a Docker app
 
-A wide variety of Docker images are already available for installation from [DockerHub](http://www.dockerhub.org/). Any image tagged as an **ARM** image can be installed on the Zum device, as long as it fits the device's memory restrictions. _TO DO: Add instructions on how to fit larger images on the Zum. We should be able to utilize the /data directory and, in the case of the newer four-port Zum devices, external USB storage._
+A wide variety of Docker images are already available for installation from [DockerHub](http://www.dockerhub.org/). Any image tagged as an **ARM** image can be installed on the Zum device, as long as it fits the device's memory restrictions. 
 
-This page demonstrates how to install a Docker container from DockerHub using just the _docker run_ command, how to install a container using the _docker pull_ command followed by the _docker run_ command, and finally, how to install your own container from a local source such as a PC or local file server.
+_**TO DO:** Add instructions on how to fit larger images on the Zum. We should be able to utilize the /data directory and, in the case of the newer four-port Zum devices, external USB storage._
+
+The procedures on this page illustrate:
+* how to install a Docker container from DockerHub using just the _docker run_ command,
+* how to install a Docker container using the _docker pull_ command followed by the _docker run_ command,
+* and finally, how to install your own Docker container from a local source such as a PC or local file server.
 
 The first two examples use the classic "Hello World" container. On DockerHub, this container is located at [https://hub.docker.com/_/hello-world](https://hub.docker.com/_/hello-world). Reviewing the source files for the container on [Github](https://github.com/docker-library/hello-world) may help you in creating your own Docker containers.
 
@@ -70,7 +75,42 @@ For more examples and ideas, visit:
 ```
 That's all there is to it.
 
-
 ### 2. Using *docker pull* followed by *docker run*
 
+There may be times when you wish to pull the Docker container before running it. In that case, the pull and the run are two separate steps instead of one single step:
+```bash
+sudo docker pull hello-world
+sudo docker run hello-world
+```
+The output should be similar to that shown in the *docker run* method.
+
 ### 3. Installing your own Docker app
+
+TBD
+
+## Managing your Docker containers
+
+To list the Docker containers currently stored on the Zum:
+```bash
+sudo docker image ls
+# or 
+sudo docker images
+```
+
+To list the Docker images currently running on the Zum:
+```bash
+sudo docker container ls
+# or
+sudo docker ps
+```
+
+To stop a running Docker container:
+```bash
+TBD
+```
+To remove / erase / delete a Docker image from the Zum:
+```bash
+TBD
+```
+
+## For More Information
