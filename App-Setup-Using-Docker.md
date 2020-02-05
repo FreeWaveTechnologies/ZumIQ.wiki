@@ -1,1 +1,76 @@
-Full Docker functionality will be available in firmware version 1.3.1.1, coming soon. More details to follow.
+This procedure describes the basic steps needed to get an app installed and running in the ZumIQ environment using Docker.
+
+This ony works with firmware versions v1.3.1.1 and later. For earlier firmware versions, use **runit** instead of systemctl. See the wiki page [[App Setup Using runit]].
+
+## Why Docker?
+
+Docker is _insert explanation here about what Docker is and why one would want to use it. Keep the explanation short and concise._
+
+## Install and Run Docker on the ZumLink or ZumIQ
+
+While the Zum comes with Docker preloaded, it is not installed and running. This is to conserve resources if a user does not intend to run Docker.
+
+Login to the device as **devuser** (see **[[Logging In]]**).
+
+Run the Docker installation script:
+```bash
+cd ~/bin
+./install-docker.sh
+ps -ef | grep docker
+```
+If the docker installation was successful, you will see this response to the *ps -ef* query:
+```
+devuser@freewave-ib:~$ ps -ef | grep docker
+root       114     1  0 Feb03 ?        00:05:51 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+```
+
+## Installing a Docker app
+
+A wide variety of Docker images are already available for installation from [DockerHub](http://www.dockerhub.org/). Any image tagged as an **ARM** image can be installed on the Zum device, as long as it fits the device's memory restrictions. _TO DO: Add instructions on how to fit larger images on the Zum. We should be able to utilize the /data directory and, in the case of the newer four-port Zum devices, external USB storage._
+
+This page demonstrates how to install a Docker container from DockerHub using just the _docker run_ command, how to install a container using the _docker pull_ command followed by the _docker run_ command, and finally, how to install your own container from a local source such as a PC or local file server.
+
+The first two examples use the classic "Hello World" container. On DockerHub, this container is located at [https://hub.docker.com/_/hello-world](https://hub.docker.com/_/hello-world). Reviewing the source files for the container on [Github](https://github.com/docker-library/hello-world) may help you in creating your own Docker containers.
+
+### 1. Using *docker run*
+
+To install the Hello World container, simply type
+```bash
+sudo docker run hello-world
+```
+(Note that on the Zum, all *docker* commands must be executed as root, and therefore prefaced with *sudo*.)
+You will see this response:
+```
+Unable to find image 'hello-world:latest' locally
+latest: Pulling from library/hello-world
+4ee5c797bcd7: Pull complete
+Digest: sha256:9572f7cdcee8591948c2963463447a53466950b3fc15a247fcad1917ca215a2f
+Status: Downloaded newer image for hello-world:latest
+
+Hello from Docker!
+This message shows that your installation appears to be working correctly.
+
+To generate this message, Docker took the following steps:
+ 1. The Docker client contacted the Docker daemon.
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.
+    (arm32v7)
+ 3. The Docker daemon created a new container from that image which runs the
+    executable that produces the output you are currently reading.
+ 4. The Docker daemon streamed that output to the Docker client, which sent it
+    to your terminal.
+
+To try something more ambitious, you can run an Ubuntu container with:
+ $ docker run -it ubuntu bash
+
+Share images, automate workflows, and more with a free Docker ID:
+ https://hub.docker.com/
+
+For more examples and ideas, visit:
+ https://docs.docker.com/get-started/
+```
+That's all there is to it.
+
+
+### 2. Using *docker pull* followed by *docker run*
+
+### 3. Installing your own Docker app
