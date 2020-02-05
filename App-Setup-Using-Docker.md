@@ -35,7 +35,7 @@ The procedures on this page illustrate:
 * how to install a Docker container using the _docker pull_ command followed by the _docker run_ command,
 * and finally, how to install your own Docker container from a local source such as a PC or local file server.
 
-The first two examples use the classic "Hello World" container. On DockerHub, this container is located at [https://hub.docker.com/_/hello-world](https://hub.docker.com/_/hello-world). Reviewing the source files for the container on [Github](https://github.com/docker-library/hello-world) may help you in creating your own Docker containers.
+The first two examples use the classic ["Hello World" container on DockerHub](https://hub.docker.com/_/hello-world). Reviewing the source files for the container on [Github](https://github.com/docker-library/hello-world) may help you in creating your own Docker containers.
 
 ### 1. Using *docker run*
 
