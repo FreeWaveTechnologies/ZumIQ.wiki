@@ -85,7 +85,7 @@ sudo docker run hello-world
 ```
 The output should be similar to that shown in the [Using *docker run*](#1-using-docker-run) method.
 
-### 3. Installing your own Docker app
+### 3. Installing and running your own Docker app
 
 TBD
 
