@@ -87,7 +87,19 @@ The output should be similar to that shown in the [Using *docker run*](#1-using-
 
 ### 3. Installing and running your own Docker app
 
-TBD
+While this is not a complicated procedure, it is rather involved. Basically, it consists of four steps:
+
+1. Create a *dockerfile*, a recipe that describes how to build the container. The default filename is `dockerfile`, but it be any name.
+2. Build the image:
+```bash
+sudo docker build -f <dockerfilename> -t <imagefilename>
+```
+3. Store the image on the Zum. We suggest storing the image in the */ptp* or */data* directory. These directories are located on a larger partition.
+4. Run the image in a container.
+```bash
+sudo docker run <path-to-imagefilename>
+```
+For details on creating the dockerfile, and for more build and run options, see the resources at the end of this page.
 
 ## Managing your Docker containers
 
@@ -125,3 +137,4 @@ sudo docker rm hello-world
 * Docker website: https://www.docker.com/
 * Docker command reference: https://docs.docker.com/engine/reference/commandline/docker/
 * DockerHub: https://hub.docker.com/
+* An excellent primer on dockerfiles and building Docker images: **TBD. We're still looking.*
