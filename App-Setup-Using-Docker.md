@@ -104,6 +104,12 @@ sudo docker container ls
 # or
 sudo docker ps
 ```
+To list all Docker images on the Zum, including those not currently running:
+```bash
+sudo docker container ls -a
+# or
+sudo docker ps -a
+```
 
 To stop a running Docker container:
 ```bash
