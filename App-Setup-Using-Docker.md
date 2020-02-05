@@ -8,7 +8,7 @@ Docker is an easy way to develop and deploy applications in a containerized envi
 
 ## Install and Run Docker on the ZumLink or ZumIQ
 
-While the Zum comes with Docker preloaded, it is not installed and running. This is to conserve resources if a user does not intend to run Docker.
+While the Zum comes with Docker preloaded, it is not installed and running. This is to conserve resources in case a user does not intend to run Docker.
 
 Login to the device as **devuser** (see **[[Logging In]]**).
 
