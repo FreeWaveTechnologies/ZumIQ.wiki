@@ -2,56 +2,15 @@
 
 ## Introduction
 
-This procedure has been tested on a Z9-PE, Z9-P2, and ZIQ-PE2. I assume
+This procedure has been tested on a ZIQ-PE2. I assume
 it will work on any ZumLink or ZumIQ device.
 
 The ZumLink or ZumIQ must be running IQ2 (kernel 4.14 or newer) and the
 associated developer environment.
 
-## Sources
-
-This was the primary source:
-https://docs.aws.amazon.com/greengrass/latest/developerguide/gg-gs.html
-
-This one was useful for the Preliminaries section:
-https://docs.aws.amazon.com/greengrass/latest/developerguide/setup-filter.other.html
-
-## Preliminaries
-
-1. Login as devuser. Add user ggc_user and group ggc_group.
-```
-sudo adduser --system ggc_user
-sudo addgroup --system ggc_group
-```
-
-2. Add protection for hard links and symbolic links.
-```
-sudo sysctl -w fs.protected_hardlinks=1
-sudo sysctl -w fs.protected-symlinks=1
-# To check:
-sudo sysctl -a 2> /dev/null | grep fs
-# or:
-sudo cat /proc/sys/fs/protected_*
-```
+This procedure is vastly simplified from the earlier procedure. Greengrass v1.10.x is already on the Zum's flash disk. Installation takes only two steps. The two steps can be accomplished in either order.
 
 
-3. If you're testing GG's suitability on the ZumLink, then do these steps:
-```
-cd /ptp
-mkdir greengrass-dependency-checker-GGCv1.9.x
-cd greengrass-dependency-checker-GGCv1.9.x
-wget https://github.com/aws-samples/aws-greengrass-samples/raw/master/greengrass-dependency-checker-GGCv1.9.x.zip
-unzip greengrass-dependency-checker-GGCv1.9.x.zip
-cd greengrass-dependency-checker-GGCv1.9.x
-sudo ./check_ggc_dependencies | more
-```
-
-4. The suitability tester will point out the following issues:
-
-  * Python 3.7 (optional) is needed to execute Python 3.7 lambdas on GG core. **By the time you read this, Python 3.7 may be installed, and this message may not show up anymore.**
-  * node.js 8.10 (optional) is needed to execute NodeJS lambdas on GG core. **Node.js is easily installed if you need it.** 
-  * Java 8 (optional) is needed to execute Java lambdas on GG core. **Java makes heavy use of both flash and RAM memories. If you must install Java, FreeWave recommends one of the lighter-weight Java alternatives, such as [Zulu](https://www.azul.com/) from Azul Systems, instead of Oracle Java.**
-  * No hardlink or symlink protection. **This is remedied by using the `sysctl` commands in the previous steps.**
 
 ## Configure AWS Greengrass on AWS IoT
 
@@ -72,63 +31,29 @@ sudo ./check_ggc_dependencies | more
 8. Click `Finish` at the bottom of the page. This takes you to the
   Configuration page for your GG group.
 
-## Download and install GG Core on the Zumlink
+## Install the certificates on ZumLink
 
-1. On your PC, download the Raspbian for Armv7l package from 
-https://docs.aws.amazon.com/greengrass/latest/developerguide/what-is-gg.html#gg-core-download-tab .
-
-2. On your PC, copy the GG core package from step 1, and the 
-  _hashhashhash_-setup.tar.gz file to the ZumLink. The easiest way to do this is to open a Linux-like terminal window on the PC and use the `scp` utility.
-```
-# cd to the directory containing the GG core package.
-scp greengrass-linux-armv7l-<version>.tar.gz devuser@<zumlinks_ip_address>:/ptp/.
-# cd to the directory containing the setup.tar.gz file.
-scp <hash>-setup.tar.gz devuser@<zumlinks_ip_address>:/ptp/.
-scp AmazonRootCA1.pem devuser@<zumlinks_ip_address>:/ptp/.
-```
-
-4. On the ZumLink, uncompress the files:
-```
+1. Drag and drop the .tar.gz file to the ZumLink in Windows Explorer.
+2. Or, if on Linux, use `scp to copy the .targ.gz file to the */ptp* directory.
+3. Login as *devuser* and execute the following two commands.
+```bash
 cd /ptp
-sudo tar -xzvf greengrass-linux-armv7l-<version>.tar.gz
-sudo tar -xzvf <hash>-setup.tar.gz -C greengrass
-sudo mv AmazonRootCA1.pem certs/root.ca.pem
-cd certs
-sudo cp * ../greengrass/certs/.
+sudo tar xzvf the-name-of-your-tar.gz-file -C /greengrass
 ```
 
-5. Edit the config.json file. **This step may not be needed for long. 
-  system.d is coming to ZumIQ very soon.**
-```
-cd /ptp/greengrass/config
-vi config.json
-# Go to line 12, and make it look like this: "useSystemd": "no"
-# Search for '_HERE' and update all of the fields, per the website below
-# Save and exit
-```
-The best documentation for config.json is at:
-    https://docs.aws.amazon.com/greengrass/latest/developerguide/gg-core.html
+## Install Greengrass Core on the Zumlink.
 
-## Now you're ready to run AWS IoT Greengrass
-
-First, there may be a conflict between Greengrass and another application
-on port 8000. Before running Greengrass, you must find out which process is
-using port 8000 and kill the process.
-```
-sudo netstat -tupln | grep 8000
-# At the end of the line will be a PID and a program name,
-# like 624/python3.5
-kill -9 <the_PID_for_example_624>
+1. While logged in as *devuser*, execute the following two commands.
+```bash
+cd ~/bin
+./install-greengrass.sh
 ```
 
-Now run Greengrass.
-```
-cd /ptp/greengrass/ggc/core
-sudo ./greengrassd start
-```
+## Verify that Greengrass is running
 
-You can verify that Greengrass is running by executing the command:
-```
+You can verify that Greengrass is running by executing either of these commands.
+```bash
 ps -ef | grep greengrass
+sudo systemctl status greengrass
 ```
 
