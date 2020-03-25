@@ -150,7 +150,7 @@ sudo systemctl disable hellodemo.service
 ```
 ### Installation Helper Script
 
-The helper script *add-service.sh* is included to help in getting an app running as a service. It's located in */home/devuser/bin* which is in the path by default. It will create the /etc/systemd/system Unit file automatically, and enable and start the service.
+The helper script *add-service.sh* is included to help in getting an app running as a service. It's located in */home/devuser/bin* which is in the path by default. It will create the */etc/systemd/system* Unit file automatically, and enable and start the service.
 
 To use, you first need to complete steps 1-3 in [Installing and Starting](#installing-and-starting) above, to get the app files onto the device. Note that this script requires that you place your app in a subdirectory under */home/devuser/apps*.
 
@@ -160,12 +160,15 @@ add-service.sh <app folder name> <app startup command(s)>
 ```
 For the example in [Installing and Starting](#installing-and-starting) above, this looks like:
 ```bash
-add-service.sh HelloDemo "python hello.py"
+add-service.sh HelloDemo "/usr/bin/python3 /home/devuser/apps/HelloDemo/hello.py"
 ```
-This will create the Unit file **hellodemo.service** in /etc/systemd/system.
+This will create the Unit file *hellodemo.service* in */etc/systemd/system*.
 
 **NOTE:** Using the **add-service.sh** script is entirely optional. It is provided as a starting point for understanding how to install and run apps as services, but it is not intended to represent the definitive procedure. Do whatever works best for your application.
 
+### Systemd services run as root
+
+It's important to remember that all systemd services run as root; that is, they run as if the root user were running the command. That's why it's important to include the full pathname for commands and executables, such as "/usr/bin/python3 /home/devuser/apps/HelloDemo/hello.py" in the *ExecStart* when creating the Unit file, or when using the *add-service.sh* helper script.
 
 ### Advanced App Control
 
