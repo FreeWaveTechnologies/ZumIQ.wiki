@@ -168,7 +168,7 @@ This will create the Unit file *hellodemo.service* in */etc/systemd/system*.
 
 ### Systemd services run as root
 
-It's important to remember that all systemd services run as root; that is, they run as if the root user were running the command. That's why it's important to include the full pathname for commands and executables, such as "/usr/bin/python3 /home/devuser/apps/HelloDemo/hello.py" in the *ExecStart* when creating the Unit file, or when using the *add-service.sh* helper script.
+It's important to remember that all systemd services run as root; that is, they run as if the root user were running the command. That's why it's important to include the full pathname for commands and executables, such as "/usr/bin/python3 /home/devuser/apps/HelloDemo/hello.py" in the *ExecStart* field when creating the Unit file, or as an argument when invoking the *add-service.sh* helper script.
 
 If systemd is not running your app properly, check pathnames and permissions on all files and directories associated with your app.
 
