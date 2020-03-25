@@ -27,7 +27,7 @@ This procedure is vastly simplified from the earlier procedure. Greengrass v1.10
 7. On the `Connect your Core device` page, click BOTH:
   * `Download these resources as a tar.gz` (AND write down the filename!)
   * `Choose a root CA` (AND write down the filename!)
-  * DO NOT CLICK `Choose your platform.`
+  * **DO NOT CLICK** `Choose your platform.`
 8. Click `Finish` at the bottom of the page. This takes you to the
   Configuration page for your GG group.
 
