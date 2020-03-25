@@ -12,7 +12,7 @@ This procedure is vastly simplified from the earlier procedure. Greengrass v1.10
 
 
 
-## Configure AWS Greengrass on AWS IoT
+## But First: Configure AWS Greengrass on AWS IoT and Download the Certificates
 
 (These instructions are copied from https://docs.aws.amazon.com/greengrass/latest/developerguide/gg-config.html)
 
