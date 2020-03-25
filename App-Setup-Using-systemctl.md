@@ -123,6 +123,12 @@ This will result in something like the following:
 ```bash
 root       864     1 38 18:10 ?        00:00:05 /usr/bin/python3 /home/devuser/apps/HelloDemo/hello.py
 ```
+
+You can also check its status using the *systemctl status* command:
+```bash
+sudo systemctl status hellodemo
+```
+
 Finally, to verify that the app is actually functioning as expected, in a web browser, go to ``<IP address>:5000``. The website should respond with "Hello, World!":
 
 <img src="images/ZLpic7.png" />
