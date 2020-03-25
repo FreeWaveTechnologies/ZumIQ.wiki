@@ -33,8 +33,8 @@ This procedure is vastly simplified from the earlier procedure. Greengrass v1.10
 
 ## Install the certificates on ZumLink
 
-1. Drag and drop the downloaded tar.gz file to the ZumLink in Windows Explorer.
-2. Or, if on Linux, use `scp to copy the targ.gz file to the */ptp* directory.
+1. Drag and drop the downloaded *tar.gz* file to the ZumLink in Windows Explorer.
+2. Or, if on Linux, use `scp` to copy the *tar.gz* file to the */ptp* directory.
 3. Login as *devuser* and execute the following two commands.
 ```bash
 cd /ptp
