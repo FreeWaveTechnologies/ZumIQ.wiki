@@ -12,7 +12,10 @@ Some packages will not work with ZumLink, because the packages require drivers o
 
 You can install additional Python packages as binaries with **apt** or **apt-get**, but their versions usually lag behind the versions you can install using **pip**.
 
-The IQ environment includes Python 2 and Python 3, but it only includes **pip** for Python 2. You will have to install **pip3** before you can use **pip** to install Python 3 packages. To install **pip3**, follow the instructions at https://pip.pypa.io/en/stable/installing/. Make sure to use the command `python3 get-pyp.py` to ensure that you are installing **pip3**, and not **pip** for Python 2.
+The IQ environment includes Python 2 and Python 3, but it only includes **pip** for Python 2. You will have to install **pip3** before you can use **pip** to install Python 3 packages. The easiest and fastest way to install pip is through the `apt` tool:
+```bash
+sudo apt install python3-pip
+```
 
 One caveat when installing additional packages: because of the way Python and pip manage memory during installation, a package with a large number of dependencies may fail to install, and return a _"Not enough memory"_ error. If this happens, try installing the dependencies first, one at a time, and then installing the top-level package. You can also point **pip3** to a different temporary location for the installation files:
 
