@@ -7,7 +7,6 @@ This ony works with firmware versions v1.3.1.1 and later. For earlier firmware v
 * [Hello World Example](#hello-world-example) - Simple "Hello, World" examples in a variety of programming languages.
 * [Installing and Starting](#installing-and-starting) - Step-by-step procedure explaining how to get an app running.
 * [Installation Helper Script](#installation-helper-script) - Helper script that can automate parts of app installation and setup.
-* [Start the service when the system boots](#autostart-on-boot) - Enabling autostart.
 * [Advanced App Control](#advanced-app-control) - More information on using **systemd** tools to manage services.
 
 
@@ -149,6 +148,24 @@ You can use the `disable` command to disable this autostart action:
 ```bash
 sudo systemctl disable hellodemo.service
 ```
+### Installation Helper Script
+
+The helper script *add-service.sh* is included to help in getting an app running as a service. It's located in */home/devuser/bin* which is in the path by default. It will create the /etc/systemd/system Unit file automatically, and enable and start the service.
+
+To use, you first need to complete steps 1-3 in [Installing and Starting](#installing-and-starting) above, to get the app files onto the device. Note that this script requires that you place your app in a subdirectory under */home/devuser/apps*.
+
+Usage:
+```bash
+add-service.sh <app folder name> <app startup command(s)>
+```
+For the example in [Installing and Starting](#installing-and-starting) above, this looks like:
+```bash
+add-service.sh HelloDemo "python hello.py"
+```
+This will create the Unit file **hellodemo.service** in /etc/systemd/system.
+
+**NOTE:** Using the **add-service.sh** script is entirely optional. It is provided as a starting point for understanding how to install and run apps as services, but it is not intended to represent the definitive procedure. Do whatever works best for your application.
+
 
 ### Advanced App Control
 
