@@ -8,7 +8,7 @@ it will work on any ZumLink or ZumIQ device.
 The ZumLink or ZumIQ must be running IQ2 (kernel 4.14 or newer) and the
 associated developer environment.
 
-This procedure is vastly simplified from the earlier procedure. Greengrass v1.10.x is already on the Zum's flash disk. Installation takes only two steps. The two steps can be accomplished in either order.
+This procedure is vastly simplified from the earlier procedure. Greengrass v1.10.x is already on the Zum's flash disk. Installation takes only two steps: installing the AWS certificates, and installing Greengrass from flash. The two steps can be accomplished in either order.
 
 
 
