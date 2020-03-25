@@ -7,6 +7,7 @@ This ony works with firmware versions v1.3.1.1 and later. For earlier firmware v
 * [Hello World Example](#hello-world-example) - Simple "Hello, World" examples in a variety of programming languages.
 * [Installing and Starting](#installing-and-starting) - Step-by-step procedure explaining how to get an app running.
 * [Installation Helper Script](#installation-helper-script) - Helper script that can automate parts of app installation and setup.
+* [Systemd Services Run as Root](#systemd-services-run-as-root) - Not as devuser. This may cause problems.
 * [Advanced App Control](#advanced-app-control) - More information on using **systemd** tools to manage services.
 
 
@@ -166,11 +167,14 @@ This will create the Unit file *hellodemo.service* in */etc/systemd/system*.
 
 **NOTE:** Using the **add-service.sh** script is entirely optional. It is provided as a starting point for understanding how to install and run apps as services, but it is not intended to represent the definitive procedure. Do whatever works best for your application.
 
-### Systemd services run as root
+### Systemd Services Run as Root
 
 It's important to remember that all systemd services run as root; that is, they run as if the root user were running the command. That's why it's important to include the full pathname for commands and executables, such as "/usr/bin/python3 /home/devuser/apps/HelloDemo/hello.py" in the *ExecStart* field when creating the Unit file, or as an argument when invoking the *add-service.sh* helper script.
 
-If systemd is not running your app properly, check pathnames and permissions on all files and directories associated with your app.
+If systemd is not running your app properly, check pathnames and permissions on all files and directories associated with your app. To troubleshoot it, change to a different directory and try executing the *ExecStart* command manually, as root:
+```bash
+sudo /usr/bin/python3 /home/devuser/apps/HelloDemo/hello.py
+```
 
 ### Advanced App Control
 
