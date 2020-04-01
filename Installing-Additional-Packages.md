@@ -1,0 +1,104 @@
+## Using `apt` or `apt-get`
+
+The ZumLink's RTE is Debian-based. This makes it easy to add functionality to the ZumLink using the tool `apt-get` or its more modern equivalent, `apt`. For example, although the default ZumLink RTE editor is **Tiny Vim**, this can be extended into the full-featured **[Vim](https://www.vim.org/)** by executing the command
+```
+sudo apt install vim
+```
+
+Note that `apt` must always be preceded by `sudo` on the ZumLink.
+
+## Using pip or pip3 (for Python)
+
+Python is ideally suited for app development on a ZumLink. Python libraries can be added using either `apt` or Python's own `pip` installation tool. The ZumLink RTE includes both Python3 and Python 2.17. Support for Python 2.x was discontinued on January 1, 2020, and it is included only for backwards compatibility. *FreeWave strongly recommends that future development be done only in Python3.*
+
+Python's package-management tool is called `pip`. Python3 is invoked using the command `python3`, not `python`, and Python3 packages must be installed using `pip3`, not `pip`. Older versions of the RTE do not include `pip3`. It must be installed using the command
+```
+sudo apt install python3-pip
+```
+and is invoked using the command
+```
+pip3 install <packagename>
+```
+
+Many Python libraries can be installed using either `apt` or `pip`. Generally, `apt` installs a precompiled binary, and installation is faster and more trouble-free than `pip`. On the other hand, the `apt` binaries may be older than the versions available using `pip`, and so many developers prefer to download and compile the fresher versions using `pip`. 
+
+For example, the `protobuf` library can be installed using:
+```
+sudo apt install python3-protobuf
+-or-
+pip3 install protobuf
+```
+
+### More about Python 2.7 versus Python3
+
+It will be many years before the dust settles from the Python 2.7 to Python 3 transition. Until it does, users will suffer from the ambiguity of `python` vs. `python3` and `pip` vs. `pip3`. The most common effect is an unexpected error message during program execution complaining about a missing module or missing library.
+
+Many, if not most, problems with Python dependencies will be a result of mistakenly installing a Python 2.7 version of a library instead of a Python3 version (*always* use `pip3`, not `pip`, or if using `apt`, make sure to install the `python3-foo` version of a package), or mistakenly executing a Python script as a Python 2.17 script (*always* use `python3 filename.py`, not `python filename.py`).
+
+Advanced users, or users who tire of the frustration, may choose to go into the */usr/bin* directory and create symbolic links for `python` and `pip` that always point to `python3` and `pip3`, to eliminate the ambiguity.
+
+## Using npm (for NodeJS)
+
+Node.js, or Node for short, is another powerful language ideally suited for app development on a ZumLink. Node uses its own package manager, `npm`. It is invoked using the command
+```
+npm install <packagename>
+```
+
+## Dependencies
+
+Many packages rely on functions available in other packages, and therefore, those other packages must also be installed. Because package A depends on packages B, C and D, those packages are referred to as *dependencies*. The tools `apt`, `apt-get`, `pip` and `npm` do a fairly good job of sorting out dependencies, but they aren't perfect.
+
+Careful examination of error messages generated during library/package installation or during program execution will reveal the missing dependencies. On the ZumLink, a common dependency for packages is the package 'gcc'. Because of space limitations on the ZumLink, and because not every user or application requires it, 'gcc' is omitted from the default RTE installation. It can be installed using either the `apt` command, or by running the `install-essentials.sh` helper script:
+```
+sudo apt install gcc
+-or-
+cd ~/bin
+./install-essentials.sh
+```
+
+## Running out of memory
+
+Using `pip` to install some large Python libraries, such as **Pillow** or **pandavro**, can fail because the ZumLink runs out of memory during the installation. Two strategies to avoid this situation are:
+1. Install the dependencies first, one at a time, then install the top-level library
+2. Specify a different *temporary directory* for `pip` to use.
+
+More details on these strategies can be found in [this article in the wiki](https://github.com/FreeWaveTechnologies/ZumIQ/wiki/Advanced-Development%3A-the-Minimum-Jail#adding-more-python-packages-with-pip).
+
+## Using Conda to manage dependencies
+
+Rather than pore over error messages to find missing dependencies, you may wish to consider using [**Conda**](https://docs.conda.io/en/latest/miniconda.html) to install packages and manage dependencies. Conda is relatively small, and fits well on a ZumLink.
+
+**Conda** on the Zumlink needs this script to bootstrap:
+```
+wget http://repo.continuum.io/miniconda/Miniconda3-latest-Linux-armv7l.sh
+```
+
+After installing `conda`, you can create and activate an env such as:
+```
+conda create -n JiraIQ-445Env python
+source activate JiraIQ-445Env
+```
+
+The popular Python image-processing library `Pillow` depends on several other packages, and its installation demonstrates how `conda` solves the dependency issues.
+```
+conda install -n JiraIQ-445Env pillow
+```
+
+Once it's all installed, you can use `conda list` to check the setup and you will see:
+```
+(JiraIQ-445Env)devuser@freewave-ib:~/miniconda3/bin$ conda list
+
+    packages in environment at /home/devuser/miniconda3/envs/JiraIQ-445Env:
+    #
+    freetype 2.5.2 2
+    html5lib 1.0.1 <pip>
+    jpeg 8d 0
+    libpng 1.6.17 0
+    ...
+```
+ 
+Conda on ARM is a little bit downrev, so it may not be a fit for everyone, but you may find it useful. You can even use it to install a different version of Python, as in this example:
+```
+conda create -n JiraIQ-445Env python=3.4
+```
+ 
