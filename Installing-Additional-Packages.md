@@ -11,7 +11,7 @@ Note that `apt` must always be preceded by `sudo` on the ZumLink.
 
 ## Using pip or pip3 for Python
 
-Python is ideally suited for app development on a ZumLink. Python libraries can be added using either `apt` or Python's own `pip` installation tool. The ZumLink RTE includes both Python3 and Python 2.17. Support for Python 2.x was discontinued on January 1, 2020, and it is included only for backwards compatibility. *FreeWave strongly recommends that future development be done only in Python3.*
+Python is ideally suited for app development on a ZumLink. Python libraries can be added using either `apt` or Python's own `pip` installation tool. The ZumLink RTE includes both Python3 and Python 2.17. [Support for Python 2.x was discontinued on January 1, 2020](https://pythonclock.org/), and it is included only for backwards compatibility. *FreeWave strongly recommends that future development be done only in Python3.*
 
 Python's package-management tool is called `pip`. Python3 is invoked using the command `python3`, not `python`, and Python3 packages must be installed using `pip3`, not `pip`. Older versions of the RTE do not include `pip3`. It must be installed using the command
 ```
