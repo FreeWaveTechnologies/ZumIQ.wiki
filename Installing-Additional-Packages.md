@@ -1,6 +1,8 @@
-## Using `apt` or `apt-get`
+Since the ZumLink uses a Linux operating system, it is almost infinitely expandable, subject to the restrictions of memory, disk space, and CPU power. This article describes tools that you can use to add functionality to the ZumLink.
 
-The ZumLink's RTE is Debian-based. This makes it easy to add functionality to the ZumLink using the tool `apt-get` or its more modern equivalent, `apt`. For example, although the default ZumLink RTE editor is **Tiny Vim**, this can be extended into the full-featured **[Vim](https://www.vim.org/)** by executing the command
+## Using apt or apt-get
+
+The ZumLink's RTE is based on Debian Linux. This makes it easy to add functionality to the ZumLink using the tool `apt-get` or its more modern equivalent, `apt`. For example, although the default ZumLink RTE editor is **Tiny Vim**, this can be extended into the full-featured **[Vim](https://www.vim.org/)** by executing the command
 ```
 sudo apt install vim
 ```
@@ -33,9 +35,9 @@ pip3 install protobuf
 
 It will be many years before the dust settles from the Python 2.7 to Python 3 transition. Until it does, users will suffer from the ambiguity of `python` vs. `python3` and `pip` vs. `pip3`. The most common effect is an unexpected error message during program execution complaining about a missing module or missing library.
 
-Many, if not most, problems with Python dependencies will be a result of mistakenly installing a Python 2.7 version of a library instead of a Python3 version (*always* use `pip3`, not `pip`, or if using `apt`, make sure to install the `python3-foo` version of a package), or mistakenly executing a Python script as a Python 2.17 script (*always* use `python3 filename.py`, not `python filename.py`).
+Many, if not most, problems with Python dependencies will be a result of mistakenly installing a Python 2.7 version of a library instead of a Python3 version (*always* use `pip3`, not `pip`, or if using `apt`, make sure to install the `python3-packagename` version of a package), or mistakenly executing a Python script as a Python 2.17 script (*always* use `python3 filename.py`, not `python filename.py`).
 
-Advanced users, or users who tire of the frustration, may choose to go into the */usr/bin* directory and create symbolic links for `python` and `pip` that always point to `python3` and `pip3`, to eliminate the ambiguity.
+Advanced users, or users who tire of the frustration, may choose to go into the */usr/bin* directory and create symbolic links for `python` and `pip` that point to `python3` and `pip3`, to eliminate the ambiguity.
 
 ## Using npm (for NodeJS)
 
