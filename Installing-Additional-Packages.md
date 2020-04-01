@@ -11,7 +11,7 @@ Note that `apt` must always be preceded by `sudo` on the ZumLink.
 
 ## Using pip or pip3 for Python
 
-Python is ideally suited for app development on a ZumLink. Python libraries can be added using either `apt` or Python's own `pip` installation tool. The ZumLink RTE includes both Python3 and Python 2.17. [Support for Python 2.x was discontinued on January 1, 2020](https://pythonclock.org/), and it is included only for backwards compatibility. *FreeWave strongly recommends that future development be done only in Python3.*
+Python is ideally suited for app development on a ZumLink. Python packages can be added using either `apt` or Python's own `pip` installation tool. The ZumLink RTE includes both Python3 and Python 2.17. [Support for Python 2.x was discontinued on January 1, 2020](https://pythonclock.org/), and it is included only for backwards compatibility. *FreeWave strongly recommends that future development be done only in Python3.*
 
 Python's package-management tool is called `pip`. Python3 is invoked using the command `python3`, not `python`, and Python3 packages must be installed using `pip3`, not `pip`. Older versions of the RTE do not include `pip3`. It must be installed using the command
 ```
@@ -22,9 +22,9 @@ and is invoked using the command
 pip3 install <packagename>
 ```
 
-Many Python libraries can be installed using either `apt` or `pip`. Generally, `apt` installs a precompiled binary, and installation is faster and more trouble-free than `pip`. On the other hand, the `apt` binaries may be older than the versions available using `pip`, and so many developers prefer to download and compile the fresher versions using `pip`. 
+Many Python packages can be installed using either `apt` or `pip`. Generally, `apt` installs a precompiled binary, and installation is faster and more trouble-free than `pip`. On the other hand, the `apt` binaries may be older than the versions available using `pip`, and so many developers prefer to download and compile the fresher versions using `pip`. 
 
-For example, the `protobuf` library can be installed using:
+For example, the `protobuf` package can be installed using:
 ```
 sudo apt install python3-protobuf
 -or-
@@ -33,9 +33,9 @@ pip3 install protobuf
 
 ### More about Python 2.7 versus Python3
 
-It will be many years before the dust settles from the Python 2.7 to Python 3 transition. Until it does, users will suffer through the ambiguity of `python` vs. `python3` and `pip` vs. `pip3`. The most common effect is an unexpected error message during program execution complaining about a missing module or missing library.
+It will be many years before the dust settles from the Python 2.7 to Python 3 transition. Until it does, users will suffer through the ambiguity of `python` vs. `python3` and `pip` vs. `pip3`. The most common effect is an unexpected error message during program execution complaining about a missing module or missing package.
 
-Many, if not most, problems with Python dependencies will be a result of mistakenly installing a Python 2.7 version of a library instead of a Python3 version (*always* use `pip3`, not `pip`, or if using `apt`, make sure to install the `python3-packagename` version of a package), or mistakenly executing a Python3 script with the Python 2.17 command (*always* use `python3 filename.py`, not `python filename.py`).
+Many, if not most, problems with Python dependencies will be a result of mistakenly installing a Python 2.7 version of a package instead of a Python3 version (*always* use `pip3`, not `pip`, or if using `apt`, make sure to install the `python3-packagename` version of a package), or mistakenly executing a Python3 script with the Python 2.17 command (*always* use `python3 filename.py`, not `python filename.py`).
 
 Advanced users, or users who tire of the frustration, may choose to go into the */usr/bin* directory and create symbolic links for `python` and `pip` that point to `python3` and `pip3`, to eliminate the ambiguity.
 
@@ -50,7 +50,7 @@ npm install <packagename>
 
 Many packages rely on functions available in other packages, and therefore, those other packages must also be installed. Because package A depends on packages B, C and D, those packages are referred to as *dependencies*. The tools `apt`, `apt-get`, `pip` and `npm` do a fairly good job of sorting out dependencies, but they aren't perfect.
 
-Careful examination of error messages generated during library/package installation or during program execution will reveal the missing dependencies. On the ZumLink, a common dependency for packages is the package 'gcc'. Because of space limitations on the ZumLink, and because not every user or application requires it, 'gcc' is omitted from the default RTE installation. It can be installed using either the `apt` command, or by running the `install-essentials.sh` helper script:
+Careful examination of error messages generated during package installation or during program execution will reveal the missing dependencies. On the ZumLink, a common dependency for packages is the package 'gcc'. Because of space limitations on the ZumLink, and because not every user or application requires it, 'gcc' is omitted from the default RTE installation. It can be installed using either the `apt` command, or by running the `install-essentials.sh` helper script:
 ```
 sudo apt install gcc
 -or-
@@ -73,7 +73,7 @@ conda create -n myProjectEnv python
 source activate myProjectEnv
 ```
 
-The popular Python image-processing library `Pillow` depends on several other packages, and its installation demonstrates how `conda` solves the dependency issues.
+The popular Python image-processing package `Pillow` depends on several other packages, and its installation demonstrates how `conda` solves the dependency issues.
 ```
 conda install -n myProjectEnv pillow
 ```
@@ -98,8 +98,8 @@ conda create -n MyProjectEnv python=3.4
 
 ## Running out of memory
 
-Using `pip` to install some large Python libraries, such as **Pillow** or **pandavro**, can fail because the ZumLink runs out of memory during the installation. Two strategies to avoid this situation are:
-1. Install the dependencies first, one at a time, then install the top-level library
+Using `pip` to install some large Python packages, such as **Pillow** or **pandavro**, can fail because the ZumLink runs out of memory during the installation. Two strategies to avoid this situation are:
+1. Install the dependencies first, one at a time, then install the top-level package
 2. Specify a different *temporary directory* for `pip` to use.
 
 More details on these strategies can be found in [this article in the wiki](https://github.com/FreeWaveTechnologies/ZumIQ/wiki/Advanced-Development%3A-the-Minimum-Jail#adding-more-python-packages-with-pip).
