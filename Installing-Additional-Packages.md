@@ -41,7 +41,7 @@ Advanced users, or users who tire of the frustration, may choose to go into the 
 
 ## Using npm for Node.js
 
-Node.js, or Node for short, is another powerful language ideally suited for app development on a ZumLink. Node uses its own package manager, `npm`. It is invoked using the command
+Node.js is another powerful language ideally suited for app development on a ZumLink. Node.js uses its own package manager, `npm`. It is invoked using the command
 ```
 npm install <packagename>
 ```
