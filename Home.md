@@ -39,6 +39,7 @@ If you've just obtained a new IQ-enabled device, start with **[[Activating IQ]]*
 * **[[Nameservers and ZumIQ]]** - Accessing nameservers from inside and outside the ZumIQ
 * **[[Network Sharing]] on a Windows 10 PC** - Setting up a NAT to avoid congestion and network loops
 * **[[Need More Memory? Read This]]**.
+* **[[Installing Additional Packages]]**
 
 ### Reference
 
