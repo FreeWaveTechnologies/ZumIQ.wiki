@@ -30,6 +30,7 @@
 * [[Nameservers and ZumIQ]]
 * [[Network Sharing]]
 * [[Need More Memory? Read This]]
+* [[Installing Additional Packages]]
 
 
 #### Reference
