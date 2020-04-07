@@ -28,6 +28,7 @@ If you've just obtained a new IQ-enabled device, start with **[[Activating IQ]]*
 * **[[Transfer Files]]** - Transfer files to/from the IQ development environment.
 * **[[Firmware Upgrade]]** - Firmware upgrade procedure.
 * **[[Check Version]]** - Check firmware and license to verify support for ZumIQ functionality.
+* **[[Installing MachineShop]]** - Installing the MachineShop fleet management tool (*Work in progress*)
 * **[[Installing AWS IoT Core]]** - Install AWS IoT Core and AWS CLI on ZumIQ.
 * **[[Installing AWS IoT Greengrass]]** - Install AWS IoT Greengrass on ZumIQ
 * **[[Running AWS IoT Device Tester]]** - Included here for reference
