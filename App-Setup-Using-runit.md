@@ -181,7 +181,7 @@ The `exec 2>&1` command redirects stderr to stdout. This is necessary since this
     devuser   1894  1892  1 17:06 ?        00:00:01 python hello.py
     devuser   1901  1472  0 17:08 pts/0    00:00:00 ps -ef
 
-When an app is set up using the **add-service.sh** script, all *stderr* and *stdout* output will be redirected to the log file in */home/devuser/apps/<app subfolder>/logs/current*. In the example above, this is */home/devuser/apps/HelloDemo/logs/current*.
+When an app is set up using the **add-service.sh** script, all *stderr* and *stdout* output will be redirected to the log file in */home/devuser/apps/*app-subfolder*/logs/current*. In the example above, this is */home/devuser/apps/HelloDemo/logs/current*.
 
 **NOTE:** Using the **add-service.sh** script is entirely optional. It is provided as a starting point for understanding how to install and run apps as services, but it is not intended to represent the definitive procedure. Do whatever works best for your application.
 
