@@ -47,3 +47,13 @@ root       127   126  0 21:16 ?        00:00:00 (sd-pam)
 root       137   124  0 21:16 pts/0    00:00:00 bash
 root       245     1 30 21:16 ?        00:00:02 /opt/edge/edge
 ```
+
+## Registering your Device
+
+Your ZumLink must be accessible from the Internet. This may require you to do some network maniulation, like setting up port forwarding to get through a corporate firewall.
+
+**WARNING! BEFORE YOU CONNECT YOUR ZUMLINK TO THE INTERNET, PLEASE PLEASE _PLEASE_ CHANGE THE devuser AND admin PASSWORDS!** If your device is connected to the Internet and hackers identify it as a FreeWave device, they will hack into it as easily as they hack into a Raspberry Pi. (Very few people bother changing the password on their Raspberry Pi, either.)
+
+Point your browser at the site https://portal.machineshop.io . Login using your corporate login. On the left side menu bar, select ** Management > Devices **. In the Devices window, select ** + Create Device **. The portal walks you through an easy-to-understand setup procedure. Two notes:
+1. The **Unique ID** is the MAC address of your ZumLink, which can be found in the ZumLink's **Network** webpage.
+1. The **Serial Number** can be found on the ZumLink's **System Information** webpage.
