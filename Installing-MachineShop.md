@@ -8,7 +8,42 @@ MachineShop requires **systemd** tools in order to operated. Therefore, it can o
 
 ## Installing MachineShop
 
-You will need to login to the Zum as *devuser*. At the *devuser* prompt, enter the following one-line command. You can copy and paste it from this page. **Be sure to include the sudo at the beginning the line**, because this command must be executed as root.
+Login to the Zum as *devuser* and then enter this command to switch to *root*.
 ```
-sudo wget -q https://machineshopapi.com/api/v1/platform/installers/install.sh -O install.sh && /bin/bash install.sh -e prod -c freewave_demo -mk freewave -md z9-pe -u https://machineshopapi.com/api/v1/platform/installers/freewave/z9-pe/edge-2.5.9.run
+sudo su
+```
+
+At the `root@freewave-ib:/home/devuser#` prompt, enter the following one-line command. You can copy and paste it from this page.
+```
+wget -q https://machineshopapi.com/api/v1/platform/installers/install.sh -O install.sh && /bin/bash install.sh -e prod -c freewave_demo -mk freewave -md z9-pe -u https://machineshopapi.com/api/v1/platform/installers/freewave/z9-pe/edge-2.5.9.run
+```
+
+You should see output similar to the following:
+```
+Failed to stop edge.service: Unit edge.service not loaded.
+edge process stopped cleanly
+Backing up previous edge version to temp dir: /tmp ...
+tar: edge: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+Error zipping previous edge version to temp dir: /tmp
+Creating directory edge
+Verifying archive integrity...  100%   All good.
+Uncompressing Edge  100%
+Edge Extracted Successfully
+Created symlink /etc/systemd/system/multi-user.target.wants/edge.service → /etc/systemd/system/edge.service.
+Updated init script: /etc/systemd/system/edge.service
+```
+
+If you type the command `ps -ef`, you will see that `/opt/edge/edge` is running:
+```
+root@freewave-ib:/home/devuser# ps -ef
+UID        PID  PPID  C STIME TTY          TIME CMD
+root         1     0  3 21:15 ?        00:00:03 /lib/systemd/systemd
+root        81     1  0 21:15 ?        00:00:00 /lib/systemd/systemd-journald
+message+   107     1  0 21:15 ?        00:00:00 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+...
+root       126     1  1 21:16 ?        00:00:00 /lib/systemd/systemd --user
+root       127   126  0 21:16 ?        00:00:00 (sd-pam)
+root       137   124  0 21:16 pts/0    00:00:00 bash
+root       245     1 30 21:16 ?        00:00:02 /opt/edge/edge
 ```
