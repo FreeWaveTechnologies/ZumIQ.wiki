@@ -50,7 +50,7 @@ root       245     1 30 21:16 ?        00:00:02 /opt/edge/edge
 
 ## Registering your Device
 
-Your ZumLink must be accessible from the Internet. This may require you to do some network maniulation, like setting up port forwarding to get through a corporate firewall.
+Your ZumLink must be accessible from the Internet. This may require you to do some network manipulation, like punching a hole in a corporate firewall. Contact your IT department for assistance.
 
 ***
 **WARNING! BEFORE YOU CONNECT YOUR ZUMLINK TO THE INTERNET, PLEASE PLEASE _PLEASE_ CHANGE THE devuser AND admin PASSWORDS!** If your device is connected to the Internet and hackers identify it as a FreeWave device, they will hack into it as just easily as they hack into a Raspberry Pi. (Very few people bother changing the password on their Raspberry Pi, either.)
