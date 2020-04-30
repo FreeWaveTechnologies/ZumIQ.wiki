@@ -39,11 +39,11 @@ sudo cat /proc/sys/fs/protected_*
 3. If you're testing GG's suitability on the ZumLink, then do these steps:
 ```
 cd /ptp
-mkdir greengrass-dependency-checker-GGCv1.9.x
-cd greengrass-dependency-checker-GGCv1.9.x
-wget https://github.com/aws-samples/aws-greengrass-samples/raw/master/greengrass-dependency-checker-GGCv1.9.x.zip
-unzip greengrass-dependency-checker-GGCv1.9.x.zip
-cd greengrass-dependency-checker-GGCv1.9.x
+mkdir greengrass-dependency-checker-GGCv1.10.x
+cd greengrass-dependency-checker-GGCv1.10.x
+wget https://github.com/aws-samples/aws-greengrass-samples/raw/master/greengrass-dependency-checker-GGCv1.10.x.zip
+unzip greengrass-dependency-checker-GGCv1.10.x.zip
+cd greengrass-dependency-checker-GGCv1.10.x
 sudo ./check_ggc_dependencies | more
 ```
 
