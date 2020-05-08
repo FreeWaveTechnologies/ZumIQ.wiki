@@ -4,11 +4,27 @@ MachineShop is a fleet management tool that allows you to manage multiple Zum de
 
 ## Prerequisites
 
-MachineShop requires **systemd** tools in order to operated. Therefore, it can only be installed on Zum devices running firmware versions 1.3.1.6 or later. To upgrade the firmware on your system, go to http://support.freewave.com > ZumIQ Firmware > Z9-P ... > Firmware ZIP Files. Make sure to download both ZIP files. Follow the software update instructions at **insert link here**.
+1. You must obtain an **account_id** from EdgeIQ. Details to follow.
+
+2. MachineShop requires **systemd** tools in order to operated. Therefore, it can only be installed on Zum devices running firmware versions 1.3.1.6 or later. To upgrade the firmware on your system, go to http://support.freewave.com > ZumIQ Firmware > Z9-P ... > Firmware ZIP Files. Make sure to download both ZIP files. Follow the software update instructions at **insert link here**.
+
+## Creating your Device on the MachineShop Portal
+
+Before installing MachineShop on the device, create the device on the MachineShop portal.
+
+Point your browser at the [EdgeIQ Hub](https://portal.machineshop.io) website. Login using your corporate login. On the left side menu bar, select **Management > Devices**. In the Devices window, select **+ Create Device**. The portal walks you through an easy-to-understand setup procedure. Two notes:
+1. The **Unique ID** is the serial number of your ZumLink, which can be found in the ZumLink's **System Information** webpage.
+1. The **Serial Number** is also the serial number of your ZumLink.
 
 ## Installing MachineShop
 
-Login to the Zum as *devuser* and then enter this command to switch to *root*.
+Your ZumLink must have access to the Internet. The installation, and connection to the EdgeIQ portal, will be successful even if the connection goes through a bridge or a firewall.
+
+***
+**WARNING! BEFORE YOU CONNECT YOUR ZUMLINK DIRECTLY TO THE INTERNET (NOT THROUGH A BRIDGE OR FIREWALL), PLEASE PLEASE _PLEASE_ CHANGE THE devuser AND admin PASSWORDS!** If your device is connected to the Internet and hackers identify it as a FreeWave device, they will hack into it as just easily as they hack into a Raspberry Pi. (Very few people bother changing the password on their Raspberry Pi, either.)
+***
+
+To install EdgeIQ, login to the Zum as *devuser* and then enter this command to switch to *root*.
 ```
 sudo su
 ```
@@ -48,14 +64,3 @@ root       137   124  0 21:16 pts/0    00:00:00 bash
 root       245     1 30 21:16 ?        00:00:02 /opt/edge/edge
 ```
 
-## Registering your Device
-
-Your ZumLink must be accessible from the Internet. This may require you to do some network manipulation, like punching a hole in a corporate firewall. Contact your IT department for assistance.
-
-***
-**WARNING! BEFORE YOU CONNECT YOUR ZUMLINK TO THE INTERNET, PLEASE PLEASE _PLEASE_ CHANGE THE devuser AND admin PASSWORDS!** If your device is connected to the Internet and hackers identify it as a FreeWave device, they will hack into it as just easily as they hack into a Raspberry Pi. (Very few people bother changing the password on their Raspberry Pi, either.)
-***
-
-Point your browser at the [EdgeIQ Hub](https://portal.machineshop.io) website. Login using your corporate login. On the left side menu bar, select **Management > Devices**. In the Devices window, select **+ Create Device**. The portal walks you through an easy-to-understand setup procedure. Two notes:
-1. The **Unique ID** is the MAC address of your ZumLink, which can be found in the ZumLink's **Network** webpage.
-1. The **Serial Number** can be found on the ZumLink's **System Information** webpage.
