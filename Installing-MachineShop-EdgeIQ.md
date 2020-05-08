@@ -64,4 +64,4 @@ root       137   124  0 21:16 pts/0    00:00:00 bash
 root       245     1 30 21:16 ?        00:00:02 /opt/edge/edge
 ```
 
-You should see your device on the portal [https://portal.machineshop.io](https://portal.machineshop.io), on the Dashboard > Management > Devices page.
+You should see your device on the portal [https://portal.machineshop.io](https://portal.machineshop.io), on the page **Management > Devices** .
