@@ -4,7 +4,7 @@ MachineShop is a fleet management tool that allows you to manage multiple Zum de
 
 ## Prerequisites
 
-1. You must obtain an **account_id** from EdgeIQ. Details to follow.
+1. You must obtain an **account_id** from EdgeIQ. Details TBD.
 
 2. MachineShop requires **systemd** tools in order to operated. Therefore, it can only be installed on Zum devices running firmware versions 1.3.1.6 or later. To upgrade the firmware on your system, go to http://support.freewave.com > ZumIQ Firmware > Z9-P ... > Firmware ZIP Files. Make sure to download both ZIP files. Follow the software update instructions at **insert link here**.
 
