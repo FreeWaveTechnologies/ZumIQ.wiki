@@ -18,6 +18,7 @@
 * [[Transfer Files]]
 * [[Firmware Upgrade]]
 * [[Check Version]]
+* [[Installing MachineShop EdgeIQ]]
 * [[Installing AWS IoT Core]]
 * [[Installing AWS IoT Greengrass]]
 * [[Running AWS IoT Device Tester]]
