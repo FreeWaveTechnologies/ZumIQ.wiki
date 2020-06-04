@@ -1,22 +1,22 @@
 ## Introduction
 
-MachineShop is a fleet management tool that allows you to manage multiple Zum devices from a centralized Web interface.
+EdgeIQ (formerly MachineShop) is a fleet management tool that allows you to manage multiple Zum devices from a centralized Web interface.
 
 ## Prerequisites
 
 1. You must obtain an **account_id** from EdgeIQ. Details TBD.
 
-2. MachineShop requires **systemd** tools in order to operated. Therefore, it can only be installed on Zum devices running firmware versions 1.3.1.6 or later. To upgrade the firmware on your system, go to http://support.freewave.com > ZumIQ Firmware > Z9-P ... > Firmware ZIP Files. Make sure to download both ZIP files. Follow the software update instructions at **insert link here**.
+2. EdgeIQ requires **systemd** tools in order to operated. Therefore, it can only be installed on Zum devices running firmware versions 1.3.1.6 or later. To upgrade the firmware on your system, go to http://support.freewave.com > ZumIQ Firmware > Z9-P ... > Firmware ZIP Files. Make sure to download both ZIP files. Follow the software update instructions at **insert link here**.
 
-## Creating your Device on the MachineShop Portal
+## Creating your Device on the EdgeIQ Portal
 
-Before installing MachineShop on the device, create the device on the MachineShop portal.
+Before installing EdgeIQ on the device, create the device on the EdgeIQ portal.
 
 Point your browser at the [EdgeIQ Hub](https://portal.machineshop.io) website. Login using your corporate login. On the left side menu bar, select **Management > Devices**. In the Devices window, select **+ Create Device**. The portal walks you through an easy-to-understand setup procedure. Two notes:
 1. The **Unique ID** is the serial number of your ZumLink, which can be found in the ZumLink's **System Information** webpage.
 1. The **Serial Number** is also the serial number of your ZumLink.
 
-## Installing MachineShop
+## Installing EdgeIQ
 
 Your ZumLink must have access to the Internet. The installation, and connection to the EdgeIQ portal, will be successful even if the connection goes through a bridge or a firewall.
 
