@@ -11,7 +11,7 @@ Note that `apt` must always be preceded by `sudo` on the ZumLink.
 
 ## Using pip or pip3 for Python
 
-Python is ideally suited for app development on a ZumLink. Python packages can be added using either `apt` or Python's own `pip` installation tool. The ZumLink RTE includes both Python3 and Python 2.17. [Support for Python 2.x was discontinued on January 1, 2020](https://pythonclock.org/), and it is included only for backwards compatibility. *FreeWave strongly recommends that future development be done only in Python3.*
+Python is ideally suited for app development on a ZumLink. Python packages can be added using either `apt` or Python's own `pip` installation tool. The ZumLink RTE includes both Python3 and Python 2.7. [Support for Python 2.x was discontinued on January 1, 2020](https://pythonclock.org/), and it is included only for backwards compatibility. *FreeWave strongly recommends that future development be done only in Python3.*
 
 Python's package-management tool is called `pip`. Python3 is invoked using the command `python3`, not `python`, and Python3 packages must be installed using `pip3`, not `pip`. Older versions of the RTE do not include `pip3`. It must be installed using the command
 ```
@@ -35,7 +35,7 @@ pip3 install protobuf
 
 It will be many years before the dust settles from the Python 2.7 to Python 3 transition. Until it does, users will suffer through the ambiguity of `python` vs. `python3` and `pip` vs. `pip3`. The most common effect is an unexpected error message during program execution complaining about a missing module or missing package.
 
-Many, if not most, problems with Python dependencies will be a result of mistakenly installing a Python 2.7 version of a package instead of a Python3 version (*always* use `pip3`, not `pip`, or if using `apt`, make sure to install the `python3-packagename` version of a package), or mistakenly executing a Python3 script with the Python 2.17 command (*always* use `python3 filename.py`, not `python filename.py`).
+Many, if not most, problems with Python dependencies will be a result of mistakenly installing a Python 2.7 version of a package instead of a Python3 version (*always* use `pip3`, not `pip`, or if using `apt`, make sure to install the `python3-packagename` version of a package), or mistakenly executing a Python3 script with the Python 2.7 command (*always* use `python3 filename.py`, not `python filename.py`).
 
 Advanced users, or users who tire of the frustration, may choose to go into the */usr/bin* directory and create symbolic links for `python` and `pip` that point to `python3` and `pip3`, to eliminate the ambiguity.
 
