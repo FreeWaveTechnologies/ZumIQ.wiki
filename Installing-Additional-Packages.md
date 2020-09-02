@@ -62,9 +62,15 @@ cd ~/bin
 
 Rather than pore over error messages to find missing dependencies, you may wish to consider using [**Conda**](https://docs.conda.io/en/latest/miniconda.html) to install packages and manage dependencies. Conda is relatively small, and fits well on a ZumLink.
 
+Before getting **Conda**, you must make sure that the date is correct on the ZumLink. If the date is not correct, you will get the following error messages when trying to install **Conda**.
+```
+ERROR: The certificate of 'repo.anaconda.com' is not trusted.
+ERROR: The certificate of 'repo.anaconda.com' is not yet activated.
+```
+
 **Conda** on the Zumlink needs this script to bootstrap:
 ```
-wget http://repo.continuum.io/miniconda/Miniconda3-latest-Linux-armv7l.sh
+wget http://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-armv7l.sh
 ```
 
 After installing `conda`, you can create and activate an env such as:
