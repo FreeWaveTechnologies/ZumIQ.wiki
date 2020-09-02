@@ -68,9 +68,11 @@ ERROR: The certificate of 'repo.anaconda.com' is not trusted.
 ERROR: The certificate of 'repo.anaconda.com' is not yet activated.
 ```
 
-**Conda** on the Zumlink needs this script to bootstrap:
+**Conda** on the Zumlink needs this script to bootstrap.
 ```
 wget http://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-armv7l.sh
+chmod +x Miniconda3-latest-Linux-armv7l.sh
+./Miniconda3-latest-Linux-armv7l.sh
 ```
 
 After installing `conda`, you can create and activate an env such as:
