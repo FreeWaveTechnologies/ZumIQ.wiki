@@ -29,6 +29,78 @@ ln -s /ptp/myprogram myprogram
 
 If, in the course of your development work, you hard-reset the IQ development environment often, you may wish to create a directory **/ptp/dotfiles** and store copies of your files **.bashrc** and **.bash_aliases** in the directory, so you can restore the files quickly after a hard reset.
 
+## The /data directory: /ptp's companion
+
+Because of the **/ptp** directory's primary purpose, and the limitations of the PTP protocol, the **/ptp** directory can manage a maximum of 32,000 files. For this reason, it's not a good place to offload several megabytes of data or programs. That's why the 4.4 GB partition has another directory, the **/data** directory.
+
+The **/data** directory sits unused most of the time. This could be because it's owned by root and is read-only:
+```
+devuser@freewave-ib:~$ ll -d /data
+drwxrwxrwx 5 root root 4096 May  1 15:16 /data
+```
+Executing the command `sudo chmod 777 /data` opens up the **/data** directory and makes it accessible to all users.
+
+Trying to cram too many large applications, and their data files, into the  **/home/devuser/apps** directory may quickly fill up the 1.9 GB partition. This can cause not just your application, but all apps running on the ZumLink, to stop working right. Linux's _symbolic link_ feature allows you to store your files in the **/data** directory, and link to them from the **/home/devuser** directory. In this way, all of the normal Linux (or Python or Node.js or ...) functions and applications can access your files as if they were residing in **/home/devuser**, even though they are physically residing on the 4.4 GB partition.
+
+RTE updates and hard resets completely erase the 1.9 GB partition. Since the 4.4 GB partition is not erased during RTE updates or hard resets, this also gives you a good way to preserve your apps and data. The symbolic links are stored on the 1.9 GB partition, so they will have to be re-created, but that's much easier than reloading an entire application.
+
+This is illustrated in the following two examples.
+
+### Example 1: Application Data and Log files 
+
+Suppose you have an application, **my_app** which will need a place to store data files and log files. The following sequence of commands will create directories for those files on the **/data** directory.
+```
+sudo chmod 777 /data
+mkdir -p /data/my_appdata
+mkdir -p /data/my_applogs
+cd /home/devuser/apps/my_app
+ln -s /data/my_appdata data
+ln -s /data/my_applogs logs
+```
+
+Now, when your app writes files to the **data** or **logs** directory, they will be physically stored on the 4.4 GB drive, but accessible through the **/home/devuser/apps/my_app** directory, as the following screen capture shows.
+```
+devuser@freewave-ib:~/apps/my_app$ ls
+data  logs  my_app.py
+devuser@freewave-ib:~/apps/my_app$ ls -l
+total 4
+lrwxrwxrwx 1 devuser devuser 16 Sep  9 16:01 data -> /data/my_appdata
+lrwxrwxrwx 1 devuser devuser 16 Sep  9 16:01 logs -> /data/my_applogs
+-rw-r--r-- 1 devuser devuser 37 Sep  9 16:01 my_app.py
+devuser@freewave-ib:~/apps/my_app$ ls data
+datafile1  datafile2
+devuser@freewave-ib:~/apps/my_app$ ls /data/my_appdata
+datafile1  datafile2
+devuser@freewave-ib:~/apps/my_app$ ls logs
+logfile1.log
+devuser@freewave-ib:~/apps/my_app$ ls /data/my_applogs
+logfile1.log
+devuser@freewave-ib:~/apps/my_app$
+```
+
+### Example 2: The Entire **/apps/** directory
+
+Suppose you know that your application(s) will be too big for the 1.9 GB partition, and it's not even worth your time to try to install them there.
+
+So, before you install anything, simply relocate the entire directory **/home/devuser/apps** to the **/data** directory.
+```
+sudo chmod 777 /data     # if you haven't done this already
+mkdir -p /data/apps
+cd /home/devuser/apps/
+cp -r * /data/apps/.     # (optional) copies existing content before creating the link
+rm -rf apps              # deletes the apps directory
+ln -s /data/apps apps    # puts the symbolic link in its place
+```
+
+### A Hint or Mnemonic for Symbolic Links
+
+The command `ln -s` takes two arguments. Think of `ln -s` as being similar to the copy command, `cp`. The first argument is the item that already exists, like **/data/apps**. The second argument is the item that you want to link (or copy) it to, which doesn't exist until you execute the command.
+
+As an additional note, `ln -s` works for files and directories. You can link to a file as easily as you link to a directory. The following command creates a symbolic link, **file2**, which allows a user to access **file1** without typing the super-long pathname.
+```
+ln -s /super/long/and/difficult/to/type/without/errors/path/to/file1 file2
+```
+
 ## Two warnings
 
 **Always leave 1 GB free in /ptp and 256 MB free in /persist.** The system software uses these directories during firmware updates and hard resets (**rteReset=hard**, followed by **reset=now**). If there's insufficient space for the system software to complete the update, you may brick the unit.
