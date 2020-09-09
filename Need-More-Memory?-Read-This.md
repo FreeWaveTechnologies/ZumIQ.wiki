@@ -31,7 +31,7 @@ If, in the course of your development work, you hard-reset the IQ development en
 
 ## The /data directory: /ptp's companion
 
-Because of the **/ptp** directory's primary purpose, and the limitations of the PTP protocol, the **/ptp** directory can manage a maximum of 32,000 files. For this reason, it's not a good place to offload several megabytes of data or programs. That's why the 4.4 GB partition has another directory, the **/data** directory.
+Because of the **/ptp** directory's primary purpose as a PTP repository, and because of the limitations of the PTP protocol, the **/ptp** directory can manage a maximum of 32,000 files. For this reason, it's not a good place to offload several megabytes of data or programs. That's why the 4.4 GB partition has another directory, the **/data** directory.
 
 The **/data** directory sits unused most of the time. This could be because it's owned by root and is read-only:
 ```
