@@ -42,6 +42,8 @@ Executing the command `sudo chmod 777 /data` opens up the **/data** directory an
 
 Trying to cram too many large applications, and their data files, into the  **/home/devuser/apps** directory may quickly fill up the 1.9 GB partition. This can cause not just your application, but all apps running on the ZumLink, to stop working right. Linux's _symbolic link_ feature allows you to store your files in the **/data** directory, and link to them from the **/home/devuser** directory. In this way, all of the normal Linux (or Python or Node.js or ...) functions and applications can access your files as if they were residing in **/home/devuser**, even though they are physically residing on the 4.4 GB partition.
 
+_(Side note: If you need to install Java 11 on the ZumLink in order to run Ignition Edge 8.0.x or your Java-based AWS lambdas, create the symbolic links and install Java in the 4.4 GB partition.)_
+
 RTE updates and hard resets completely erase the 1.9 GB partition. Since the 4.4 GB partition is not erased during RTE updates or hard resets, this also gives you a good way to preserve your apps and data. The symbolic links are stored on the 1.9 GB partition, so they will have to be re-created, but that's much easier than reloading an entire application.
 
 This is illustrated in the following two examples.
