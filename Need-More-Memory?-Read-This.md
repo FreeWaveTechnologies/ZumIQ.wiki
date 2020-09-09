@@ -46,7 +46,7 @@ _(Side note: If you need to install Java 11 on the ZumLink in order to run Ignit
 
 RTE updates and hard resets completely erase the 1.9 GB partition. Since the 4.4 GB partition is not erased during RTE updates or hard resets, this also gives you a good way to preserve your apps and data. The symbolic links are stored on the 1.9 GB partition, so they will have to be re-created, but that's much easier than reloading an entire application.
 
-This is illustrated in the following two examples.
+Use of the **/data** directory is illustrated in the following two examples.
 
 ### Example 1: Application Data and Log files 
 
