@@ -35,8 +35,8 @@ Because of the **/ptp** directory's primary purpose as a PTP repository, and bec
 
 The **/data** directory sits unused most of the time. This could be because it's owned by root and is read-only:
 ```
-devuser@freewave-ib:~$ ll -d /data
-drwxrwxrwx 5 root root 4096 May  1 15:16 /data
+devuser@freewave-ib:~$ ls -ld /data
+drwxr--r-- 5 root root 4096 May  1 15:16 /data
 ```
 Executing the command `sudo chmod 777 /data` opens up the **/data** directory and makes it accessible to all users.
 
