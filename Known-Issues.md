@@ -21,6 +21,8 @@ Please note that 1.0.6.0 is fully over-the-air compatible with 1.0.4.* firmware 
 
 **Due to significant internal changes to support programmability, downgrade from 2.0.2.4 to 1.2.0.1, 1.1.2.2, 1.1.1.2, 1.1.0.0, or any other earlier ZumLink firmware is not supported. Doing so **will** render your unit non-functional in a way that is not field-recoverable.** Should this occur, please contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
 
+This includes the RTE environment.  The Linux RTE 2.0.x.x is only compatible with Device Firmware versions 2.0.x.x. Attempting to run a 1.x.x.x Linux RTE with Device Firmware 2.0.x.x will have unpredictable and unintended consequences.
+
 Please note that 2.0.2.4 is fully over-the-air compatible with 1.1.x.x firmware versions.
 
 ### The web page isn't available for several minutes after the unit comes up from a reboot
