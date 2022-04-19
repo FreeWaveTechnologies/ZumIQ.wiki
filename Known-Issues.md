@@ -3,7 +3,9 @@ This document contains known issues of ZumIQ-enabled devices and the ZumIQ devel
 #### Contents
 
 - [Downgrade 1.0.6 to earlier versions of ZumLink firmware is not supported](#downgrade-106-to-earlier-versions-of-zumlink-firmware-is-not-supported)
+- [Downgrade 2.0.x.x to 1.x.x or earlier versions of ZumLink firmware is not supported](#downgrade-20xx-to-1xx-or-earlier-versions-of-zumlink-firmware-is-not-supported)
 - [The web page isn't available for several minutes after the unit comes up from a reboot](#the-web-page-isnt-available-for-several-minutes-after-the-unit-comes-up-from-a-reboot)
+- [Changing any of the Network TCP port settings require a reboot to take effect](#changing-any-of-the-network-tcp-port-settings-require-a-reboot-to-take-effect)
 - [Security page settings require a reboot to take effect](#security-page-settings-require-a-reboot-to-take-effect)
 - [RSA (SSH) id changes on firmware upgrade/downgrade](#rsa-ssh-id-changes-on-firmware-upgradedowngrade)
 - [Reboot required after applying a license file](#reboot-required-after-applying-a-license-file)
