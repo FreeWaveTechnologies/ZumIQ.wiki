@@ -15,9 +15,19 @@ This document contains known issues of ZumIQ-enabled devices and the ZumIQ devel
 
 Please note that 1.0.6.0 is fully over-the-air compatible with 1.0.4.* firmware versions.
 
+### Downgrade 2.0.x.x to 1.x.x or earlier versions of ZumLink firmware is not supported
+
+**Due to significant internal changes to support programmability, downgrade from 2.0.2.4 to 1.2.0.1, 1.1.2.2, 1.1.1.2, 1.1.0.0, or any other earlier ZumLink firmware is not supported. Doing so **will** render your unit non-functional in a way that is not field-recoverable.** Should this occur, please contact [FreeWave Customer Support](http://www.freewave.com/support/) for assistance.
+
+Please note that 2.0.2.4 is fully over-the-air compatible with 1.1.x.x firmware versions.
+
 ### The web page isn't available for several minutes after the unit comes up from a reboot
 
 When a ZumIQ-enabled device reboots (especially after a firmware update), there are several background tasks that are executed. Priority is given to getting the data path and network interfaces up and running. The device web services are a lower priority, and can take up to two minutes to be available after network interfaces are restored. This affects both the website as well as the web CLI.
+
+### Changing any of the Network TCP port settings require a reboot to take effect
+ - Changing the **Terminal Server Port** number for any of the COM ports.
+ - Changing the **Modbus TCP** and **Modbus RTU over TCP** ports of the radio in the Modbus tab.
 
 ### Security page settings require a reboot to take effect
 
