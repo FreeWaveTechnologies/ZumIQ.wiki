@@ -33,17 +33,19 @@ RESULT:0:OK
 
 The following settings should have these values on a new IQ licensed and activated device:
 
-**Setting**           | **Value (1.0.6)**           | **Value (1.1.0)**              | **Value (1.1.1)**             | **Value (1.1.2)**
---------------------- | --------------------------- | ------------------------------ | ------------------------------| ---------------------
-radioFirmwareVersion  | FWT1040TA.11 (Z9-P/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.42 (Z9-P/PC/PE only)
-deviceFirmwareVersion | FWT1060TB.68                | FWT1101TB.17                   | FWT1112TB.45                  | FWT1122TB.66
-rteVersion            | (blank)                     | (blank)                        | (blank)                       | (blank)
-rteTemplateVersion    | FWT1060TB.68                | FWT1100TP.2                    | FWT1112TP.55                  | FWT1122TP.16
-licenses              | Custom Apps                 | Custom Apps                    | Custom Apps                   | Custom Apps
+**Setting**           |  **Value (1.1.1)**              | **Value (1.1.2)**               | **Value (1.2.0)**              | **Value (2.0.2)**      |
+--------------------- |  ------------------------------ | ------------------------------- | ------------------------------ | -----------------------|
+radioFirmwareVersion  |  FWT1071TR.35 (Z9-P/PC/PE only) | FWT1071TR.42 (Z9-P/PC/PE only)  | FWT1071TR.42 (Z9-P/PC/PE only) | FWT1071TR.42 (Z9-P/PC/PE only) |
+deviceFirmwareVersion | FWT1112TB.45                   | FWT1122TB.66                     | FWT1201TB.9                    | FWT2021TB.17                    |
+rteVersion            |  (blank)                       | (blank)                          | (blank)                        | (blank)                         |
+rteTemplateVersion    |  FWT1112TP.55                  | FWT1122TP.16                     | FWT1122TP.16                   | FWT2021TP.6                     |
+licenses              |  Custom Apps                   | Custom Apps                      | Custom Apps / ZumEdge          | Custom Apps / ZumEdge         |
 
-**NOTE:** For an unlicensed unit, the "licenses" field will be blank.
+**NOTE:** For an unlicensed unit, the "licenses" field will be blank or state the word "None."
 
 **NOTE:** For a previously-activated unit, "rteVersion" will be the same as "rteTemplateVersion".
+
+**NOTE:** FreeWave no longer supports older ZumLink firmware.  At minimum, the Device firmware must be at FWT1122TB.66 and the associated RTE Version listed above
 
 If any of these settings are incorrect, see [[Troubleshooting firmware version or license issues|Check-Version#troubleshooting-firmware-version-or-license-issues]].
 
