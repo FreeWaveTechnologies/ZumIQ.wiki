@@ -41,13 +41,20 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 
 **add-service.sh**
 - Automates the creation of a service directory and run script for an existing app.
+- It has been updated to handle the systemctl in FWT2021TP.6 kernel updates.
 - See **[[App Setup]]** for an example.
 
 **install-buildtools.sh**
 - Installs compilers and other build toolchain programs and libraries.
 
+**install-docker.sh** *version 2.0.2 only*
+- Installs the the core utilities and libraries for Docker and downloads and installs Docker.
+
 **install-essentials.sh**
 - Installs common tools that are useful to developers.
+
+**install-greengrass.sh** *version 2.0.2 only*
+- Installs the startup scripts for AWS Greengrass. The user still has to download the Greengrass tar.gz file and manually install it.
 
 **install-mosquitto.sh**
 - Installs the [Mosquitto](https://mosquitto.org/) MQTT broker service.
@@ -58,7 +65,8 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 **install-node-red.sh**
 - Configures the [Node-RED](https://nodered.org/) service to run at startup. (Node-RED is included in the developer environment but is NOT enabled by default).
 - The default Node-RED location is: `http://<ip address>:1880`
-- Two lines in the script are commented out. Line 4 calls `npm` to re-install Node-RED. This is a leftover from early development, and it is rarely if ever needed. Line 13 calls `npm` to install additional nodes that may be useful. The nodes may be installed later by selecting **Manage Palette** from Node-RED's drop-down menu.
+- Versions prior to 2.0.2 of the RTE, there are two lines in the script are commented out. Line 4 calls `npm` to re-install Node-RED. This is a leftover from early development, and it is rarely if ever needed. Line 13 calls `npm` to install additional nodes that may be useful. The nodes may be installed later by selecting **Manage Palette** from Node-RED's drop-down menu.
+- Version 2.0.2 of the RTE,  Node-RED is not installed by default in this version of the RTE.  This script will download some required libraries and utilities and then install Node-RED software. Run the *install-npm-module.sh* script prior to running this scrip in version 2.0.2 of the RTE.
 - **IMPORTANT:** There is a known issue when running the default installation of Node-RED on slow or high-latency radio networks. See [Node-RED website timeout on slow networks](https://github.com/FreeWaveTechnologies/ZumIQ/wiki/Known-Issues#node-red-website-timeout-on-slow-networks) on the Known Issues page for more information.
 
 **install-node.sh**
