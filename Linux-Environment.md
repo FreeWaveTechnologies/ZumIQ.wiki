@@ -47,13 +47,13 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 **install-buildtools.sh**
 - Installs compilers and other build toolchain programs and libraries.
 
-**install-docker.sh** *version 2.0.2 only*
+**install-docker.sh** *(version 2.0.2 only)*
 - Installs the the core utilities and libraries for Docker and downloads and installs Docker.
 
 **install-essentials.sh**
 - Installs common tools that are useful to developers.
 
-**install-greengrass.sh** *version 2.0.2 only*
+**install-greengrass.sh** *(version 2.0.2 only)*
 - Installs the startup scripts for AWS Greengrass. The user still has to download the Greengrass tar.gz file and manually install it.
 
 **install-mosquitto.sh**
@@ -72,10 +72,10 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 **install-node.sh**
 - Installs [Node.js](https://nodejs.org/en/) v6.
 
-**install-node8.sh** *version 1.0.6 only*
+**install-node8.sh** *(version 1.0.6 only)*
 - Installs [Node.js](https://nodejs.org/en/) v8.
 
-**install-node9.sh** *version 1.1.0 only*
+**install-node9.sh** *(version 1.1.0 only)*
 - Installs [Node.js](https://nodejs.org/en/) v9.
  
 **install-npm-modules.sh**
@@ -83,7 +83,7 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 
 **NOTE:** This script may fail the first time it is run with "ENOTFOUND" errors. This is due to an issue with the "serialport" module. Should this occur, running the script a second time will resolve the issue.
 
-**install-openPLC** *version 1.0.6 only*
+**install-openPLC** *(version 1.0.6 only)*
 
 **EXPERIMENTAL** - Attempts to install [Open PLC](http://www.openplcproject.com/) but is dependent upon the underlying OpenPLC code. **NOT FOR PRODUCTION USE**.
 
@@ -109,6 +109,7 @@ By default, NTP is configured in the **[[ZumLink CLI]]** to contact a network ti
 .pkg; .pkg.txt | Interface board firmware updates
 .cfg; .cfg.txt | Configuration changes
 .fcf; .fcf.txt | Radio module firmware updates
+.lic; .lic.txt | ZumLink License file
 
 **NOTE:** Some versions of Windows have PTP drivers that do not recognize the the ".pkg", ".cfg", and ".fcf" extensions. Appending ".txt" to the filename will work around this issue and allow Windows to transfer the file to the device.
 
