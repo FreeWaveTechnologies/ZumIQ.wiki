@@ -6,6 +6,7 @@ ZumIQ is supported by the following firmware versions:
 1.1.0       | FWT1101TB.17       | FWT1100TP.2              | September 2018
 1.1.1       | FWT1112TB.45       | FWT1112TP.55             | January 2019
 1.1.2       | FWT1122TB.66       | FWT1112TP.16             | July 2019
+2.0.2       | FWT2021TB.17       | FWT2021TP.6              | June 2020
 
 Note that either runtime environment version will run on either device version.
 
@@ -75,6 +76,21 @@ Note that either runtime environment version will run on either device version.
 * manpages and manpages-dev 4.10-2
 
 
+## 2.0.2 (June 2020)
 
+**[[Installed Packages|Installed-Packages-(2.0.2)]]**
+
+### Notable Changes
+* Add support for HTTPS access with TLS1.2 support
+  * This is a Self-Signed certificate. Many browsers will post a warning that must be bypassed
+* Micro USB connection now adds a Network Interface at IP address 192.168.137.2
+  * Access this IP via Browser like the normal Ethernet IP address
+  * Allows access on a Windows system for [[Network Sharing |Network-Sharing]]
+* Updated Linux kernel 4.14 and add support for SystemD script/program startup
+* Add support for signed Firmware packages
+  * Once upgraded to this version, the unit cannot be downgraded, since there are no signed downgradeable packages
+  * Firmware upgrade packages must now be signed to allow upgrading
+* Linux RTE has also been upgraded to FWT2021TP.6
+  * Prior Linux RTE 1.x.x versions are NOT compatible with this Device Firmware.  The Linux RTE *must* be at 2.0.2 or newer.
 
 
