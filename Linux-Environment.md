@@ -70,12 +70,14 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 - **IMPORTANT:** There is a known issue when running the default installation of Node-RED on slow or high-latency radio networks. See [Node-RED website timeout on slow networks](https://github.com/FreeWaveTechnologies/ZumIQ/wiki/Known-Issues#node-red-website-timeout-on-slow-networks) on the Known Issues page for more information.
 
 **install-node.sh**
-- Installs [Node.js](https://nodejs.org/en/) v6.
+- Installs [Node.js](https://nodejs.org/en/) v6 in version 1.0.6
+- Installs [Node.js](https://nodejs.org/en/) v8 in versions 1.1.0, 1.1.1 and 1.1.2
+- Installs the currently available Node.js in version 2.0.2
 
 **install-node8.sh** *(version 1.0.6 only)*
 - Installs [Node.js](https://nodejs.org/en/) v8.
 
-**install-node9.sh** *(version 1.1.0 only)*
+**install-node9.sh** *(versions 1.1.0, 1.1.1 and 1.1.2)*
 - Installs [Node.js](https://nodejs.org/en/) v9.
  
 **install-npm-modules.sh**
