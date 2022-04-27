@@ -43,6 +43,7 @@
 * [[Installed Packages (1.1.0) |Installed-Packages-(1.1.0)]]
 * [[Installed Packages (1.1.1) |Installed-Packages-(1.1.1)]]
 * [[Installed Packages (1.1.2) |Installed-Packages-(1.1.2)]]
+* [[Installed Packages (2.0.2) |Installed-Packages-(2.0.2)]]
 
 
 
