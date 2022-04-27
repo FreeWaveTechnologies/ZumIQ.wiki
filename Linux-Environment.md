@@ -72,7 +72,7 @@ The developer filesystem is a sandboxed environment distinct from the core syste
 **install-node.sh**
 - Installs [Node.js](https://nodejs.org/en/) v6 in version 1.0.6
 - Installs [Node.js](https://nodejs.org/en/) v8 in versions 1.1.0, 1.1.1 and 1.1.2
-- Installs the currently available Node.js in version 2.0.2
+- Not available in version 2.0.2, since [Node.js](https://nodejs.org/en/) is already installed.  Use *apt-get* to upgrade the Node.js version.
 
 **install-node8.sh** *(version 1.0.6 only)*
 - Installs [Node.js](https://nodejs.org/en/) v8.
