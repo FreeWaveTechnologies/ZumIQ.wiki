@@ -16,7 +16,7 @@ The solution is to connect Zum #1, not directly to the corporate network, but to
 
 This is easy to do with Linux, but not so easy with Windows. Since most users have Windows, and the Windows setup is more difficult, what follows is a description of the procedure to follow with Windows 10.
 
-## Second Ethernet port - procuring the hardware
+## Second Ethernet port - Procuring the Hardware
 
 You’re going to connect Zum #1 to a second Ethernet port on the new PC, instead of connecting it directly to your corporate network. Most PCs don’t have two network cards, but a USB-to-Ethernet dongle works nicely. Any of them on the market will do. FreeWave engineers use several different models. One example is the Linksys USB3GIG.
 
@@ -24,7 +24,7 @@ You’re going to connect Zum #1 to a second Ethernet port on the new PC, instea
  
 This next part gets a little tricky.
  
-## Opening the Network Connections window
+## Opening the Network Connections Window
  
 To set up the second Ethernet port, you need to find the **Network Connections** window (no, not the easy-to-find one, a different one) in Windows 10. Here’s the official Microsoft way to do it:
  
@@ -42,7 +42,11 @@ You’re going to end up using this window a lot, so just create a shortcut for 
  
 One of these Ethernet connections is the connection from the PC to your corporate network &mdash; in this example, it’s Ethernet 2. Another one is (or will be) the connection from the PC to Zum #1 &mdash; in this example, it’s Ethernet 5.
  
-## Setting up the second Ethernet port
+## Setting up the Second Ethernet Port
+
+**WARNING:** _If the ZumLink has Device Firmware FWT2024, DO NOT change the IP address of the RJ-45 Ethernet connection to a `192.168.137.something` IP Address! This will break the RJ-45 Ethernet Interface and you will only be able to access the unit thru the Micro USB. Skip to the Network Sharing Section below._
+
+**Note:** _If the ZumLink has Device Firmware FWT2024, this section will only work through the Micro USB interface as it uses IP address `192.168.137.1` and `192.168.137.2`.  The Micro USB IP Address of the ZumLink is fixed at `192.168.137.2`.  So use that interface to create this link. The Micro USB interface will show up as an Ethernet interface in the Network Connection window.  Skip to the Network Sharing Section below._
  
 For the second Ethernet port, your PC is going to act as the network gateway. This example assumes that Zum #1's IP address is `192.168.137.something`. You can adjust the IP address of the PC according to the IP address of Zum #1. One day we’ll have DHCP enabled in the ZumLink product line and this won’t be such a pain. But for now …
  
@@ -96,7 +100,7 @@ RESULT:0:OK
 
 Log out, and log in again as **devuser**. You should be able to ping the PC from Zum #1, and Zum #1 from the PC. If you can do that, then your second Ethernet connection works fine.
  
-## Enabling network sharing on the PC
+## Enabling Network Sharing on the PC
  
 You’ll still want to get to the Internet from both Zum devices, for things like **apt-get** and **pip**, so you’ll need to enable network sharing. In the **Network Connections** window, double-click on the first Ethernet port, Ethernet 2 in this example, and select **Properties** . At the top of the Ethernet 2 Properties window, click **Sharing** .
 
@@ -107,10 +111,12 @@ Enable sharing by clicking the **Allow other network users to connect …** chec
 You may get a scary message about Windows having changed the IP address of your second Ethernet port. If you did, you’ll need to go through the steps above, to change the address back to what you want it to be.
  
 *AN ASIDE ABOUT IP ADDRESSES: ZumLink and ZumIQ devices ship with a default address of `92.168.111.100`; therefore, the User Manual and other FreeWave documents recommend that you set the IP address of your Ethernet port to `192.168.111.1`. However, Windows 10 insists on setting the second Ethernet port's address to `192.168.137.1` every time sharing is enabled ... or re-enabled. We'll discuss that little annoyance below. You may decide that it's easier to change your device addresses to `192.168.137.something` once, than to undo Windows' helpful edits every time you have to re-enable sharing.*
+
+**Note:** *DO NOT change the IP address of the RJ-45 Ethernet Connection to any 192.168.137.something address in the ZumLink if you are running Device Firmware **FWT2024** .  This will break the RJ-45 Ethernet connection and only allow access thru the Micro USB connection.*
  
 Now, you should be able to access the Internet from either device &mdash; try `ping 8.8.8.8` to test it &mdash; but you won’t get all of your corporate network’s traffic over the radio link. Just what you wanted.
  
-## Babysitting the connection
+## Babysitting the Connection
  
 Unfortunately, Windows 10 has a nasty habit of randomly dropping the connection between the two networks, even when you have Network Sharing enabled. Sometimes it happens overnight, and sometimes it happens once a week. It’s random and unpredictable.
  
