@@ -35,7 +35,7 @@ pip3 install protobuf
 
 Most of the dust has settled with regards to the Python 2.7 to Python 3 transition.  However, some users will suffer through the ambiguity of `python` vs. `python3` and `pip` vs. `pip3`. The most common effect is an unexpected error message during program execution complaining about a missing module or missing package.
 
-With the release of **Device Firmware FWT2024** FreeWave has introduced *Python 3.7* in the Linux RTE distributions of **FWT2021** as the default python distribution.
+With the release of **Device Firmware FWT2024** FreeWave has introduced *Python 3.7* in the Linux RTE distributions of **FWT2021** as the default Python distribution.
 
 Many, if not most, problems with Python dependencies will be a result of mistakenly installing a Python 2.7 version of a package instead of a Python3 version (*always* use `pip3`, not `pip`, or if using `apt`, make sure to install the `python3-packagename` version of a package), or mistakenly executing a Python3 script with the Python 2.7 command (*always* use `python3 filename.py`, not `python filename.py`).
 
